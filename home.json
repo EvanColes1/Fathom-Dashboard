@@ -1,7 +1,39 @@
 {
- "updated": "2026-11-28T23:44:16.011808+00:00",
+ "updated": "2026-11-29T07:39:17.778669+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "447fec2d018bd0ad",
+   "title": "Independent shops pin hopes on Christmas events",
+   "summary": "Some traders in uphill Lincoln expect people to shop closer to Christmas due to financial pressures.",
+   "url": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-11-29T07:36:49+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "b7d5928fef195ccc",
+   "title": "Our top ten picks of the week",
+   "summary": "ConservativeHome's round-up of ten of our best articles from the preceding week. The post Our top ten picks of the week appeared first on Conservative Home .",
+   "url": "https://conservativehome.com/2026/11/29/our-top-ten-picks-of-the-week-244/",
+   "source": "ConservativeHome",
+   "group": "Party voices",
+   "party_voice": "Conservative",
+   "published": "2026-11-29T07:00:54+00:00",
+   "dateonly": false,
+   "parties": [
+    "Conservative"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
   {
    "id": "a90587f2aca78b5d",
    "title": "DWP confirms cyber attack forced pension and benefits systems offline",
@@ -15216,38 +15248,6 @@
    ],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "d9d9e9744d24ffeb",
-   "title": "Children dropping out of school: What can politicians do about it?",
-   "summary": "The government believes around a third of young people who are persistently absent in Years 10 and 11 in England go on to be not in education, employment or training.",
-   "url": "https://www.bbc.co.uk/news/articles/cje39lx9267vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-16T22:23:41+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "62e3e8f30b35397e",
-   "title": "Microsoft outage ‘could have been more serious’ for NHS ‘if it lasted longer’, minister says",
-   "summary": "Microsoft services were disrupted throughout Friday, with millions of the technology giant’s customers unable to send and receive emails through Outlook",
-   "url": "https://www.independent.co.uk/news/uk/politics/microsoft-outage-nhs-ian-murray-b3086028.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-16T22:12:10+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "NHS and care"
-   ],
-   "tax": [],
-   "countries": []
   }
  ],
  "feeds": [
@@ -15283,7 +15283,7 @@
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
@@ -15297,7 +15297,7 @@
    "name": "ConservativeHome",
    "group": "Party voices",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
@@ -15805,7 +15805,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 179953,
+   "signatures": 180035,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": false,
    "debate": true,
@@ -15814,7 +15814,7 @@
   {
    "id": 769589,
    "title": "End the mandatory fortification of white flour with folic acid immediately",
-   "signatures": 150163,
+   "signatures": 150199,
    "created": "2026-05-11T11:31:25.296Z",
    "responded": true,
    "debate": true,
@@ -15823,7 +15823,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 123488,
+   "signatures": 123521,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -15832,7 +15832,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 114790,
+   "signatures": 114827,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": false,
    "debate": true,
@@ -15841,7 +15841,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 106882,
+   "signatures": 106885,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -15850,7 +15850,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 90964,
+   "signatures": 90991,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": false,
@@ -15859,7 +15859,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 84199,
+   "signatures": 84203,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -15868,7 +15868,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 78832,
+   "signatures": 78896,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -15877,7 +15877,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 62211,
+   "signatures": 62259,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": false,
    "debate": false,
@@ -15886,7 +15886,7 @@
   {
    "id": 769616,
    "title": "Provide lifelong vet care and financial support for retired service animals",
-   "signatures": 56088,
+   "signatures": 56095,
    "created": "2026-05-11T16:52:32.448Z",
    "responded": true,
    "debate": false,
@@ -15895,7 +15895,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 53974,
+   "signatures": 54007,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
@@ -15904,7 +15904,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 49694,
+   "signatures": 49868,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": false,
@@ -16470,7 +16470,7 @@
    "source": "Bank of England",
    "series": [
     {
-     "d": "2024-10-29",
+     "d": "2024-10-30",
      "v": 5.0
     },
     {
