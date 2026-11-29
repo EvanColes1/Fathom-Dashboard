@@ -1,7 +1,71 @@
 {
- "updated": "2026-11-29T14:33:51.680842+00:00",
+ "updated": "2026-11-29T17:57:25.018539+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "f866839e076f7aab",
+   "title": "Voices: Education reform for the AI era is long overdue",
+   "summary": "Editorial: As the details of Lucy Powell’s reforms are published and debated in the coming days, she would be wise to listen to the concerns of her critics and, more importantly, teachers and parents",
+   "url": "https://www.independent.co.uk/voices/education-reform-for-the-ai-era-is-long-overdue-b3093489.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-11-29T17:24:44+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "bab385e5a88b5fc3",
+   "title": "Downing Street drops fast-track plans to strip Lord Mandelson of his peerage over Epstein scandal",
+   "summary": "The title can only be removed by an Act of Parliament",
+   "url": "https://www.independent.co.uk/news/uk/politics/mandelson-jeffrey-epstein-peer-lords-b3093451.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-11-29T17:13:20+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "89aa22216f9852e0",
+   "title": "Palestine Action law drives terror arrests to ten times Troubles level, analysis shows",
+   "summary": "Exclusive: Scale of crackdown has prompted warnings the ban on expressing support for Palestine Action is ‘grossly counterproductive’",
+   "url": "https://www.independent.co.uk/news/uk/politics/palestine-action-arrest-troubles-terror-ireland-liberty-b3092962.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-11-29T16:43:08+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": [
+    "Palestine"
+   ]
+  },
+  {
+   "id": "e937522dd8c6d712",
+   "title": "Lucy Powell promises to be ‘tiger mum for whole country’ with major curriculum overhaul",
+   "summary": "Education secretary denies claims Labour is ‘dumbing down’",
+   "url": "https://www.independent.co.uk/news/uk/politics/lucy-powell-curriculum-education-schools-reform-b3093439.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-11-29T16:11:39+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
   {
    "id": "a3af028b5968a948",
    "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
@@ -10,7 +74,22 @@
    "source": "BBC Politics",
    "group": "News",
    "party_voice": "",
-   "published": "2026-11-29T14:30:58+00:00",
+   "published": "2026-11-29T15:50:48+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "224ca0e3af2bbe58",
+   "title": "Why solo dining is a rising self-care trend",
+   "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+   "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-11-29T14:37:52+00:00",
    "dateonly": false,
    "parties": [],
    "topics": [],
@@ -66,21 +145,6 @@
     "Tax and spending",
     "Economy"
    ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "224ca0e3af2bbe58",
-   "title": "Table for one: Why my self-care treat is a fancy meal on my own",
-   "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
-   "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-11-29T10:42:17+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
    "tax": [],
    "countries": []
   },
@@ -15178,68 +15242,6 @@
    ],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "f19923c6d119395a",
-   "title": "Sadiq Khan secures major funding boost in bid to end rough sleeping in London",
-   "summary": "Lord Khan is aiming to end rough sleeping by 2030",
-   "url": "https://www.independent.co.uk/news/uk/politics/sadiq-khan-rough-sleeping-london-funding-b3086036.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-17T00:01:58+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "36e03b60e37b201d",
-   "title": "We couldn't afford a house alone, so we bought one with strangers",
-   "summary": "People who can't afford to get on the housing ladder are buying homes with someone they don't know.",
-   "url": "https://www.bbc.co.uk/news/articles/c5742lwdyzglo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-11-17T00:00:02+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Housing"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "ea3f2e37f19af7ab",
-   "title": "Milburn Review of Young People and Work: IFS response",
-   "summary": "",
-   "url": "https://ifs.org.uk/articles/milburn-review-young-people-and-work-ifs-response",
-   "source": "Institute for Fiscal Studies",
-   "group": "Tax and fiscal",
-   "party_voice": "",
-   "published": "2026-11-17T00:00:00+00:00",
-   "dateonly": true,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "ecae46373f640a93",
-   "title": "Institutional transmission of social preferences",
-   "summary": "",
-   "url": "https://ifs.org.uk/publications/institutional-transmission-social-preferences",
-   "source": "Institute for Fiscal Studies",
-   "group": "Tax and fiscal",
-   "party_voice": "",
-   "published": "2026-11-17T00:00:00+00:00",
-   "dateonly": true,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
   }
  ],
  "feeds": [
@@ -15247,7 +15249,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 4,
+   "new": 2,
    "note": ""
   },
   {
@@ -15261,21 +15263,21 @@
    "name": "Sky News Politics",
    "group": "News",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 3,
+   "new": 4,
    "note": ""
   },
   {
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
@@ -15797,7 +15799,7 @@
   {
    "id": 769762,
    "title": "Do not extend the BBC licence fee to streaming services",
-   "signatures": 204595,
+   "signatures": 294238,
    "created": "2026-05-12T19:23:10.205Z",
    "responded": true,
    "debate": true,
@@ -15806,7 +15808,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 180188,
+   "signatures": 180264,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": false,
    "debate": true,
@@ -15815,7 +15817,7 @@
   {
    "id": 769589,
    "title": "End the mandatory fortification of white flour with folic acid immediately",
-   "signatures": 150563,
+   "signatures": 150810,
    "created": "2026-05-11T11:31:25.296Z",
    "responded": true,
    "debate": true,
@@ -15824,7 +15826,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 123892,
+   "signatures": 124152,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -15833,7 +15835,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 114973,
+   "signatures": 115041,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": false,
    "debate": true,
@@ -15842,7 +15844,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 106963,
+   "signatures": 107010,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -15851,7 +15853,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 91365,
+   "signatures": 91693,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": false,
@@ -15860,7 +15862,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 84273,
+   "signatures": 84318,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -15869,7 +15871,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 79157,
+   "signatures": 79316,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -15878,7 +15880,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 62394,
+   "signatures": 62433,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": false,
    "debate": false,
@@ -15887,7 +15889,7 @@
   {
    "id": 769616,
    "title": "Provide lifelong vet care and financial support for retired service animals",
-   "signatures": 56141,
+   "signatures": 56184,
    "created": "2026-05-11T16:52:32.448Z",
    "responded": true,
    "debate": false,
@@ -15896,7 +15898,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 54232,
+   "signatures": 54313,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
