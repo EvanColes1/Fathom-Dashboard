@@ -1,7 +1,58 @@
 {
- "updated": "2026-11-29T17:57:25.018539+00:00",
+ "updated": "2026-11-30T00:25:41.832157+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "85d0506543553f9e",
+   "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+   "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+   "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-11-30T00:02:13+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Economy"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "7c217d3a7896db3c",
+   "title": "What's a tax code? And why you should check yours",
+   "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
+   "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-11-30T00:01:31+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "e937522dd8c6d712",
+   "title": "Burnham hails curriculum for the 21st century as major reforms to be unveiled",
+   "summary": "Education secretary denies claims Labour is ‘dumbing down’",
+   "url": "https://www.independent.co.uk/news/uk/politics/lucy-powell-curriculum-education-schools-reform-b3093439.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-11-30T00:01:22+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
   {
    "id": "f866839e076f7aab",
    "title": "Voices: Education reform for the AI era is long overdue",
@@ -10,11 +61,43 @@
    "source": "Independent Politics",
    "group": "News",
    "party_voice": "",
-   "published": "2026-11-29T17:24:44+00:00",
+   "published": "2026-11-29T18:51:31+00:00",
    "dateonly": false,
    "parties": [],
    "topics": [],
    "tax": [],
+   "countries": []
+  },
+  {
+   "id": "e6d9115f624f5211",
+   "title": "Minister says DWP will make payments on Monday despite systems still offline since cyber attack",
+   "summary": "Attacks on government departments could happen ‘more frequently’, education secretary Lucy Powell warned",
+   "url": "https://www.independent.co.uk/news/uk/politics/dwp-payments-pension-pip-universal-credit-cyber-attack-b3093405.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-11-29T18:46:08+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "cc083e05e87411c0",
+   "title": "DWP still 'working to bring services back online' after cyber attack locked out millions",
+   "summary": "The Department for Work and Pensions (DWP) has said it is still \"working to bring services back online as safely as possible\" after a cyber attack.",
+   "url": "https://news.sky.com/story/dwp-still-working-to-bring-services-back-online-after-cyber-attack-locked-out-millions-13618122",
+   "source": "Sky News Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-11-29T18:31:00+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [
+    "Pensions"
+   ],
    "countries": []
   },
   {
@@ -29,6 +112,23 @@
    "dateonly": false,
    "parties": [],
    "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "e5d49f55be34a6d8",
+   "title": "NatWest to name former BBVA exec as new finance chief",
+   "summary": "NatWest Group is close to naming a heavyweight of the European banking industry as its next finance chief.",
+   "url": "https://news.sky.com/story/natwest-to-name-former-bbva-exec-as-new-finance-chief-13618061",
+   "source": "Sky News Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-11-29T16:54:00+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Europe"
+   ],
    "tax": [],
    "countries": []
   },
@@ -48,23 +148,6 @@
    "countries": [
     "Palestine"
    ]
-  },
-  {
-   "id": "e937522dd8c6d712",
-   "title": "Lucy Powell promises to be ‘tiger mum for whole country’ with major curriculum overhaul",
-   "summary": "Education secretary denies claims Labour is ‘dumbing down’",
-   "url": "https://www.independent.co.uk/news/uk/politics/lucy-powell-curriculum-education-schools-reform-b3093439.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-29T16:11:39+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
   },
   {
    "id": "a3af028b5968a948",
@@ -149,21 +232,6 @@
    "countries": []
   },
   {
-   "id": "e6d9115f624f5211",
-   "title": "DWP will make millions of payments on Monday despite cyber attack taking systems offline, minister pledges",
-   "summary": "Hacks of government departments could happen ‘more frequently’, education secretary Lucy Powell warned",
-   "url": "https://www.independent.co.uk/news/uk/politics/dwp-payments-pension-pip-universal-credit-cyber-attack-b3093405.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-29T10:31:17+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "4e797e7f331271a4",
    "title": "Netflix users 'will have to pay BBC licence fee even if they don't watch its shows'",
    "summary": "The education secretary has told Sky News that the BBC needs to be \"future-proofed\" amid reports viewers of some streaming services will have to pay the licence fee - even if they do not watch the corporation's programmes.",
@@ -213,6 +281,21 @@
    "countries": []
   },
   {
+   "id": "68d1821653db24f3",
+   "title": "How to cut the cost of Christmas, from dinners to days out",
+   "summary": "Three content creators from the West Midlands who post about budgeting online share their top tips.",
+   "url": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-11-29T07:08:06+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
    "id": "b7d5928fef195ccc",
    "title": "Our top ten picks of the week",
    "summary": "ConservativeHome's round-up of ten of our best articles from the preceding week. The post Our top ten picks of the week appeared first on Conservative Home .",
@@ -225,6 +308,21 @@
    "parties": [
     "Conservative"
    ],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "fa13264356db56ae",
+   "title": "What do people think of Translink's off-peak discount ending?",
+   "summary": "There will no longer be a 25% discount on fares after 09:30 due to financial pressures, Translink says.",
+   "url": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-11-29T06:50:21+00:00",
+   "dateonly": false,
+   "parties": [],
    "topics": [],
    "tax": [],
    "countries": []
@@ -424,6 +522,21 @@
    "countries": [
     "Canada"
    ]
+  },
+  {
+   "id": "89439e6919aa561a",
+   "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+   "summary": "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops.",
+   "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-11-28T01:12:28+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
   },
   {
    "id": "daf7990673d80ab1",
@@ -1909,8 +2022,8 @@
    "title": "New UK-EU treaty has 10-year termination clause",
    "summary": "Text of the treaties was published this afternoon, alongside legislation designed to enact the bulk of the deal.",
    "url": "https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
+   "source": "BBC Politics",
+   "group": "News",
    "party_voice": "",
    "published": "2026-11-26T15:23:17+00:00",
    "dateonly": false,
@@ -15117,131 +15230,6 @@
    "topics": [],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "e06bb8aa9a80dc12",
-   "title": "Thomas Turrell: The Green Party are denying the new homes Lewisham needs",
-   "summary": "The proposal was for 1,700 new homes, with a regenerated shopping centre to boot. 300 affordable-rent properties would have been provided to a community gripped by a housing crisis; now Lewisham gets nothing. The post Thomas Turrell: The Green Party are denying the new homes Lewisham needs appeared…",
-   "url": "https://conservativehome.com/2026/11/17/thomas-turrell-the-green-party-are-denying-the-new-homes-lewisham-needs/",
-   "source": "ConservativeHome",
-   "group": "Party voices",
-   "party_voice": "Conservative",
-   "published": "2026-11-17T06:10:04+00:00",
-   "dateonly": false,
-   "parties": [
-    "Green Party"
-   ],
-   "topics": [
-    "Housing"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "5053241677f9570f",
-   "title": "Shadow Cabinet League Table changes since the reshuffle, Conference and Budget – who is making an impact?",
-   "summary": "Tugendhat, Whately, Lam, and Morrissey move up places and get bigger numbers than last month, the rest stay fairly solid though on slightly smaller numbers including, by a fraction the leader herself however this looks like the team that will stay in place to fight the next election. The post…",
-   "url": "https://conservativehome.com/2026/11/17/shadow-cabinet-league-table-changes-since-the-reshuffle-conference-and-budget-who-is-making-an-impact/",
-   "source": "ConservativeHome",
-   "group": "Party voices",
-   "party_voice": "Conservative",
-   "published": "2026-11-17T06:00:33+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Tax and spending",
-    "Elections",
-    "Party leadership"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "0bb382b8e6bd740f",
-   "title": "Is £750m a week the real cost of rejoining the EU – or the Brexit bus myth all over again?",
-   "summary": "A new analysis from some of the architects of the Vote Leave campaign is very selective with its figures A new analysis from some of the architects of the Vote Leave campaign has claimed rejoining the EU would cost Britain £750m a week. How did they arrive at these figures – and are they any more…",
-   "url": "https://www.theguardian.com/politics/2026/nov/17/cost-of-rejoining-eu-vote-leave-brexit-bus-myth-again",
-   "source": "Guardian Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-17T06:00:05+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Europe"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "f5482f15405be40b",
-   "title": "Invest in international rail services to boost UK-EU reset, Burnham urged",
-   "summary": "Campaigners call for reopening of high-speed Eurostar stations and new infrastructure for London St Pancras Britain should throw its weight behind international rail services to reset the UK-EU relationship, transport campaigners have urged the prime minister. A coalition of groups has called on…",
-   "url": "https://www.theguardian.com/business/2026/nov/17/invest-international-rail-services-boost-uk-eu-reset-andy-burnham",
-   "source": "Guardian Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-17T05:00:06+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Party leadership"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "ba9a52327e12e3eb",
-   "title": "Who are the Neets? UK youth job crisis in five charts",
-   "summary": "Bringing the number not in education, employment or training down from a decade high will be tough. Here’s why Alan Milburn urges Burnham to spend billions on ‘new deal’ for young people Almost a million young people – one in eight – in the UK are not in education, employment or training (Neet).…",
-   "url": "https://www.theguardian.com/society/2026/nov/17/who-are-neets-uk-youth-job-crisis-charts",
-   "source": "Guardian Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-17T05:00:04+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "349134aed1b0ce2a",
-   "title": "Nvidia dismisses 'Bring Jensen Back' campaign as Trump backs effort to reinstate ex boss",
-   "summary": "A number of tech figures have backed an effort asking the AI chip giant to give Jensen Huang his job back.",
-   "url": "https://www.bbc.co.uk/news/articles/cry49plv8v3go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-11-17T02:37:53+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "United States"
-   ]
-  },
-  {
-   "id": "e08d0ffe32f4a16e",
-   "title": "Failed asylum seekers face removal without five-day notice period",
-   "summary": "Under proposed new rules, the Home Office would have six months in which to remove a person without telling them in advance.",
-   "url": "https://www.bbc.co.uk/news/articles/cq20xnp2egm8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-17T01:24:49+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Immigration"
-   ],
-   "tax": [],
-   "countries": []
   }
  ],
  "feeds": [
@@ -15263,28 +15251,28 @@
    "name": "Sky News Politics",
    "group": "News",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 4,
+   "new": 0,
    "note": ""
   },
   {
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 0,
+   "new": 5,
    "note": ""
   },
   {
    "name": "Sky News Business",
    "group": "Economy news",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
@@ -15333,7 +15321,7 @@
    "name": "Institute for Fiscal Studies",
    "group": "Tax and fiscal",
    "ok": true,
-   "new": 2,
+   "new": 3,
    "note": ""
   },
   {
@@ -15799,7 +15787,7 @@
   {
    "id": 769762,
    "title": "Do not extend the BBC licence fee to streaming services",
-   "signatures": 294238,
+   "signatures": 445754,
    "created": "2026-05-12T19:23:10.205Z",
    "responded": true,
    "debate": true,
@@ -15808,7 +15796,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 180264,
+   "signatures": 180444,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": false,
    "debate": true,
@@ -15817,7 +15805,7 @@
   {
    "id": 769589,
    "title": "End the mandatory fortification of white flour with folic acid immediately",
-   "signatures": 150810,
+   "signatures": 151280,
    "created": "2026-05-11T11:31:25.296Z",
    "responded": true,
    "debate": true,
@@ -15826,7 +15814,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 124152,
+   "signatures": 124643,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -15835,7 +15823,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 115041,
+   "signatures": 115247,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": false,
    "debate": true,
@@ -15844,7 +15832,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 107010,
+   "signatures": 107132,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -15853,7 +15841,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 91693,
+   "signatures": 92180,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": false,
@@ -15862,7 +15850,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 84318,
+   "signatures": 84430,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -15871,7 +15859,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 79316,
+   "signatures": 79583,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -15880,7 +15868,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 62433,
+   "signatures": 62757,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": false,
    "debate": false,
@@ -15889,7 +15877,7 @@
   {
    "id": 769616,
    "title": "Provide lifelong vet care and financial support for retired service animals",
-   "signatures": 56184,
+   "signatures": 56267,
    "created": "2026-05-11T16:52:32.448Z",
    "responded": true,
    "debate": false,
@@ -15898,7 +15886,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 54313,
+   "signatures": 54462,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
@@ -16464,7 +16452,7 @@
    "source": "Bank of England",
    "series": [
     {
-     "d": "2024-10-30",
+     "d": "2024-10-31",
      "v": 5.0
     },
     {
