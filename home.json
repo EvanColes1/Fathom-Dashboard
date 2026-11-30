@@ -1,10 +1,959 @@
 {
- "updated": "2026-11-30T00:25:41.832157+00:00",
+ "updated": "2026-11-30T13:55:53.576356+00:00",
  "government": "Labour",
  "articles": [
   {
+   "id": "ccf33872bc81a4eb",
+   "title": "MoD’s disastrous £8.5bn Ajax armoured vehicle just doesn’t work, damning report finds",
+   "summary": "The excoriating government review lists a litany of problems with the £8.5 billion Ajax armoured vehicle, but it has been granted further £2.2 billion funding this week",
+   "url": "https://www.independent.co.uk/news/uk/politics/ajax-british-army-mod-defence-drone-b3093886.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-11-30T13:48:39+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "b5d33ad6030059ee",
+   "title": "No 10 piles pressure on Channel 4 over Huw Edwards documentary",
+   "summary": "Channel 4 is set to air a new documentary which follows the disgraced newsreader as he navigates life after his conviction",
+   "url": "https://www.independent.co.uk/news/uk/politics/channel-4-huw-edwards-documentary-downing-street-b3093892.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-11-30T13:07:11+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "bf5bd063ee65e652",
+   "title": "How vaping duty stamps work",
+   "summary": "Find out what vaping duty stamps are, how to purchase them, the digital processes and transitional arrangements.",
+   "url": "https://www.gov.uk/guidance/how-vaping-duty-stamps-work",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "detailed_guide",
+   "party_voice": "",
+   "published": "2026-11-30T13:06:25Z",
+   "parties": [],
+   "topics": [],
+   "tax": [
+    "Fuel and duties"
+   ],
+   "countries": []
+  },
+  {
+   "id": "1186caab6eeb0593",
+   "title": "Robert Buckland: Should SEN be a case of Alice through the looking glass, or delivering fair outcomes?",
+   "summary": "Britain has made binding promises to disabled children and their families. Making them enforceable is a test of the rule of law. The post Robert Buckland: Should SEN be a case of Alice through the looking glass, or delivering fair outcomes? appeared first on Conservative Home .",
+   "url": "https://conservativehome.com/2026/11/30/robert-buckland-should-sen-be-a-case-of-alice-through-the-looking-glass-or-delivering-fair-outcomes/",
+   "source": "ConservativeHome",
+   "group": "Party voices",
+   "party_voice": "Conservative",
+   "published": "2026-11-30T13:00:49+00:00",
+   "dateonly": false,
+   "parties": [
+    "Conservative"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "68212e5801770f64",
+   "title": "External temporary storage facilities codes for Data Element 5/23 of the Customs Declaration Service",
+   "summary": "Find the codes which can be used in Data Element 5/23 to identify the location where the goods may be examined for an external temporary storage facility (ETSF) (Appendix 16F).",
+   "url": "https://www.gov.uk/government/publications/external-temporary-storage-facilities-codes-for-data-element-523-of-the-customs-declaration-service",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "guidance",
+   "party_voice": "",
+   "published": "2026-11-30T12:47:06Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "37e74ec66993b475",
+   "title": "List of approved professional organisations and learned societies (List 3)",
+   "summary": "Check this list of professional bodies to see if you can claim tax relief on your fees or subscriptions.",
+   "url": "https://www.gov.uk/government/publications/professional-bodies-approved-for-tax-relief-list-3",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "guidance",
+   "party_voice": "",
+   "published": "2026-11-30T12:44:36Z",
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "349066f1f77eb530",
+   "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+   "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-11-30T12:22:00+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Tax and spending",
+    "Energy bills"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "1e2d24ad54c3a504",
+   "title": "GDP international comparisons: Economic indicators",
+   "summary": "GDP measures the size of the economy. Find the latest GDP growth data for the UK and comparisons with other G7 economies.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/sn02784/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-11-30T12:13:35+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Economy"
+   ],
+   "tax": [],
+   "countries": [
+    "G7 / G20"
+   ]
+  },
+  {
+   "id": "2f4eae0f117c107e",
+   "title": "Some Scots in higher council tax bands to get £100 energy payment",
+   "summary": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
+   "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-11-30T11:56:56+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Tax and spending",
+    "Elections"
+   ],
+   "tax": [
+    "Council tax"
+   ],
+   "countries": []
+  },
+  {
+   "id": "a0741aeafcaa9804",
+   "title": "Pay your Economic Crime Levy",
+   "summary": "How to pay the Economic Crime Levy, and how long it takes for your payment to reach HMRC.",
+   "url": "https://www.gov.uk/guidance/pay-your-economic-crime-levy",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "detailed_guide",
+   "party_voice": "",
+   "published": "2026-11-30T11:56:14Z",
+   "parties": [],
+   "topics": [
+    "Economy"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "48f740ae9a0c7801",
+   "title": "Pay Pillar 2 top-up taxes (Domestic Top-up Tax and Multinational Top-up Tax)",
+   "summary": "How to pay Pillar 2 top-up taxes, and how long it takes for your payment to reach HMRC.",
+   "url": "https://www.gov.uk/guidance/pay-pillar-2-top-up-taxes-domestic-top-up-tax-and-multinational-top-up-tax",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "detailed_guide",
+   "party_voice": "",
+   "published": "2026-11-30T11:52:49Z",
+   "parties": [],
+   "topics": [
+    "Tax and spending",
+    "Economy"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "12b6de7220d79c1c",
+   "title": "Every Labour MP who has backed rejoining the EU - and those who have said UK should stay out",
+   "summary": "Andy Burnham’s deal with the EU has reopened the national debate on Brexit",
+   "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-labour-mps-uk-eu-rejoin-brexit-b3090349.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-11-30T11:52:30+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Europe"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "c0e424cfa1d25893",
+   "title": "How to register and use the Excise Movement and Control System",
+   "summary": "When you must use the Excise Movement and Control System (EMCS), and how to register and enrol.",
+   "url": "https://www.gov.uk/guidance/excise-movement-and-control-system-how-to-register-and-use",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "detailed_guide",
+   "party_voice": "",
+   "published": "2026-11-30T11:42:54Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "2cb2c35e207c2df4",
+   "title": "Check genuine HMRC contact that uses more than one communication method",
+   "summary": "Check recent contacts from HMRC to help you decide if a suspicious email, phone call, text or letter could be a scam.",
+   "url": "https://www.gov.uk/guidance/check-genuine-hmrc-contact-that-uses-more-than-one-communication-method",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "detailed_guide",
+   "party_voice": "",
+   "published": "2026-11-30T11:35:54Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "a86d8b23f89330b1",
+   "title": "Hate Crime Statistics",
+   "summary": "This briefing paper looks at Hate Crime in England & Wales using figures provided by the Crime Survey of England and Wales (CSEW) and the Police Recorded Crime Series. The paper also presents data on hate crime rates per 100,000 population in each police force area and for each hate crime strand.…",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-8537/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-11-30T11:35:47+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "e2c8b78b2e51901c",
+   "title": "Edition 9: Making Tax Digital for Income Tax — software developer newsletter",
+   "summary": "HMRC's newsletter for software developers for Making Tax Digital for Income Tax.",
+   "url": "https://www.gov.uk/government/publications/edition-9-making-tax-digital-for-income-tax-software-developer-newsletter",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "correspondence",
+   "party_voice": "",
+   "published": "2026-11-30T11:07:49Z",
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [
+    "Income tax"
+   ],
+   "countries": []
+  },
+  {
+   "id": "e9d4b7a8ea8203b6",
+   "title": "Jayne Almond and Ciaran Martin appointed as non-executive members of the OBR",
+   "summary": "The Chancellor of the Exchequer has approved the appointment of Jayne Almond and Ciaran Martin as non-executive members of the Office for Budget Responsibility’s Oversight Board. They will take up their roles shortly, joining Baroness Hogg, the Chair of the Oversight Board, and bringing the OBR’s…",
+   "url": "https://obr.uk/jayne-almond-and-ciaran-martin-appointed-as-non-executive-members-of-the-obr/",
+   "source": "Office for Budget Responsibility",
+   "group": "Tax and fiscal",
+   "party_voice": "",
+   "published": "2026-11-30T11:02:04+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "6334356afeac7496",
+   "title": "Pay excise duty without a guarantee",
+   "summary": "Find out if you can use the Excise Payment Security System when paying the duty due on excise goods released for consumption in the UK.",
+   "url": "https://www.gov.uk/guidance/pay-excise-duty-without-a-guarantee",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "detailed_guide",
+   "party_voice": "",
+   "published": "2026-11-30T11:00:33Z",
+   "parties": [],
+   "topics": [
+    "Economy"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "0e4df8a12346a47b",
+   "title": "Calum Davies: The Senedd is not a true parliament",
+   "summary": "At the heart of it all, this debacle shows the Senedd is not a true parliament. It is simply unimaginable that the Speaker of the House of Commons would have taken this action – indeed, questions on this matter have been asked in the House to no fanfare. The post Calum Davies: The Senedd is not a…",
+   "url": "https://conservativehome.com/2026/11/30/calum-davies-the-senedd-is-not-a-true-parliament/",
+   "source": "ConservativeHome",
+   "group": "Party voices",
+   "party_voice": "Conservative",
+   "published": "2026-11-30T11:00:02+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "a1743bd7707644d8",
+   "title": "Office for Budget Responsibility appoints two new non-executive members",
+   "summary": "The Chancellor has approved the appointment of Jayne Almond and Ciaran Martin as non-executive members of the Office for Budget Responsibility’s (OBR) Oversight Board.",
+   "url": "https://www.gov.uk/government/news/office-for-budget-responsibility-appoints-two-new-non-executive-members--2",
+   "source": "HMT",
+   "group": "Government",
+   "kind": "news_story",
+   "party_voice": "",
+   "published": "2026-11-30T11:00:00Z",
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "82650b4da818dcdf",
+   "title": "AI regulation in the UK",
+   "summary": "This briefing provides an introduction to artificial intelligence (AI) and how it is regulated in the UK.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10003/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-11-30T10:43:56+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "15053296d22646b0",
+   "title": "Apply to claim compensation for Childcare service issues",
+   "summary": "Apply for compensation if you’ve been unable to access Tax-Free Childcare or free childcare for working parents because of technical issues.",
+   "url": "https://www.gov.uk/guidance/apply-to-claim-compensation-for-childcare-service-issues",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "detailed_guide",
+   "party_voice": "",
+   "published": "2026-11-30T10:37:34Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "1171c1510fbe3ffb",
+   "title": "UK economy could get huge boost from small firms - here’s how",
+   "summary": "Andy Burnham, the prime minister, is seeking to increase UK trade with the EU",
+   "url": "https://www.independent.co.uk/news/business/uk-economy-eu-trade-andy-burnham-sme-b3092244.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-11-30T10:36:00+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Party leadership",
+    "Europe"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "3952fcb6683b1362",
+   "title": "Check when you need to pay anti-dumping, countervailing and safeguard duties",
+   "summary": "Find out if anti-dumping duty, countervailing duty and safeguard measures apply to your goods and how to claim a repayment.",
+   "url": "https://www.gov.uk/guidance/check-when-you-need-to-pay-anti-dumping-countervailing-and-safeguard-duties",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "detailed_guide",
+   "party_voice": "",
+   "published": "2026-11-30T10:20:38Z",
+   "parties": [],
+   "topics": [
+    "Economy"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "1686515cb44ee39e",
+   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+   "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+   "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-11-30T10:17:10+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": [
+    "United States"
+   ]
+  },
+  {
+   "id": "72d697f951652922",
+   "title": "Should I fix my energy bill? Four things to consider as prices soar",
+   "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+   "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-11-30T10:13:20+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Energy bills"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "fffe517dbe955618",
+   "title": "Poundland sale risks being torpedoed by row over Dealz chain",
+   "summary": "A sale of Poundland to a single buyer is at risk of being torpedoed by a dispute over the use of the Dealz brand by its shops in Ireland.",
+   "url": "https://news.sky.com/story/poundland-sale-risks-being-torpedoed-by-row-over-dealz-chain-13618301",
+   "source": "Sky News Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-11-30T10:05:00+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": [
+    "Ireland"
+   ]
+  },
+  {
+   "id": "ec248918baa6890d",
+   "title": "Britain must boost presence in ‘warfighting’ space, Tony Blair warns",
+   "summary": "New report warns Britain risks falling behind in space warfare",
+   "url": "https://www.independent.co.uk/news/uk/politics/tony-blair-william-hague-space-warfare-b3093729.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-11-30T09:46:13+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "7c217d3a7896db3c",
+   "title": "Are you paying too much tax? Here's how to check",
+   "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
+   "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-11-30T09:33:20+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "02705d98ac1b4eb0",
+   "title": "Self Assessment technical specifications (2026) for partnership returns",
+   "summary": "Use this technical documentation for partnership returns if you’re a software developer working with the Self Assessment online service.",
+   "url": "https://www.gov.uk/government/publications/self-assessment-technical-specifications-2026-for-partnership-returns",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "guidance",
+   "party_voice": "",
+   "published": "2026-11-30T09:32:50Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "49d82f725707df40",
+   "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
+   "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+   "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-11-30T09:30:36+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "f547d3798ddab18d",
+   "title": "HM Treasury's Statement on Bank Sepah International Plc",
+   "summary": "HM Treasury statement on Bank Sepah International Plc’s application for administration",
+   "url": "https://www.gov.uk/government/news/hm-treasurys-statement-on-bank-sepah-international-plc",
+   "source": "HMT",
+   "group": "Government",
+   "kind": "news_story",
+   "party_voice": "",
+   "published": "2026-11-30T09:30:25Z",
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "85d8cdd906b23fd0",
+   "title": "HMRC: spending over £25,000",
+   "summary": "All data on departmental spending over £25,000.",
+   "url": "https://www.gov.uk/government/collections/hmrc-spending-over-25000",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "document_collection",
+   "party_voice": "",
+   "published": "2026-11-30T09:30:00Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "44163372d0d9593b",
+   "title": "Tax-Free Childcare Statistics September 2026",
+   "summary": "These statistics provide information about families using Tax-Free Childcare",
+   "url": "https://www.gov.uk/government/statistics/tax-free-childcare-statistics-september-2026",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "official_statistics",
+   "party_voice": "",
+   "published": "2026-11-30T09:19:19Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "1c68d557473f7186",
+   "title": "Nursing staff",
+   "summary": "There will be a Westminster Hall debate on nursing staff on Tuesday 1 December 2026. This debate will be led by James Naish MP.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12316/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-11-30T09:16:43+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "db6d66399b028761",
+   "title": "The Domestic Abuse Protection Orders (Amendment) Bill 2026-27",
+   "summary": "MPs will consider the Domestic Abuse Protection Orders (Amendment) Bill 2026-27 on 4 December 2026. It is a Private Member's Bill (Ballot Bill) sponsored by Jessica Toale MP.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12328/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-11-30T09:13:33+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "2f2e3e38d2d07326",
+   "title": "UK-Israel relations 2026: E1 settlement plan, trade and sanctions",
+   "summary": "The UK announced measures in response to Israeli settlement construction and violent settlers in the occupied West Bank. Israel has taken four steps in response.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12195/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-11-30T09:07:04+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "38bffb893b5bf022",
+   "title": "Self Assessment technical specifications (2026) for individual returns",
+   "summary": "Use this technical documentation for individual returns if you're a software developer working with the Self Assessment online service.",
+   "url": "https://www.gov.uk/government/publications/self-assessment-technical-specifications-2026-for-individual-returns",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "guidance",
+   "party_voice": "",
+   "published": "2026-11-30T09:05:18Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "699776dd97ccae0c",
+   "title": "'Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject",
+   "summary": "Prime Minister Andy Burnham says the current education system in England is \"built for some but not all\".",
+   "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-11-30T09:03:40+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Party leadership"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "78fd0d27a24ad0a3",
+   "title": "Find out who has been granted a utility direction",
+   "summary": "Check who's been granted a Climate Change Levy (CCL) utility direction for gas and electricity, so you can decide whether to charge CCL.",
+   "url": "https://www.gov.uk/government/publications/find-out-who-has-been-granted-a-utility-direction",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "guidance",
+   "party_voice": "",
+   "published": "2026-11-30T08:59:59Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "f96e62192e11f368",
+   "title": "US finance giants to back new British Defence Finance Charter",
+   "summary": "A cluster of American finance giants will this week sign a pact backing the British defence sector as the government seeks to allay concerns about the scale of private investment in the industry.",
+   "url": "https://news.sky.com/story/us-finance-giants-to-back-new-british-defence-finance-charter-13618276",
+   "source": "Sky News Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-11-30T08:53:00+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Defence"
+   ],
+   "tax": [],
+   "countries": [
+    "United States"
+   ]
+  },
+  {
+   "id": "7117d777d56f3433",
+   "title": "Financial markets: Economic indicators",
+   "summary": "The price of shares and commodities can help show the health of the economy. Find the latest data on the prices of shares, oil and gold.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/sn05207/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-11-30T08:52:11+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "5deb14574606c02d",
+   "title": "Insolvency (VAT Notice 700/56)",
+   "summary": "Find out how to account for VAT and who to contact if you're an insolvency practitioner and you're appointed over insolvent VAT-registered businesses.",
+   "url": "https://www.gov.uk/guidance/insolvency-and-vat-notice-70056",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "detailed_guide",
+   "party_voice": "",
+   "published": "2026-11-30T08:51:23Z",
+   "parties": [],
+   "topics": [],
+   "tax": [
+    "VAT"
+   ],
+   "countries": []
+  },
+  {
+   "id": "c870ec5e0f7216c5",
+   "title": "Cysylltu â CThEF yn ddiogel yn Gymraeg drwy ddefnyddio’r ffurflen ymholiadau cyffredinol",
+   "summary": "Defnyddiwch y ffurflen ymholiadau cyffredinol hon i ofyn i CThEF am gael ragor o wybodaeth am drethi, Budd-dal Plant, Gofal Plant sy’n Rhydd o Dreth, Yswiriant Gwladol neu wasanaethau ar-lein CThEF eraill.",
+   "url": "https://www.gov.uk/guidance/cysylltu-a-cthef-yn-ddiogel-yn-gymraeg-drwy-ddefnyddior-ffurflen-ymholiadau-cyffredinol",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "detailed_guide",
+   "party_voice": "",
+   "published": "2026-11-30T08:50:26Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "4da4d0dd7b3dfe9c",
+   "title": "Languages and humanities no longer compulsory in major curriculum overhaul",
+   "summary": "The new subjects, expected to be introduced from 2029, will cover areas such as robotics, AI and agriculture",
+   "url": "https://www.independent.co.uk/news/uk/politics/lucy-powell-curriculum-education-schools-language-humanities-b3093439.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-11-30T08:47:46+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "3e92f0c1c5ac4e22",
+   "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
+   "summary": "The party argues smart glasses should only be sold to blind or partially sighted people.",
+   "url": "https://www.bbc.co.uk/news/articles/cke893p1zz86o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-11-30T08:13:33+00:00",
+   "dateonly": false,
+   "parties": [
+    "Liberal Democrat"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "f3ca5fceed9ef95a",
+   "title": "Find out how HMRC use Promoter Action Notices (PANs)",
+   "summary": "Find out about HMRC guidance on sections 166 to 176 of the Finance Act 2026, which introduces Promoter Action Notices (PANs).",
+   "url": "https://www.gov.uk/government/publications/find-out-how-hmrc-use-promoter-action-notices-pans",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "policy_paper",
+   "party_voice": "",
+   "published": "2026-11-30T07:55:45Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "ddecaaea1e1d8c07",
+   "title": "Chancellor to warn households to fix energy bills before January price surge",
+   "summary": "Healey announced last month that around 20 million households in council tax bands A to D would be given £100 in January toward their energy bills",
+   "url": "https://www.independent.co.uk/news/uk/politics/john-healey-fix-energy-rates-b3093584.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-11-30T07:32:47+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Tax and spending",
+    "Elections",
+    "Energy bills"
+   ],
+   "tax": [
+    "Council tax"
+   ],
+   "countries": []
+  },
+  {
+   "id": "9275113a1602eb0d",
+   "title": "Is Badenoch turning her back on Lib Dem voters?",
+   "summary": "Badenoch’s strategy with the Covenant signals a desire to go on the attack, and take aim at both sides, albeit in markedly different ways. It signals a party that is still very much willing to fight for its survival. We have no God given right to exist. Just because we have existed for nearly 200…",
+   "url": "https://conservativehome.com/2026/11/30/is-badenoch-turning-her-back-on-lib-dem-voters/",
+   "source": "ConservativeHome",
+   "group": "Party voices",
+   "party_voice": "Conservative",
+   "published": "2026-11-30T07:00:51+00:00",
+   "dateonly": false,
+   "parties": [
+    "Conservative",
+    "Liberal Democrat"
+   ],
+   "topics": [
+    "Elections"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "609e3516545f877a",
+   "title": "Netflix users will be forced to pay BBC licence fee in huge shake-up",
+   "summary": "The Independent first revealed plans for a so-called ‘YouTube tax’ in October, designed to support the BBC amid fears millions would stop paying the licence fee",
+   "url": "https://www.independent.co.uk/news/uk/politics/netflix-bbc-uk-licence-fee-disney-b3093675.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-11-30T06:38:53+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Tax and spending",
+    "Economy"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "dec5e07bfedabbdd",
+   "title": "Matthew Jeffery: The Death of Liberty – do Conservatives even care?",
+   "summary": "Why have we, as Conservatives, allowed so much of our liberty to be eroded? And why, when its defence should be central to our political philosophy, are we so quiet today? It is time we woke up The post Matthew Jeffery: The Death of Liberty – do Conservatives even care? appeared first on…",
+   "url": "https://conservativehome.com/2026/11/30/matthew-jeffery-the-death-of-liberty-do-conservatives-even-care/",
+   "source": "ConservativeHome",
+   "group": "Party voices",
+   "party_voice": "Conservative",
+   "published": "2026-11-30T06:30:46+00:00",
+   "dateonly": false,
+   "parties": [
+    "Conservative"
+   ],
+   "topics": [
+    "Defence"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "aea494e13504f54c",
+   "title": "Kevin Hollinrake: Our Candidates’ Covenant is not ‘coercion’ it’s plain common sense",
+   "summary": "We have a leader with a clear vision, a plan to fix the country and a party that knows what it stands for. Now we must show voters that we have the unity, discipline and seriousness to deliver it. The post Kevin Hollinrake: Our Candidates’ Covenant is not ‘coercion’ it’s plain common sense appeared…",
+   "url": "https://conservativehome.com/2026/11/30/kevin-hollinrake-our-candidates-covenant-is-not-coercion-its-plain-common-sense/",
+   "source": "ConservativeHome",
+   "group": "Party voices",
+   "party_voice": "Conservative",
+   "published": "2026-11-30T06:20:29+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Elections",
+    "Party leadership"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "73a73ada96babc55",
+   "title": "Douglas Pullen: Delivering for Lichfield",
+   "summary": "This year, we opened an £11 million leisure centre, complete with a six-lane swimming pool, gym, studios and sports pitches. It wasn’t delivered by announcing another consultation or issuing a press release. It was delivered by making difficult decisions, finding the money, and working through the…",
+   "url": "https://conservativehome.com/2026/11/30/douglas-pullen-delivering-for-lichfield/",
+   "source": "ConservativeHome",
+   "group": "Party voices",
+   "party_voice": "Conservative",
+   "published": "2026-11-30T06:10:01+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "9ff5b767d92aeaa3",
+   "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+   "summary": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
+   "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-11-30T06:07:45+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "1803012b8b5926c7",
+   "title": "Landlords must tackle social housing 'risks' faster under new rules",
+   "summary": "Landlords will have to act more quickly to tackle \"significant risks\" in social housing, including excess cold and heat.",
+   "url": "https://news.sky.com/story/landlords-must-tackle-significant-risks-in-social-housing-more-quickly-under-new-rules-13618231",
+   "source": "Sky News Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-11-30T04:26:00+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Housing"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "9e7713eea6ce380e",
+   "title": "'Vocational' GCSEs to be confirmed as part of 'once-in-a-generation' reform",
+   "summary": "The government says it will make school \"unmissable\" for all children\" with its \"once-in-a-generation reform\" to the curriculum.",
+   "url": "https://news.sky.com/story/government-will-make-school-unmissable-with-once-in-a-generation-reform-13618230",
+   "source": "Sky News Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-11-30T03:39:00+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "ccabe31084ea7049",
+   "title": "Why a bottled water scare has exposed India's struggle for safe drinking water",
+   "summary": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
+   "url": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-11-30T00:20:52+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": [
+    "India"
+   ]
+  },
+  {
    "id": "85d0506543553f9e",
-   "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+   "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
    "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
    "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
@@ -15,23 +964,6 @@
    "parties": [],
    "topics": [
     "Economy"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "7c217d3a7896db3c",
-   "title": "What's a tax code? And why you should check yours",
-   "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
-   "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-11-30T00:01:31+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Tax and spending"
    ],
    "tax": [],
    "countries": []
@@ -50,6 +982,23 @@
     "Labour"
    ],
    "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "c8e22ce739f4bc8c",
+   "title": "Scottish Budget 2027–28: the outlook for Scottish Government funding",
+   "summary": "",
+   "url": "https://ifs.org.uk/articles/scottish-budget-2027-28-outlook-scottish-government-funding",
+   "source": "Institute for Fiscal Studies",
+   "group": "Tax and fiscal",
+   "party_voice": "",
+   "published": "2026-11-30T00:00:00+00:00",
+   "dateonly": true,
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
    "tax": [],
    "countries": []
   },
@@ -85,11 +1034,11 @@
   },
   {
    "id": "cc083e05e87411c0",
-   "title": "DWP still 'working to bring services back online' after cyber attack locked out millions",
+   "title": "DWP to deploy extra staff to operate helplines after cyber attack locked out millions",
    "summary": "The Department for Work and Pensions (DWP) has said it is still \"working to bring services back online as safely as possible\" after a cyber attack.",
    "url": "https://news.sky.com/story/dwp-still-working-to-bring-services-back-online-after-cyber-attack-locked-out-millions-13618122",
-   "source": "Sky News Politics",
-   "group": "News",
+   "source": "Sky News Business",
+   "group": "Economy news",
    "party_voice": "",
    "published": "2026-11-29T18:31:00+00:00",
    "dateonly": false,
@@ -650,7 +1599,7 @@
    "group": "Government",
    "kind": "policy_paper",
    "party_voice": "",
-   "published": "2026-11-27T16:36:08Z",
+   "published": "2026-11-27T16:36:00Z",
    "parties": [],
    "topics": [
     "Tax and spending",
@@ -3677,25 +4626,6 @@
    ]
   },
   {
-   "id": "12b6de7220d79c1c",
-   "title": "Every Labour MP who has backed rejoining the EU - and those who have said UK should stay out",
-   "summary": "Andy Burnham said his deal with the EU would ‘pave the way for further discussions’",
-   "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-labour-mps-uk-eu-rejoin-brexit-b3090349.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-25T16:40:43+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Europe"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "6f7fbcd1e9e05118",
    "title": "Strategic Litigation Against Public Participation (No 2) Bill 2026-27",
    "summary": "The Strategic Litigation Against Public Participation (No. 2) Bill is a private member’s bill introduced in the House of Commons by Sir John Whittingdale on 17 June 2026. It is scheduled to have second reading on 27 November 2026.",
@@ -3838,21 +4768,6 @@
    "kind": "guidance",
    "party_voice": "",
    "published": "2026-11-25T14:28:19Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "1c68d557473f7186",
-   "title": "Nursing staff",
-   "summary": "There will be a Westminster Hall debate on nursing staff on Tuesday 1 December 2026. This debate will be led by James Nish MP.",
-   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12316/",
-   "source": "House of Commons Library",
-   "group": "Analysis",
-   "party_voice": "",
-   "published": "2026-11-25T14:26:06+00:00",
-   "dateonly": false,
    "parties": [],
    "topics": [],
    "tax": [],
@@ -4243,23 +5158,6 @@
    ]
   },
   {
-   "id": "72d697f951652922",
-   "title": "Energy bills will soar - here's how you can ease the pain",
-   "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
-   "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-11-25T10:42:20+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Energy bills"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "6cab02ee1258b022",
    "title": "Andy Burnham acts to end non-disclosure agreements silencing abuse victims after Russell Brand conviction",
    "summary": "The prime minister argued that powerful men should no longer be able to use their fame and wealth to get away with abuse",
@@ -4386,21 +5284,6 @@
    "source": "HMRC",
    "group": "Government",
    "kind": "document_collection",
-   "party_voice": "",
-   "published": "2026-11-25T09:30:08Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "44163372d0d9593b",
-   "title": "Tax-Free Childcare Statistics September 2026",
-   "summary": "These statistics provide information about families using Tax-Free Childcare",
-   "url": "https://www.gov.uk/government/statistics/tax-free-childcare-statistics-september-2026",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "official_statistics",
    "party_voice": "",
    "published": "2026-11-25T09:30:08Z",
    "parties": [],
@@ -6963,21 +7846,6 @@
    "countries": []
   },
   {
-   "id": "68212e5801770f64",
-   "title": "External temporary storage facilities codes for Data Element 5/23 of the Customs Declaration Service",
-   "summary": "Find the codes which can be used in Data Element 5/23 to identify the location where the goods may be examined for an external temporary storage facility (ETSF) (Appendix 16F).",
-   "url": "https://www.gov.uk/government/publications/external-temporary-storage-facilities-codes-for-data-element-523-of-the-customs-declaration-service",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "guidance",
-   "party_voice": "",
-   "published": "2026-11-23T11:01:57Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "4b5f997b84b12de2",
    "title": "Thomas Heald: Why are we making it so difficult for younger people to become councillors?",
    "summary": "With the next local elections approaching, political parties will understandably be concerned about how many seats they might win. But we should also be concerned about who is standing. Councils make decisions that affect every generation. They should benefit from the experience and perspectives of…",
@@ -9109,21 +9977,6 @@
    "topics": [
     "Europe"
    ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "7117d777d56f3433",
-   "title": "Financial markets: Economic indicators",
-   "summary": "The price of shares and commodities can help show the health of the economy. Find the latest data on the prices of shares, oil and gold.",
-   "url": "https://commonslibrary.parliament.uk/research-briefings/sn05207/",
-   "source": "House of Commons Library",
-   "group": "Analysis",
-   "party_voice": "",
-   "published": "2026-11-20T12:29:53+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
    "tax": [],
    "countries": []
   },
@@ -14404,832 +15257,6 @@
    "topics": [],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "09fab27d7ac9b0b5",
-   "title": "Income Record Viewer for agents: service availability and issues",
-   "summary": "Check the availability and any issues affecting the Income Record Viewer for agents service.",
-   "url": "https://www.gov.uk/government/publications/income-record-viewer-for-agents-service-availability-and-issues",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "guidance",
-   "party_voice": "",
-   "published": "2026-11-17T13:38:39Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "1f182f0378272f86",
-   "title": "Where do people want to see Britain’s climate action plan working? On their own doorstep | Miatta Fahnbulleh",
-   "summary": "I am at Cop31 – concerned about the crisis around the world, but mindful that voters want jobs, warmer homes and cheaper prices Miatta Fahnbulleh is the UK secretary of state for energy security and net zero In this cold weather, it is easy to forget that Britain has just been through its hottest…",
-   "url": "https://www.theguardian.com/commentisfree/2026/nov/17/britain-climate-action-plan-working-cop31-voters-jobs-home-prices",
-   "source": "Guardian Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-17T13:32:44+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Economy",
-    "Elections",
-    "Housing",
-    "Energy bills"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "7cd560db7808dc6c",
-   "title": "Government Functional Standard GovS 006: Finance",
-   "summary": "The purpose of this government standard is to set expectations for the effective management and use of public funds.",
-   "url": "https://www.gov.uk/government/publications/government-finance-standards-page",
-   "source": "GFF",
-   "group": "Government",
-   "kind": "standard",
-   "party_voice": "",
-   "published": "2026-11-17T13:24:07Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "ba08a112b724fe0e",
-   "title": "Fire stations",
-   "summary": "This publication is intended for Valuation Officers. It may contain links to internal resources that are not available through this version.",
-   "url": "https://www.gov.uk/guidance/rating-manual-section-6-part-3-valuation-of-all-property-classes/fire-stations",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "manual_section",
-   "party_voice": "",
-   "published": "2026-11-17T13:15:20Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "8787c40c83007c60",
-   "title": "Rating Manual section 5a: valuation of all property classes",
-   "summary": "Guidance for Valuation Officers.",
-   "url": "https://www.gov.uk/guidance/rating-manual-section-6-part-3-valuation-of-all-property-classes",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "manual",
-   "party_voice": "",
-   "published": "2026-11-17T13:15:19Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "a8dec2115bc4f778",
-   "title": "Trade and commercial contacts for Community System Providers",
-   "summary": "Find trade and commercial contacts for Community System Providers (CSPs).",
-   "url": "https://www.gov.uk/government/publications/chief-trade-and-commercial-contacts-for-community-service-providers",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "guidance",
-   "party_voice": "",
-   "published": "2026-11-17T13:04:43Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "8ed1ad7e764539b4",
-   "title": "Youth unemployment statistics",
-   "summary": "This briefing presents the latest statistics on youth unemployment in the UK as well as comparisons with other OECD countries.",
-   "url": "https://commonslibrary.parliament.uk/research-briefings/youth-unemployment-statistics/",
-   "source": "House of Commons Library",
-   "group": "Analysis",
-   "party_voice": "",
-   "published": "2026-11-17T13:03:53+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Economy"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "99a543909e1a93ee",
-   "title": "Max Thompson: The Conversion Practices Bill is an attack on parents and children",
-   "summary": "When Sir Keir Starmer entered Downing Street he promised that Labour would tread more lightly on the lives of the public. That promise has been broken repeatedly, and this Bill is the most egregious example. Ministers do not know better than parents, and neither do the activist judges. The post Max…",
-   "url": "https://conservativehome.com/2026/11/17/max-thompson-the-conversion-practices-bill-is-an-attack-on-parents-and-children/",
-   "source": "ConservativeHome",
-   "group": "Party voices",
-   "party_voice": "Conservative",
-   "published": "2026-11-17T13:00:30+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "e4e77a9742b7dcb4",
-   "title": "Age instead of need drives Alan Milburn’s new reforms. Welcome to the two-tier welfare state | Frances Ryan",
-   "summary": "The long-awaited plan to address youth unemployment in the UK has positive aspects, but it will cause huge anxiety for young people with disabilities Continue reading...",
-   "url": "https://www.theguardian.com/commentisfree/2026/nov/17/alan-milburn-reforms-two-tier-welfare-state-disabilities",
-   "source": "Guardian Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-17T12:58:34+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Economy"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "83afb906d667a7ed",
-   "title": "UK overseas trade in goods statistics: December 2027",
-   "summary": "This publication provides details of the overseas trade in goods statistics (OTS) of the UK. They are a comprehensive dataset covering the UK's trade in goods at country and product level. They provide both aggregated and detailed data for over 9,000 commodities and more than 200 partner countries.",
-   "url": "https://www.gov.uk/government/statistics/announcements/uk-overseas-trade-in-goods-statistics-december-2027",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "national_statistics_announcement",
-   "party_voice": "",
-   "published": "2026-11-17T12:44:48Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "efa30063c52dff09",
-   "title": "UK regional trade in goods statistics, first quarter, January to March 2027",
-   "summary": "This quarterly release is a disaggregation of the UK overseas trade in goods statistics with further breakdown to nine English Government Regions, Scotland, Wales and Northern Ireland.",
-   "url": "https://www.gov.uk/government/statistics/announcements/uk-regional-trade-in-goods-statistics-first-quarter-january-to-march-2027",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "national_statistics_announcement",
-   "party_voice": "",
-   "published": "2026-11-17T12:43:52Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "Ireland"
-   ]
-  },
-  {
-   "id": "c999b59f4c0335e5",
-   "title": "UK overseas trade in goods statistics: November 2027",
-   "summary": "This publication provides details of the overseas trade in goods statistics (OTS) of the UK. They are a comprehensive dataset covering the UK's trade in goods at country and product level. They provide both aggregated and detailed data for over 9,000 commodities and more than 200 partner countries.",
-   "url": "https://www.gov.uk/government/statistics/announcements/uk-overseas-trade-in-goods-statistics-november-2027",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "national_statistics_announcement",
-   "party_voice": "",
-   "published": "2026-11-17T12:43:23Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "3e07271339626bc5",
-   "title": "Government must act now or lose Royal Mail, former minister warns",
-   "summary": "The former business secretary says \"undercutting\" by rivals will make Royal Mail \"unviable\".",
-   "url": "https://www.bbc.co.uk/news/articles/cjvg26p3z2gdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-17T12:43:07+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "3fb0bfa959dc5073",
-   "title": "Blackstone in talks to back giant NBA Europe arena fund",
-   "summary": "Blackstone, the American investment firm, is among a pack of global financial behemoths in talks to help fund an arena construction blitz as part of the National Basketball Association’s (NBA) launch into Europe.",
-   "url": "https://news.sky.com/story/blackstone-in-talks-to-back-giant-nba-europe-arena-fund-13613216",
-   "source": "Sky News Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-11-17T12:43:00+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Europe"
-   ],
-   "tax": [],
-   "countries": [
-    "United States"
-   ]
-  },
-  {
-   "id": "0a3eb188a6aef761",
-   "title": "UK overseas trade in goods statistics: October 2027",
-   "summary": "This publication provides details of the overseas trade in goods statistics (OTS) of the UK. They are a comprehensive dataset covering the UK's trade in goods at country and product level. They provide both aggregated and detailed data for over 9,000 commodities and more than 200 partner countries.",
-   "url": "https://www.gov.uk/government/statistics/announcements/uk-overseas-trade-in-goods-statistics-october-2027",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "national_statistics_announcement",
-   "party_voice": "",
-   "published": "2026-11-17T12:40:47Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "aa3856128eb1b8a5",
-   "title": "UK regional trade in goods statistics, fourth quarter, October to December 2026",
-   "summary": "This quarterly release is a disaggregation of the UK overseas trade in goods statistics with further breakdown to nine English Government Regions, Scotland, Wales and Northern Ireland.",
-   "url": "https://www.gov.uk/government/statistics/announcements/uk-regional-trade-in-goods-statistics-fourth-quarter-october-to-december-2026",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "national_statistics_announcement",
-   "party_voice": "",
-   "published": "2026-11-17T12:40:08Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "Ireland"
-   ]
-  },
-  {
-   "id": "0eec5e7fe686c6da",
-   "title": "UK overseas trade in goods statistics: September 2027",
-   "summary": "This publication provides details of the overseas trade in goods statistics (OTS) of the UK. They are a comprehensive dataset covering the UK's trade in goods at country and product level. They provide both aggregated and detailed data for over 9,000 commodities and more than 200 partner countries.",
-   "url": "https://www.gov.uk/government/statistics/announcements/uk-overseas-trade-in-goods-statistics-september-2027",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "national_statistics_announcement",
-   "party_voice": "",
-   "published": "2026-11-17T12:37:21Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "18cb7d89dee66c8b",
-   "title": "UK overseas trade in goods statistics: August 2027",
-   "summary": "This publication provides details of the overseas trade in goods statistics (OTS) of the UK. They are a comprehensive dataset covering the UK's trade in goods at country and product level. They provide both aggregated and detailed data for over 9,000 commodities and more than 200 partner countries.",
-   "url": "https://www.gov.uk/government/statistics/announcements/uk-overseas-trade-in-goods-statistics-august-2027",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "national_statistics_announcement",
-   "party_voice": "",
-   "published": "2026-11-17T12:36:19Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "c6fe273ab62ec201",
-   "title": "Where are the most jobs for 18-24 year-olds?",
-   "summary": "How many jobs are there where you live and in which sectors are you most likely to find an opening?",
-   "url": "https://www.bbc.co.uk/news/articles/cw3djdjk5d7ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-11-17T12:35:53+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Economy"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "3bdc8b5de3ed208e",
-   "title": "UK overseas trade in goods statistics: July 2027",
-   "summary": "This publication provides details of the overseas trade in goods statistics (OTS) of the UK. They are a comprehensive dataset covering the UK's trade in goods at country and product level. They provide both aggregated and detailed data for over 9,000 commodities and more than 200 partner countries.",
-   "url": "https://www.gov.uk/government/statistics/announcements/uk-overseas-trade-in-goods-statistics-july-2027",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "national_statistics_announcement",
-   "party_voice": "",
-   "published": "2026-11-17T12:35:21Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "da4e609bff4bcc4e",
-   "title": "UK overseas trade in goods statistics: June 2027",
-   "summary": "This publication provides details of the overseas trade in goods statistics (OTS) of the UK. They are a comprehensive dataset covering the UK's trade in goods at country and product level. They provide both aggregated and detailed data for over 9,000 commodities and more than 200 partner countries.",
-   "url": "https://www.gov.uk/government/statistics/announcements/uk-overseas-trade-in-goods-statistics-june-2027",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "national_statistics_announcement",
-   "party_voice": "",
-   "published": "2026-11-17T12:32:37Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "a80719bfc9b25b75",
-   "title": "UK overseas trade in goods statistics: May 2027",
-   "summary": "This publication provides details of the overseas trade in goods statistics (OTS) of the UK. They are a comprehensive dataset covering the UK's trade in goods at country and product level. They provide both aggregated and detailed data for over 9,000 commodities and more than 200 partner countries.",
-   "url": "https://www.gov.uk/government/statistics/announcements/uk-overseas-trade-in-goods-statistics-may-2027",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "national_statistics_announcement",
-   "party_voice": "",
-   "published": "2026-11-17T12:31:41Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "594b42c9aebcc77e",
-   "title": "UK overseas trade in goods statistics: April 2027",
-   "summary": "This publication provides details of the overseas trade in goods statistics (OTS) of the UK. They are a comprehensive dataset covering the UK's trade in goods at country and product level. They provide both aggregated and detailed data for over 9,000 commodities and more than 200 partner countries.",
-   "url": "https://www.gov.uk/government/statistics/announcements/uk-overseas-trade-in-goods-statistics-april-2027--2",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "national_statistics_announcement",
-   "party_voice": "",
-   "published": "2026-11-17T12:29:55Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "b6373cf5c829340b",
-   "title": "UK overseas trade in goods statistics: March 2027",
-   "summary": "This publication provides details of the overseas trade in goods statistics (OTS) of the UK. They are a comprehensive dataset covering the UK's trade in goods at country and product level. They provide both aggregated and detailed data for over 9,000 commodities and more than 200 partner countries.",
-   "url": "https://www.gov.uk/government/statistics/announcements/uk-overseas-trade-in-goods-statistics-march-2027",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "national_statistics_announcement",
-   "party_voice": "",
-   "published": "2026-11-17T12:28:20Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "60cc397c39228304",
-   "title": "UK overseas trade in goods statistics: February 2027",
-   "summary": "This publication provides details of the overseas trade in goods statistics (OTS) of the UK. They are a comprehensive dataset covering the UK's trade in goods at country and product level. They provide both aggregated and detailed data for over 9,000 commodities and more than 200 partner countries.",
-   "url": "https://www.gov.uk/government/statistics/announcements/uk-overseas-trade-in-goods-statistics-february-2027",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "national_statistics_announcement",
-   "party_voice": "",
-   "published": "2026-11-17T12:19:55Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "21c22ea1b119fb98",
-   "title": "UK overseas trade in goods statistics: January 2027",
-   "summary": "This publication provides details of the overseas trade in goods statistics (OTS) of the UK. They are a comprehensive dataset covering the UK's trade in goods at country and product level. They provide both aggregated and detailed data for over 9,000 commodities and more than 200 partner countries.",
-   "url": "https://www.gov.uk/government/statistics/announcements/uk-overseas-trade-in-goods-statistics-january-2027",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "national_statistics_announcement",
-   "party_voice": "",
-   "published": "2026-11-17T12:18:40Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "0a0e369d3f8b767c",
-   "title": "Ed Miliband announces first sanctions on Israeli firms working in West Bank",
-   "summary": "Move is designed to hinder building of more illegal settlements, which Foreign Office says Israel has ‘refused to clamp down on’ UK politics live – latest updates Ed Miliband has announced the first set of sanctions against Israeli companies planning to build illegal settlements in the West Bank,…",
-   "url": "https://www.theguardian.com/world/2026/nov/17/ed-miliband-israel-west-bank-settlements-sanctions",
-   "source": "Guardian Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-17T12:18:08+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Housing"
-   ],
-   "tax": [],
-   "countries": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "b62644ad304669e8",
-   "title": "Apply for an agent services account",
-   "summary": "Apply for an agent services account (ASA) to register with HMRC as a tax adviser and use certain HMRC services.",
-   "url": "https://www.gov.uk/guidance/apply-for-an-agent-services-account",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "detailed_guide",
-   "party_voice": "",
-   "published": "2026-11-17T12:06:33Z",
-   "parties": [],
-   "topics": [
-    "Tax and spending"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "fb4e3d86f11a45c7",
-   "title": "Young people to no longer get main sickness benefit and PIP under Milburn’s welfare overhaul plan",
-   "summary": "Under-25s would be moved off the main sickness and disability benefits and given an allowance instead as part of changes Alan Milburn admitted would not be ‘pain-free’",
-   "url": "https://www.independent.co.uk/news/uk/politics/sickness-benefit-pip-young-people-allowance-milburn-b3083512.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-17T12:05:56+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "b09e4c4cb2605aa3",
-   "title": "Community Hospitals and step-down care",
-   "summary": "There will be a Westminster Hall debate on community hospitals and step-down care on Wednesday 18 November 2026. This debate will be led by David Chadwick MP.",
-   "url": "https://commonslibrary.parliament.uk/research-briefings/community-hospitals-and-step-down-care/",
-   "source": "House of Commons Library",
-   "group": "Analysis",
-   "party_voice": "",
-   "published": "2026-11-17T11:56:54+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "ce20f152e7845f5a",
-   "title": "Labour’s national insurance hike fuelled youth unemployment crisis, Milburn warns",
-   "summary": "Former Blair-era cabinet minister says there has to be a ‘course correction’",
-   "url": "https://www.independent.co.uk/news/uk/politics/labour-national-insurance-milburn-unemployment-b3086302.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-17T11:45:14+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Economy",
-    "Party leadership"
-   ],
-   "tax": [
-    "National Insurance"
-   ],
-   "countries": []
-  },
-  {
-   "id": "197f77e4d90345b9",
-   "title": "Five further Critical Third Parties designated",
-   "summary": "HM Treasury has designated five further third-party suppliers as Critical Third Parties.",
-   "url": "https://www.gov.uk/government/news/five-further-critical-third-parties-designated",
-   "source": "HMT",
-   "group": "Government",
-   "kind": "news_story",
-   "party_voice": "",
-   "published": "2026-11-17T11:37:40Z",
-   "parties": [],
-   "topics": [
-    "Tax and spending"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "8b1bd47c477c55de",
-   "title": "Milburn calls for ‘entirely new’ benefits system to cut £13bn. Here’s what could change",
-   "summary": "Young people would face an entirely different set of rules under the changes",
-   "url": "https://www.independent.co.uk/news/uk/politics/milburn-report-neets-benefit-cuts-b3085596.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-17T11:32:48+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "8d2e8b0ed677f63f",
-   "title": "At a glance: Key proposals from Milburn's Neets report",
-   "summary": "A major review proposes widespread changes to help get young people into work across the UK.",
-   "url": "https://www.bbc.co.uk/news/articles/cq074grvdpz2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-17T11:31:40+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "454f3dee7aedfd39",
-   "title": "Neet ideas: what’s in Alan Milburn’s report on young people not in education, employment or training?",
-   "summary": "Former minister’s 278-page report calls for changes to employment regulations, education, healthcare and benefits Business live – latest updates Who are the Neets? UK youth job crisis in five charts Milburn urges Burnham to spend billions on young people Five months on from a first report detailing…",
-   "url": "https://www.theguardian.com/society/2026/nov/17/neet-alan-milburn-report-young-people-not-in-education-employment-or-training",
-   "source": "Guardian Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-17T11:30:35+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "bfcaf275b27da53f",
-   "title": "US government confirms investigation into tech firm Megaspeed",
-   "summary": "The Singapore-based company is suspected of helping to ship high-end AI chips from tech giant Nvidia to China, violating US export rules.",
-   "url": "https://www.bbc.co.uk/news/articles/cmn504nq5033o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-11-17T11:17:32+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "China",
-    "United States"
-   ]
-  },
-  {
-   "id": "d94ac1ba2be13b1f",
-   "title": "Brandon To: Britain cannot expect immigrants to embrace a history it no longer celebrates",
-   "summary": "Millions still buy a poppy every November, the tradition is not dying. But traditions don't fade at the Cenotaph. They fade quietly, one generation and one queue at a time. Britain needs the confidence to explain, to newcomers and to its own children, why the country falls silent at eleven. The…",
-   "url": "https://conservativehome.com/2026/11/17/brandon-to-britain-cannot-expect-immigrants-to-embrace-a-history-it-no-longer-celebrates/",
-   "source": "ConservativeHome",
-   "group": "Party voices",
-   "party_voice": "Conservative",
-   "published": "2026-11-17T11:00:23+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "ddaabb645389a430",
-   "title": "Immigration arrests after organised crime blitz",
-   "summary": "Eighteen people were arrested for a range of suspected crimes including modern slavery, police say.",
-   "url": "https://www.bbc.co.uk/news/videos/cm3eg3q758gjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-11-17T10:49:58+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Immigration"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "b681d30f77dfebed",
-   "title": "UK announces new sanctions against firms building West Bank settlements",
-   "summary": "Foreign secretary Ed Miliband previously pledged to respond to the expansion of illegal Israeli settlements in the occupied West Bank",
-   "url": "https://www.independent.co.uk/news/uk/politics/west-bank-sanctions-uk-ed-miliband-b3086280.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-17T10:41:08+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "13444f1fd8e9e666",
-   "title": "HMRC email updates, videos and webinars for Alcohol Duty",
-   "summary": "Learn more about the support available for Alcohol Duty.",
-   "url": "https://www.gov.uk/guidance/hmrc-email-updates-videos-and-webinars-for-alcohol-duty",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "detailed_guide",
-   "party_voice": "",
-   "published": "2026-11-17T10:36:55Z",
-   "parties": [],
-   "topics": [],
-   "tax": [
-    "Fuel and duties"
-   ],
-   "countries": []
-  },
-  {
-   "id": "2b77c4b253d6c1d4",
-   "title": "Cass report author tells BBC draft conversion practices bill is not workable",
-   "summary": "The gender care review author says the bill’s wording risks \"serious unintended consequences\" for parents and therapists.",
-   "url": "https://www.bbc.co.uk/news/articles/c6m25vd2yxgdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-17T10:36:21+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "a733ac0fe64288ef",
-   "title": "Nearly 2,000 Self Assessment scams reported",
-   "summary": "HMRC is urging Self Assessment customers to stay alert to scams ahead of the 31 January deadline.",
-   "url": "https://www.gov.uk/government/news/nearly-2000-self-assessment-scams-reported",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "press_release",
-   "party_voice": "",
-   "published": "2026-11-17T10:30:06Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "6e0fa95d8213c7a2",
-   "title": "Climate Change Levy rates",
-   "summary": "Find the latest Climate Change Levy and Carbon Price Support rates for energy providers.",
-   "url": "https://www.gov.uk/guidance/climate-change-levy-rates",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "detailed_guide",
-   "party_voice": "",
-   "published": "2026-11-17T09:57:38Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "001e9cad02ffd0f8",
-   "title": "Expert behind NHS children’s gender services review says she cannot back conversion practices ban",
-   "summary": "Hilary Cass says draft bill is having ‘chilling effect’ on healthcare professionals and could pose a risk to parents The expert behind a major review into children’s gender services has said she can no longer support proposed legislation to ban conversion practices related to sexual orientation and…",
-   "url": "https://www.theguardian.com/politics/2026/nov/17/expert-nhs-gender-review-cannot-back-conversion-practices-ban",
-   "source": "Guardian Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-17T09:51:03+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "NHS and care"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "3ce5b7b79567d27f",
-   "title": "What is a Neet? The term behind Britain’s growing youth unemployment crisis",
-   "summary": "Alan Milburn has called the scale of young people not in education or employment a ‘scar on this country’",
-   "url": "https://www.independent.co.uk/news/uk/home-news/neet-milburn-review-unemployment-young-people-uk-labour-b3086214.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-17T09:33:37+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Economy"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "cc0531caf3f567b9",
-   "title": "Check if a business holds Authorised Economic Operator status",
-   "summary": "Use this list to see if a business holds Authorised Economic Operator status with HMRC.",
-   "url": "https://www.gov.uk/government/publications/check-if-a-business-holds-authorised-economic-operator-status",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "guidance",
-   "party_voice": "",
-   "published": "2026-11-17T09:26:50Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "8084bfba9f473a71",
-   "title": "Government to remove failed asylum seekers without five-day notice period",
-   "summary": "Under the changes, immigration officers would no longer need to give five working days' notice before beginning the removal process",
-   "url": "https://www.independent.co.uk/news/uk/politics/asylum-seekers-uk-shabana-mahmood-b3086156.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-17T07:58:42+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Immigration"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "713aad416a8f5c03",
-   "title": "UK tobacco firm to cut a further 2,500 jobs",
-   "summary": "Imperial Brands has revealed plans for up to 2,500 job losses, on top of 2,100 already announced.",
-   "url": "https://news.sky.com/story/imperial-brands-to-cut-a-further-2500-jobs-13613103",
-   "source": "Sky News Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-11-17T07:33:00+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Economy"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "43631a9d748ca218",
-   "title": "TGJones put up for sale in latest high street shake-up",
-   "summary": "The high street chain which for more than two centuries traded under the WH Smith brand is being put up for sale just weeks before Christmas.",
-   "url": "https://news.sky.com/story/tg-jones-put-up-for-sale-in-latest-high-street-shake-up-13613089",
-   "source": "Sky News Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-11-17T06:57:00+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "b8229a35c5ab66b8",
-   "title": "Peter Franklin: How should the Conservatives respond to a growing British economy?",
-   "summary": "Today, because we stayed out of the single currency and then left the EU altogether, we have an opportunity to develop a visionary economic policy for Britain as a fully sovereign state. It is the great unfinished work of Brexit — so let’s complete it. The question is will we dare to? The post…",
-   "url": "https://conservativehome.com/2026/11/17/peter-franklin-how-should-the-conservatives-respond-to-a-growing-british-economy/",
-   "source": "ConservativeHome",
-   "group": "Party voices",
-   "party_voice": "Conservative",
-   "published": "2026-11-17T06:30:47+00:00",
-   "dateonly": false,
-   "parties": [
-    "Conservative"
-   ],
-   "topics": [
-    "Europe"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "d08b5d6454e961ff",
-   "title": "Matthew Elliott: SEND Matters – that’s why protecting specialist education must be part of the reform agenda",
-   "summary": "Success will not be measured by how many plans are removed, specialist places are closed or how much is taken out of the system, but by whether children receive the what they need and families have confidence in the system so more children leave school with the skills and opportunities to lead…",
-   "url": "https://conservativehome.com/2026/11/17/matthew-elliott-send-matters-thats-why-protecting-specialist-education-must-be-part-of-the-reform-agenda/",
-   "source": "ConservativeHome",
-   "group": "Party voices",
-   "party_voice": "Conservative",
-   "published": "2026-11-17T06:20:40+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
   }
  ],
  "feeds": [
@@ -15237,7 +15264,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 2,
+   "new": 6,
    "note": ""
   },
   {
@@ -15258,28 +15285,28 @@
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 0,
+   "new": 7,
    "note": ""
   },
   {
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 5,
+   "new": 4,
    "note": ""
   },
   {
    "name": "Sky News Business",
    "group": "Economy news",
    "ok": true,
-   "new": 1,
+   "new": 3,
    "note": ""
   },
   {
    "name": "ConservativeHome",
    "group": "Party voices",
    "ok": true,
-   "new": 0,
+   "new": 6,
    "note": ""
   },
   {
@@ -15307,21 +15334,21 @@
    "name": "House of Commons Library",
    "group": "Analysis",
    "ok": true,
-   "new": 0,
+   "new": 5,
    "note": ""
   },
   {
    "name": "Office for Budget Responsibility",
    "group": "Tax and fiscal",
    "ok": true,
-   "new": 2,
+   "new": 3,
    "note": ""
   },
   {
    "name": "Institute for Fiscal Studies",
    "group": "Tax and fiscal",
    "ok": true,
-   "new": 3,
+   "new": 4,
    "note": ""
   },
   {
@@ -15787,7 +15814,7 @@
   {
    "id": 769762,
    "title": "Do not extend the BBC licence fee to streaming services",
-   "signatures": 445754,
+   "signatures": 586234,
    "created": "2026-05-12T19:23:10.205Z",
    "responded": true,
    "debate": true,
@@ -15796,7 +15823,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 180444,
+   "signatures": 180745,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": false,
    "debate": true,
@@ -15805,7 +15832,7 @@
   {
    "id": 769589,
    "title": "End the mandatory fortification of white flour with folic acid immediately",
-   "signatures": 151280,
+   "signatures": 151744,
    "created": "2026-05-11T11:31:25.296Z",
    "responded": true,
    "debate": true,
@@ -15814,7 +15841,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 124643,
+   "signatures": 125179,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -15823,7 +15850,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 115247,
+   "signatures": 115510,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": false,
    "debate": true,
@@ -15832,7 +15859,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 107132,
+   "signatures": 107245,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -15841,7 +15868,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 92180,
+   "signatures": 92682,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": false,
@@ -15850,7 +15877,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 84430,
+   "signatures": 84549,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -15859,7 +15886,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 79583,
+   "signatures": 79857,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -15868,7 +15895,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 62757,
+   "signatures": 62967,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": false,
    "debate": false,
@@ -15877,7 +15904,7 @@
   {
    "id": 769616,
    "title": "Provide lifelong vet care and financial support for retired service animals",
-   "signatures": 56267,
+   "signatures": 56336,
    "created": "2026-05-11T16:52:32.448Z",
    "responded": true,
    "debate": false,
@@ -15886,7 +15913,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 54462,
+   "signatures": 54615,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
@@ -16480,7 +16507,7 @@
      "v": 4.0
     },
     {
-     "d": "2026-11-26",
+     "d": "2026-11-27",
      "v": 4.0
     }
    ],
