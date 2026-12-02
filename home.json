@@ -1,11 +1,26 @@
 {
- "updated": "2026-12-02T00:23:31.592776+00:00",
+ "updated": "2026-12-02T02:56:45.762332+00:00",
  "government": "Labour",
  "articles": [
   {
+   "id": "fa5ac07bc3cd15f9",
+   "title": "Could hackers take control of your car?",
+   "summary": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+   "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-02T00:49:42+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
    "id": "df1151d39d07c9b0",
    "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-   "summary": "The US billionaire and philanthropist nicknamed the \"the Sage of Omaha\" has died at the age of 96.",
+   "summary": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth.",
    "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
    "group": "Economy news",
@@ -15238,21 +15253,6 @@
    "topics": [],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "dbfa36f73daabb51",
-   "title": "Cyflwyno’ch Ffurflen Dreth",
-   "summary": "Sut i lenwi, cyflwyno a gwneud newidiadau i’ch Ffurflen Dreth gan ddefnyddio’ch meddalwedd Troi Treth yn Ddigidol ar gyfer Treth Incwm.",
-   "url": "https://www.gov.uk/guidance/defnyddio-r-cynllun-troi-treth-yn-ddigidol-ar-gyfer-treth-incwm/cyflwyno-ch-ffurflen-dreth",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "manual_section",
-   "party_voice": "",
-   "published": "2026-11-18T12:24:41Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
   }
  ],
  "feeds": [
@@ -15260,7 +15260,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 10,
+   "new": 1,
    "note": ""
   },
   {
@@ -15281,28 +15281,28 @@
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 21,
+   "new": 0,
    "note": ""
   },
   {
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 6,
+   "new": 1,
    "note": ""
   },
   {
    "name": "Sky News Business",
    "group": "Economy news",
    "ok": true,
-   "new": 3,
+   "new": 0,
    "note": ""
   },
   {
    "name": "ConservativeHome",
    "group": "Party voices",
    "ok": true,
-   "new": 7,
+   "new": 0,
    "note": ""
   },
   {
@@ -15323,14 +15323,14 @@
    "name": "UK in a Changing Europe",
    "group": "Analysis",
    "ok": true,
-   "new": 6,
+   "new": 5,
    "note": ""
   },
   {
    "name": "House of Commons Library",
    "group": "Analysis",
    "ok": true,
-   "new": 8,
+   "new": 0,
    "note": ""
   },
   {
@@ -15351,7 +15351,7 @@
    "name": "Resolution Foundation",
    "group": "Tax and fiscal",
    "ok": true,
-   "new": 5,
+   "new": 4,
    "note": ""
   },
   {
@@ -15810,7 +15810,7 @@
   {
    "id": 769762,
    "title": "Do not extend the BBC licence fee to streaming services",
-   "signatures": 915466,
+   "signatures": 918460,
    "created": "2026-05-12T19:23:10.205Z",
    "responded": true,
    "debate": true,
@@ -15819,7 +15819,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 181301,
+   "signatures": 181310,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": false,
    "debate": true,
@@ -15828,7 +15828,7 @@
   {
    "id": 769589,
    "title": "End the mandatory fortification of white flour with folic acid immediately",
-   "signatures": 152868,
+   "signatures": 152887,
    "created": "2026-05-11T11:31:25.296Z",
    "responded": true,
    "debate": true,
@@ -15837,7 +15837,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 126564,
+   "signatures": 126577,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -15846,7 +15846,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 116069,
+   "signatures": 116085,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": false,
    "debate": true,
@@ -15855,7 +15855,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 107603,
+   "signatures": 107606,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -15864,7 +15864,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 94663,
+   "signatures": 94802,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": false,
@@ -15873,7 +15873,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 86459,
+   "signatures": 86495,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -15882,7 +15882,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 81409,
+   "signatures": 81436,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -15891,7 +15891,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 63616,
+   "signatures": 63683,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": false,
    "debate": false,
@@ -15900,7 +15900,7 @@
   {
    "id": 769616,
    "title": "Provide lifelong vet care and financial support for retired service animals",
-   "signatures": 56542,
+   "signatures": 56543,
    "created": "2026-05-11T16:52:32.448Z",
    "responded": true,
    "debate": false,
@@ -15909,7 +15909,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 56271,
+   "signatures": 56317,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": false,
