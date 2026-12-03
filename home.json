@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-03T02:35:37.900247+00:00",
+ "updated": "2026-12-03T05:37:22.535564+00:00",
  "government": "Labour",
  "articles": [
   {
    "id": "ad1c1e1c2f9937bc",
-   "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-   "summary": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.",
+   "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
+   "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
    "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
    "group": "Economy news",
    "party_voice": "",
-   "published": "2026-12-03T01:39:46+00:00",
+   "published": "2026-12-03T05:14:35+00:00",
    "dateonly": false,
    "parties": [],
    "topics": [],
@@ -18,6 +18,58 @@
    "countries": [
     "United States"
    ]
+  },
+  {
+   "id": "888bea2645e73957",
+   "title": "We now have four million words of tax legislation. It’s tripled in size since 1991.",
+   "summary": "We’ve counted every word of UK tax legislation, regulations and guidance. Primary legislation alone now runs to four million words. It’s tripled in size since 1991. The income tax legislation is now longer than all UK tax legislation was in 1991, put together. So is the corporation tax legislation.…",
+   "url": "https://taxpolicy.org.uk/2026/12/03/uk-tax-word-count/",
+   "source": "Tax Policy Associates",
+   "group": "Tax and fiscal",
+   "party_voice": "",
+   "published": "2026-12-03T04:45:00+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [
+    "Income tax",
+    "Corporation tax"
+   ],
+   "countries": []
+  },
+  {
+   "id": "27f319cf7cd0140e",
+   "title": "Retirement in 70s may be needed unless population hits 100 million",
+   "summary": "People in Britain will have to work into their 70s unless the population exceeds 100 million, a top official from the Office for Budget Responsibility (OBR) has claimed.",
+   "url": "https://news.sky.com/story/britons-may-have-to-work-into-their-70s-top-economist-warns-13619409",
+   "source": "Sky News Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-03T03:12:00+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "80810c7686519c65",
+   "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+   "summary": "The tech boss returned to lead Nvidia again on 23 November, after being forced to resign last month.",
+   "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-03T00:31:07+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
   },
   {
    "id": "96b4c9b087ae939a",
@@ -4274,8 +4326,8 @@
    "title": "DWP to deploy extra staff to operate helplines after cyber attack locked out millions",
    "summary": "The Department for Work and Pensions (DWP) has said it is still \"working to bring services back online as safely as possible\" after a cyber attack.",
    "url": "https://news.sky.com/story/dwp-still-working-to-bring-services-back-online-after-cyber-attack-locked-out-millions-13618122",
-   "source": "Sky News Business",
-   "group": "Economy news",
+   "source": "Sky News Politics",
+   "group": "News",
    "party_voice": "",
    "published": "2026-11-29T18:31:00+00:00",
    "dateonly": false,
@@ -15170,55 +15222,6 @@
    "topics": [],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "121fda9c99157856",
-   "title": "Leasehold reform bill to end ‘feudal’ system and cap ground rents",
-   "summary": "The legislation will also ban leasehold for new flats and homes",
-   "url": "https://www.independent.co.uk/news/uk/home-news/leasehold-reform-bill-housing-ground-rent-b3087791.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-19T09:59:29+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Housing"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "7eeec19275caa4a2",
-   "title": "Living former Members of the House of Commons",
-   "summary": "Known living former Members of Parliament.",
-   "url": "https://commonslibrary.parliament.uk/research-briefings/sn05324/",
-   "source": "House of Commons Library",
-   "group": "Analysis",
-   "party_voice": "",
-   "published": "2026-11-19T09:40:38+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "d4e6206c7c680808",
-   "title": "From reset to integrated partnership: The EU perspective",
-   "summary": "Fabian Zuleeg argues that the UK-EU summit must not just celebrate incremental progress, but set a path towards a much more integrated... The post From reset to integrated partnership: The EU perspective appeared first on UK in a changing Europe .",
-   "url": "https://ukandeu.ac.uk/from-reset-to-integrated-partnership-the-eu-perspective/",
-   "source": "UK in a Changing Europe",
-   "group": "Analysis",
-   "party_voice": "",
-   "published": "2026-11-19T09:39:11+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Europe"
-   ],
-   "tax": [],
-   "countries": []
   }
  ],
  "feeds": [
@@ -15226,7 +15229,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 10,
+   "new": 0,
    "note": ""
   },
   {
@@ -15247,28 +15250,28 @@
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 14,
+   "new": 0,
    "note": ""
   },
   {
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 10,
+   "new": 1,
    "note": ""
   },
   {
    "name": "Sky News Business",
    "group": "Economy news",
    "ok": true,
-   "new": 4,
+   "new": 0,
    "note": ""
   },
   {
    "name": "ConservativeHome",
    "group": "Party voices",
    "ok": true,
-   "new": 8,
+   "new": 0,
    "note": ""
   },
   {
@@ -15296,7 +15299,7 @@
    "name": "House of Commons Library",
    "group": "Analysis",
    "ok": true,
-   "new": 5,
+   "new": 0,
    "note": ""
   },
   {
@@ -15310,7 +15313,7 @@
    "name": "Institute for Fiscal Studies",
    "group": "Tax and fiscal",
    "ok": true,
-   "new": 3,
+   "new": 2,
    "note": ""
   },
   {
@@ -15324,7 +15327,7 @@
    "name": "Tax Policy Associates",
    "group": "Tax and fiscal",
    "ok": true,
-   "new": 5,
+   "new": 6,
    "note": ""
   },
   {
@@ -15794,7 +15797,7 @@
   {
    "id": 769762,
    "title": "Do not extend the BBC licence fee to streaming services",
-   "signatures": 1050808,
+   "signatures": 1053129,
    "created": "2026-05-12T19:23:10.205Z",
    "responded": true,
    "debate": true,
@@ -15803,7 +15806,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 181515,
+   "signatures": 181522,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": false,
    "debate": true,
@@ -15812,7 +15815,7 @@
   {
    "id": 769589,
    "title": "End the mandatory fortification of white flour with folic acid immediately",
-   "signatures": 153624,
+   "signatures": 153635,
    "created": "2026-05-11T11:31:25.296Z",
    "responded": true,
    "debate": true,
@@ -15821,7 +15824,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 127070,
+   "signatures": 127088,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -15830,7 +15833,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 116289,
+   "signatures": 116301,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -15839,7 +15842,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 107747,
+   "signatures": 107751,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -15848,7 +15851,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 96427,
+   "signatures": 96441,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": false,
@@ -15857,7 +15860,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 87543,
+   "signatures": 87561,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -15866,7 +15869,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 82932,
+   "signatures": 82962,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -15875,7 +15878,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 64970,
+   "signatures": 64990,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": false,
    "debate": false,
@@ -15884,7 +15887,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 57721,
+   "signatures": 57744,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": false,
@@ -15893,7 +15896,7 @@
   {
    "id": 769616,
    "title": "Provide lifelong vet care and financial support for retired service animals",
-   "signatures": 56620,
+   "signatures": 56623,
    "created": "2026-05-11T16:52:32.448Z",
    "responded": true,
    "debate": false,
