@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-04T06:21:28.880057+00:00",
+ "updated": "2026-12-05T14:43:04.357857+00:00",
  "recent": [
+  {
+   "name": "United Bank Limited",
+   "type": "Company",
+   "countries": "pk",
+   "programs": "",
+   "datasets": "US FinCEN 311 and 9714 Special Measures",
+   "first_seen": "2026-12-03",
+   "id": "NK-MAbvTqtBds4RjahFBKdarz"
+  },
   {
    "name": "Muhammad Tayyab",
    "type": "Person",
@@ -1415,15 +1424,6 @@
    "id": "pk-cnic-5420114121823"
   },
   {
-   "name": "haji abdul basir",
-   "type": "Person",
-   "countries": "pk",
-   "programs": "\"\"",
-   "datasets": "Pakistan NACTA Proscribed Persons",
-   "first_seen": "2026-12-03",
-   "id": "pk-cnic-5420124679187"
-  },
-  {
    "name": "saifullah",
    "type": "Person",
    "countries": "pk",
@@ -1748,42 +1748,6 @@
    "id": "pk-proscribed-uzair-ahmed-abdullah-kashif-korangi-sindh"
   },
   {
-   "name": "Etana Trading DMCC",
-   "type": "Company",
-   "countries": "ae",
-   "programs": "",
-   "datasets": "US FinCEN 311 and 9714 Special Measures",
-   "first_seen": "2026-12-03",
-   "id": "us-fincen-974f901c086aff6b9854d8acad3f12a5eab6cd4f"
-  },
-  {
-   "name": "Volta Shipping Services LLC",
-   "type": "Company",
-   "countries": "ae",
-   "programs": "",
-   "datasets": "US FinCEN 311 and 9714 Special Measures",
-   "first_seen": "2026-12-03",
-   "id": "us-fincen-a5dd069bb27f1b4eb1598170f9e351bb1331ec69"
-  },
-  {
-   "name": "United Bank Limited",
-   "type": "Company",
-   "countries": "pk",
-   "programs": "",
-   "datasets": "US FinCEN 311 and 9714 Special Measures",
-   "first_seen": "2026-12-03",
-   "id": "us-fincen-a7294da9e846edec31ec119ff3ae3b66feb5d497"
-  },
-  {
-   "name": "Shipza Shipping Limited",
-   "type": "Company",
-   "countries": "mh",
-   "programs": "",
-   "datasets": "US FinCEN 311 and 9714 Special Measures",
-   "first_seen": "2026-12-03",
-   "id": "us-fincen-db79362d7bb0f874df05115a07561720944701c4"
-  },
-  {
    "name": "Operations and Analysis Center under the President of the Republic of Belarus",
    "type": "LegalEntity",
    "countries": "by",
@@ -1802,6 +1766,15 @@
    "id": "NK-9d9UDKJrLLJ2jrz8kPknbj"
   },
   {
+   "name": "ERSTVAK LIMITED LIABILITY COMPANY",
+   "type": "Organization",
+   "countries": "ru",
+   "programs": "The Russia (Sanctions) (EU Exit) Regulations 2019 - The Secretary of State considers that there are reasonable grounds to suspect that LLC ERSTVAK is an…",
+   "datasets": "UK FCDO Sanctions List",
+   "first_seen": "2026-12-02",
+   "id": "NK-9wMgR9e8dF8Ub6gFDKoJUH"
+  },
+  {
    "name": "National Guard of Belarus",
    "type": "LegalEntity",
    "countries": "by",
@@ -1809,6 +1782,15 @@
    "datasets": "Japan METI Russian List",
    "first_seen": "2026-12-02",
    "id": "NK-C2CssoGdi4Wx8uEKYvBRHY"
+  },
+  {
+   "name": "LIMITED LIABILITY COMPANY CNC PLUS",
+   "type": "Organization",
+   "countries": "ru",
+   "programs": "The Russia (Sanctions) (EU Exit) Regulations 2019 - The Secretary of State considers that there are reasonable grounds to suspect that Limited Liability…",
+   "datasets": "UK FCDO Sanctions List",
+   "first_seen": "2026-12-02",
+   "id": "NK-FAin35PhARW4DCoNfUEPvX"
   },
   {
    "name": "Armed Forces of Belarus",
@@ -1838,6 +1820,33 @@
    "id": "NK-NHenAy35RquhHbjywEVMvn"
   },
   {
+   "name": "Limited Liability Company Engineering Company Elkom",
+   "type": "Organization",
+   "countries": "ru",
+   "programs": "The Russia (Sanctions) (EU Exit) Regulations 2019 - The Secretary of State considers that there are reasonable grounds to suspect that LIMITED LIABILITY…",
+   "datasets": "UK FCDO Sanctions List",
+   "first_seen": "2026-12-02",
+   "id": "NK-WzBV9Df586QEnkpHMCsFcM"
+  },
+  {
+   "name": "ERSTVAK LOGISTIK LIMITED LIABILITY COMPANY",
+   "type": "Organization",
+   "countries": "ru",
+   "programs": "The Russia (Sanctions) (EU Exit) Regulations 2019 - The Secretary of State considers that there are reasonable grounds to suspect that LLC ERSTVAK LOGISTIK is…",
+   "datasets": "UK FCDO Sanctions List",
+   "first_seen": "2026-12-02",
+   "id": "NK-cS8LQKFWGwM3CGorEStHB3"
+  },
+  {
+   "name": "MAISON DU COMMERCE DU TOGO",
+   "type": "Organization",
+   "countries": "tg",
+   "programs": "\"The Russia (Sanctions) (EU Exit) Regulations 2019 - 1) The Secretary of State considers that there are reasonable grounds to suspect that MAISON DU COMMERCE…",
+   "datasets": "UK FCDO Sanctions List",
+   "first_seen": "2026-12-02",
+   "id": "NK-gK4q9D3ECRpCstBBctxESJ"
+  },
+  {
    "name": "FSB (Federal Security Service of Russia)",
    "type": "LegalEntity",
    "countries": "ru",
@@ -1854,51 +1863,6 @@
    "datasets": "Belgian Financial Sanctions",
    "first_seen": "2026-12-02",
    "id": "be-fod-d1c46249e985f2027f67367435515f85c1dfbbdb"
-  },
-  {
-   "name": "LIMITED LIABILITY COMPANY CNC PLUS",
-   "type": "Organization",
-   "countries": "ru",
-   "programs": "The Russia (Sanctions) (EU Exit) Regulations 2019 - The Secretary of State considers that there are reasonable grounds to suspect that Limited Liability…",
-   "datasets": "UK FCDO Sanctions List",
-   "first_seen": "2026-12-02",
-   "id": "gb-fcdo-rus3812"
-  },
-  {
-   "name": "Limited Liability Company Engineering Company Elkom",
-   "type": "Organization",
-   "countries": "ru",
-   "programs": "The Russia (Sanctions) (EU Exit) Regulations 2019 - The Secretary of State considers that there are reasonable grounds to suspect that LIMITED LIABILITY…",
-   "datasets": "UK FCDO Sanctions List",
-   "first_seen": "2026-12-02",
-   "id": "gb-fcdo-rus3813"
-  },
-  {
-   "name": "MAISON DU COMMERCE DU TOGO",
-   "type": "Organization",
-   "countries": "tg",
-   "programs": "\"The Russia (Sanctions) (EU Exit) Regulations 2019 - 1) The Secretary of State considers that there are reasonable grounds to suspect that MAISON DU COMMERCE…",
-   "datasets": "UK FCDO Sanctions List",
-   "first_seen": "2026-12-02",
-   "id": "gb-fcdo-rus3818"
-  },
-  {
-   "name": "ERSTVAK LIMITED LIABILITY COMPANY",
-   "type": "Organization",
-   "countries": "ru",
-   "programs": "The Russia (Sanctions) (EU Exit) Regulations 2019 - The Secretary of State considers that there are reasonable grounds to suspect that LLC ERSTVAK is an…",
-   "datasets": "UK FCDO Sanctions List",
-   "first_seen": "2026-12-02",
-   "id": "gb-fcdo-rus3819"
-  },
-  {
-   "name": "ERSTVAK LOGISTIK LIMITED LIABILITY COMPANY",
-   "type": "Organization",
-   "countries": "ru",
-   "programs": "The Russia (Sanctions) (EU Exit) Regulations 2019 - The Secretary of State considers that there are reasonable grounds to suspect that LLC ERSTVAK LOGISTIK is…",
-   "datasets": "UK FCDO Sanctions List",
-   "first_seen": "2026-12-02",
-   "id": "gb-fcdo-rus3821"
   },
   {
    "name": "Omer Farooq Butt",
@@ -1955,6 +1919,87 @@
    "id": "trade-csl-4b9702424c9ffa481691281b74beeadd0c83e7f3d18c4a8dfeb5daaa"
   },
   {
+   "name": "Satushev Andrei",
+   "type": "Person",
+   "countries": "ru",
+   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-2WMVuvjGW25B8hfJHhhFWV"
+  },
+  {
+   "name": "Limited Liability Company \"Metallimport Foundry and Mechanical Plant\"",
+   "type": "Organization",
+   "countries": "ru",
+   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-2cKTFiPB9PThi5P2WGtzLC"
+  },
+  {
+   "name": "Limited Liability Company \"3D Vision Distribution\"",
+   "type": "Organization",
+   "countries": "ru",
+   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-3xWU8yAgFswh89FoYocHaB"
+  },
+  {
+   "name": "Filippov Andrei",
+   "type": "Person",
+   "countries": "ru",
+   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-4Y3fRHAmXNKdJU3SGA7q6K"
+  },
+  {
+   "name": "Tsoi Dmitrii",
+   "type": "Person",
+   "countries": "ru",
+   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-5Bn5PeoCkEEuiffKhwuhwf"
+  },
+  {
+   "name": "Nevedrov Aleksei",
+   "type": "Person",
+   "countries": "ru",
+   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-5ruPLbtVLbZScHNRawVe2B"
+  },
+  {
+   "name": "Joint-Stock Company \"Rossi\"",
+   "type": "Organization",
+   "countries": "ru",
+   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-6QjMEtN78HY6Bd9sLtsQXz"
+  },
+  {
+   "name": "Limited Liability Company \"Betatrade\"",
+   "type": "Organization",
+   "countries": "ru",
+   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-6vKGRESHrkW46S5ywLABsG"
+  },
+  {
+   "name": "Demidov Andrei",
+   "type": "Person",
+   "countries": "ru",
+   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-7NWNFMGUk5MKd3h7bHUuiA"
+  },
+  {
    "name": "Joint-Stock Company \"TD \"Elektrotekhmontazh\"",
    "type": "Organization",
    "countries": "ru",
@@ -1964,6 +2009,15 @@
    "id": "NK-CgCiwRgspga3nobzzE4Y5r"
   },
   {
+   "name": "Joint-Stock Company \"Kirovgrad Hard Alloys Plant\"",
+   "type": "Organization",
+   "countries": "ru",
+   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-EWLZcuaEbfzgVP574fBPEK"
+  },
+  {
    "name": "Limited Liability Company \"National Leasing Company for Industry Development\"",
    "type": "Organization",
    "countries": "ru",
@@ -1971,6 +2025,177 @@
    "datasets": "Ukraine NSDC State Register of Sanctions",
    "first_seen": "2026-11-28",
    "id": "NK-HkZ3oTAXZPeC2fqHtVWNCp"
+  },
+  {
+   "name": "Konovalenkov Evgenii",
+   "type": "Person",
+   "countries": "ru",
+   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-JhpwnuS8F3Bk3SZijbDUgp"
+  },
+  {
+   "name": "Limited Liability Company \"Yauza-Motors\"",
+   "type": "Organization",
+   "countries": "ru",
+   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-K4GyJhQhGEtWTpUFRvjocn"
+  },
+  {
+   "name": "Limited Liability Company \"Arkodim-Pro\"",
+   "type": "Organization",
+   "countries": "ru",
+   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-KFimroEDMjeowQ9VqkkRF9"
+  },
+  {
+   "name": "Shulgina Zhanna",
+   "type": "Person",
+   "countries": "ru",
+   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-Lvpc5zh2ehG9Ko4HWBGp62"
+  },
+  {
+   "name": "Danilin Sergei",
+   "type": "Person",
+   "countries": "ru",
+   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-N8Nnkpg38icY55drAD7BGy"
+  },
+  {
+   "name": "Putilov Anton",
+   "type": "Person",
+   "countries": "ru",
+   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-PCxGDeqdvn6Sy4dmuVq6Bx"
+  },
+  {
+   "name": "Azizov Eldor",
+   "type": "Person",
+   "countries": "ru",
+   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-QDmdMwxtUsqYmCEwGKPH7W"
+  },
+  {
+   "name": "Limited Liability Company \"RTEngineering\"",
+   "type": "Organization",
+   "countries": "ru",
+   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-QRysrSFJsgLiF9SR2pWgna"
+  },
+  {
+   "name": "Tikhonov Dmitrii",
+   "type": "Person",
+   "countries": "ru",
+   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-Xbv7TYBafQ39ACNtss5fB2"
+  },
+  {
+   "name": "Rikhter Vladislav",
+   "type": "Person",
+   "countries": "ru",
+   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-bMSSvFGihjVuTRXE3iBGVF"
+  },
+  {
+   "name": "Federal State Institution \"Military Unit 15644\"",
+   "type": "Organization",
+   "countries": "ru",
+   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-ddpkVcbWku7XvwnF7kA7MQ"
+  },
+  {
+   "name": "Limited Liability Company \"Laser Center Holding\"",
+   "type": "Organization",
+   "countries": "ru",
+   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-eRaSWZMusp6TcWJ5ArQrdw"
+  },
+  {
+   "name": "Limited Liability Company \"Laser Center MSK\"",
+   "type": "Organization",
+   "countries": "ru",
+   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-eZz8St3qX5ocuuv4k7zWGK"
+  },
+  {
+   "name": "Joint-Stock Company \"Kaustik\"",
+   "type": "Organization",
+   "countries": "ru",
+   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-fAvQf6M8wrbhSHedwLn3Fv"
+  },
+  {
+   "name": "Limited Liability Company \"Industry\"",
+   "type": "Organization",
+   "countries": "ru",
+   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-gNBk3P2g259o73u9sBuTcz"
+  },
+  {
+   "name": "Limited Liability Company \"Central Research Institute of Laser Equipment and Technologies\"",
+   "type": "Organization",
+   "countries": "ru",
+   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-gXDngoocgpjPN3NEH6ZYES"
+  },
+  {
+   "name": "Iufa Oleg",
+   "type": "Person",
+   "countries": "ru",
+   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-jLv5bTXcvQ5K6Jzq76zBr5"
+  },
+  {
+   "name": "Limited Liability Company \"Signal Plant\"",
+   "type": "Organization",
+   "countries": "ru",
+   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-mciy58atm4SZVL9YpsRXPS"
+  },
+  {
+   "name": "Liubimov Aleksandr",
+   "type": "Person",
+   "countries": "ru",
+   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-28",
+   "id": "NK-nBLLXT6kriKyHwzwg3Y3cw"
   },
   {
    "name": "MAHAMA DOROMAE",
@@ -1998,15 +2223,6 @@
    "datasets": "Ukraine NSDC State Register of Sanctions",
    "first_seen": "2026-11-28",
    "id": "ua-nsdc-37917-averin-volodimir-olegovic"
-  },
-  {
-   "name": "Azizov Eldor",
-   "type": "Person",
-   "countries": "ru",
-   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-37918-azizov-eldor-englenovic"
   },
   {
    "name": "Anokhin Aleksandr",
@@ -2171,15 +2387,6 @@
    "id": "ua-nsdc-37937-krilov-mihajlo-valerijovic"
   },
   {
-   "name": "Liubimov Aleksandr",
-   "type": "Person",
-   "countries": "ru",
-   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-37938-lubimov-oleksandr-sergijovic"
-  },
-  {
    "name": "Liubrovskaia Anastasiia",
    "type": "Person",
    "countries": "ru",
@@ -2216,15 +2423,6 @@
    "id": "ua-nsdc-37942-mezdrogin-sergij-borisovic"
   },
   {
-   "name": "Nevedrov Aleksei",
-   "type": "Person",
-   "countries": "ru",
-   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-37943-nevedrov-oleksij-viktorovic"
-  },
-  {
    "name": "Pankov Oleg",
    "type": "Person",
    "countries": "ru",
@@ -2243,15 +2441,6 @@
    "id": "ua-nsdc-37945-plotnikov-roman-anatolijovic"
   },
   {
-   "name": "Putilov Anton",
-   "type": "Person",
-   "countries": "ru",
-   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-37946-putilov-anton-urijovic"
-  },
-  {
    "name": "Runich Aleksei",
    "type": "Person",
    "countries": "ru",
@@ -2259,15 +2448,6 @@
    "datasets": "Ukraine NSDC State Register of Sanctions",
    "first_seen": "2026-11-28",
    "id": "ua-nsdc-37947-runic-oleksij-oleksandrovic"
-  },
-  {
-   "name": "Satushev Andrei",
-   "type": "Person",
-   "countries": "ru",
-   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-37948-satusev-andrij-anatolijovic"
   },
   {
    "name": "Simchuk Aleksandr",
@@ -2297,15 +2477,6 @@
    "id": "ua-nsdc-37951-surdo-oleksandr-valentinovic"
   },
   {
-   "name": "Tikhonov Dmitrii",
-   "type": "Person",
-   "countries": "ru",
-   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-37952-tihonov-dmitro-oleksandrovic"
-  },
-  {
    "name": "Tunkina Alisa",
    "type": "Person",
    "countries": "ru",
@@ -2333,15 +2504,6 @@
    "id": "ua-nsdc-37955-harusin-oleksij-igorovic"
   },
   {
-   "name": "Tsoi Dmitrii",
-   "type": "Person",
-   "countries": "ru",
-   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-37956-coj-dmitro-hongujovic"
-  },
-  {
    "name": "Chernichenko Dmitrii",
    "type": "Person",
    "countries": "ru",
@@ -2367,24 +2529,6 @@
    "datasets": "Ukraine NSDC State Register of Sanctions",
    "first_seen": "2026-11-28",
    "id": "ua-nsdc-37960-avtonomna-nekomercijna-organizacia-aviamodelnij-centr-sapsan"
-  },
-  {
-   "name": "Joint-Stock Company \"Kaustik\"",
-   "type": "Organization",
-   "countries": "ru",
-   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-37961-akcionerne-tovaristvo-kaustik"
-  },
-  {
-   "name": "Joint-Stock Company \"Kirovgrad Hard Alloys Plant\"",
-   "type": "Organization",
-   "countries": "ru",
-   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-37962-akcionerne-tovaristvo-kirovgradskij-zavod-tverdih-splaviv"
   },
   {
    "name": "Joint-Stock Company \"Intersectoral Monitoring Center\"",
@@ -2459,15 +2603,6 @@
    "id": "ua-nsdc-37972-tovaristvo-z-obmezenou-vidpovidalnistu-dronaks"
   },
   {
-   "name": "Limited Liability Company \"Signal Plant\"",
-   "type": "Organization",
-   "countries": "ru",
-   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-37973-tovaristvo-z-obmezenou-vidpovidalnistu-zavod-signal"
-  },
-  {
    "name": "ImageC Group",
    "type": "Organization",
    "countries": "ru",
@@ -2475,15 +2610,6 @@
    "datasets": "Ukraine NSDC State Register of Sanctions",
    "first_seen": "2026-11-28",
    "id": "ua-nsdc-37974-tovaristvo-z-obmezenou-vidpovidalnistu-imidzsi-grupp"
-  },
-  {
-   "name": "Limited Liability Company \"Industry\"",
-   "type": "Organization",
-   "countries": "ru",
-   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-37975-tovaristvo-z-obmezenou-vidpovidalnistu-industria"
   },
   {
    "name": "Limited Liability Company \"Core Systems\"",
@@ -2576,15 +2702,6 @@
    "id": "ua-nsdc-37988-tovaristvo-z-obmezenou-vidpovidalnistu-uralskij-pirotehnicnij-zavod"
   },
   {
-   "name": "Limited Liability Company \"Yauza-Motors\"",
-   "type": "Organization",
-   "countries": "ru",
-   "programs": "1145/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-37989-tovaristvo-z-obmezenou-vidpovidalnistu-auza-motors"
-  },
-  {
    "name": "Atliaguzov Maksim",
    "type": "Person",
    "countries": "ru",
@@ -2628,24 +2745,6 @@
    "datasets": "Ukraine NSDC State Register of Sanctions",
    "first_seen": "2026-11-28",
    "id": "ua-nsdc-37995-golubev-oleksij-ivanovic"
-  },
-  {
-   "name": "Danilin Sergei",
-   "type": "Person",
-   "countries": "ru",
-   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-37996-danilin-sergij-oleksandrovic"
-  },
-  {
-   "name": "Demidov Andrei",
-   "type": "Person",
-   "countries": "ru",
-   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-37997-demidov-andrij-kirilovic"
   },
   {
    "name": "Drankin Maksim",
@@ -2700,15 +2799,6 @@
    "datasets": "Ukraine NSDC State Register of Sanctions",
    "first_seen": "2026-11-28",
    "id": "ua-nsdc-38004-kartasov-v-aceslav-sergijovic"
-  },
-  {
-   "name": "Konovalenkov Evgenii",
-   "type": "Person",
-   "countries": "ru",
-   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-38005-konovalenkov-evgen-volodimirovic"
   },
   {
    "name": "Kostromin Vasilii",
@@ -2772,15 +2862,6 @@
    "datasets": "Ukraine NSDC State Register of Sanctions",
    "first_seen": "2026-11-28",
    "id": "ua-nsdc-38012-osminin-volodimir-mikolajovic"
-  },
-  {
-   "name": "Rikhter Vladislav",
-   "type": "Person",
-   "countries": "ru",
-   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-38014-rihter-vladislav-volodimirovic"
   },
   {
    "name": "Rogalskii Aleksandr",
@@ -2855,33 +2936,6 @@
    "id": "ua-nsdc-38023-uglov-vitalij-ivanovic"
   },
   {
-   "name": "Filippov Andrei",
-   "type": "Person",
-   "countries": "ru",
-   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-38024-filippov-andrij-volodimirovic"
-  },
-  {
-   "name": "Shulgina Zhanna",
-   "type": "Person",
-   "countries": "ru",
-   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-38025-sulgina-zanna-volodimirivna"
-  },
-  {
-   "name": "Iufa Oleg",
-   "type": "Person",
-   "countries": "ru",
-   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-38026-ufa-oleg-oleksandrovic"
-  },
-  {
    "name": "Iushchenko Kirill",
    "type": "Person",
    "countries": "ru",
@@ -2936,42 +2990,6 @@
    "id": "ua-nsdc-38033-akcionerne-tovaristvo-radij-tn"
   },
   {
-   "name": "Joint-Stock Company \"Rossi\"",
-   "type": "Organization",
-   "countries": "ru",
-   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-38034-akcionerne-tovaristvo-rossi"
-  },
-  {
-   "name": "Limited Liability Company \"3D Vision Distribution\"",
-   "type": "Organization",
-   "countries": "ru",
-   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-38036-tovaristvo-z-obmezenou-vidpovidalnistu-3d-vizn-distrib-usen"
-  },
-  {
-   "name": "Limited Liability Company \"Arkodim-Pro\"",
-   "type": "Organization",
-   "countries": "ru",
-   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-38037-tovaristvo-z-obmezenou-vidpovidalnistu-arkodim-pro"
-  },
-  {
-   "name": "Limited Liability Company \"Betatrade\"",
-   "type": "Organization",
-   "countries": "ru",
-   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-38038-tovaristvo-z-obmezenou-vidpovidalnistu-betatrejd"
-  },
-  {
    "name": "Limited Liability Company \"VolgaHim\"",
    "type": "Organization",
    "countries": "ru",
@@ -3015,33 +3033,6 @@
    "datasets": "Ukraine NSDC State Register of Sanctions",
    "first_seen": "2026-11-28",
    "id": "ua-nsdc-38046-tovaristvo-z-obmezenou-vidpovidalnistu-konstruktorske-buro-modul"
-  },
-  {
-   "name": "Limited Liability Company \"Laser Center MSK\"",
-   "type": "Organization",
-   "countries": "ru",
-   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-38047-tovaristvo-z-obmezenou-vidpovidalnistu-lazernij-centr-msk"
-  },
-  {
-   "name": "Limited Liability Company \"Laser Center Holding\"",
-   "type": "Organization",
-   "countries": "ru",
-   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-38048-tovaristvo-z-obmezenou-vidpovidalnistu-lazernij-centr-holding"
-  },
-  {
-   "name": "Limited Liability Company \"Metallimport Foundry and Mechanical Plant\"",
-   "type": "Organization",
-   "countries": "ru",
-   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-38049-tovaristvo-z-obmezenou-vidpovidalnistu-livarno-mehanicnij-zavod-metallimport"
   },
   {
    "name": "Limited Liability Company \"Research and Production Center \"Sotis\"",
@@ -3098,15 +3089,6 @@
    "id": "ua-nsdc-38056-tovaristvo-z-obmezenou-vidpovidalnistu-profkonsaltinvest"
   },
   {
-   "name": "Limited Liability Company \"RTEngineering\"",
-   "type": "Organization",
-   "countries": "ru",
-   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-38057-tovaristvo-z-obmezenou-vidpovidalnistu-rtinziniring"
-  },
-  {
    "name": "Limited Liability Company \"Fraxis\"",
    "type": "Organization",
    "countries": "ru",
@@ -3125,15 +3107,6 @@
    "id": "ua-nsdc-38059-tovaristvo-z-obmezenou-vidpovidalnistu-frobotiks"
   },
   {
-   "name": "Limited Liability Company \"Central Research Institute of Laser Equipment and Technologies\"",
-   "type": "Organization",
-   "countries": "ru",
-   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-38060-tovaristvo-z-obmezenou-vidpovidalnistu-centralnij-naukovo-doslidnij-institut-lazernogo-obladnanna-ta-tehnologij"
-  },
-  {
    "name": "Limited Liability Company \"UMICO\"",
    "type": "Organization",
    "countries": "ru",
@@ -3150,15 +3123,6 @@
    "datasets": "Ukraine NSDC State Register of Sanctions",
    "first_seen": "2026-11-28",
    "id": "ua-nsdc-38062-tovaristvo-z-obmezenou-vidpovidalnistu-konstruktorsko-virobnica-kompania-novij-rubiz"
-  },
-  {
-   "name": "Federal State Institution \"Military Unit 15644\"",
-   "type": "Organization",
-   "countries": "ru",
-   "programs": "1146/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-28",
-   "id": "ua-nsdc-38063-federalna-kazenna-ustanova-vijskova-castina-15644"
   },
   {
    "name": "Zohair Hassib",
@@ -3188,6 +3152,15 @@
    "id": "fr-ga-12176"
   },
   {
+   "name": "Ridha DAROUAZI",
+   "type": "Person",
+   "countries": "tn",
+   "programs": "2027-05-26;ECOT2628558A du 20/11/2026 (Dispositif national de gel des avoirs - art L. 562-2 du code monétaire et financier)",
+   "datasets": "French National Asset Freezing System;Monaco National Fund Freezing List",
+   "first_seen": "2026-11-26",
+   "id": "NK-7t2nYfw6vAq3Dgou9VBqyp"
+  },
+  {
    "name": "Polymer Company LLC",
    "type": "LegalEntity",
    "countries": "ru",
@@ -3209,8 +3182,8 @@
    "name": "IMO 8027705",
    "type": "Vessel",
    "countries": "mn;tr",
-   "programs": "1970 (Libya) - 2026-11-26;The Libya (Sanctions) (EU Exit) Regulations 2020 - 2026-11-24;\"décision du comité des sanctions des Nations unies du 24/11/2026 (ONU…",
-   "datasets": "Australian Sanctions Consolidated List;French National Asset Freezing System;UK FCDO Sanctions List",
+   "programs": "1970 (Libya) - 2026-11-26;\"Inscrit conformément aux paragraphes 10 a), 10 b), 10 c) et 10 d) de la résolution 2146 (2014), telle que modifiée par le paragraphe…",
+   "datasets": "Australian Sanctions Consolidated List;French National Asset Freezing System;Monaco National Fund Freezing List;UK FCDO Sanctions List",
    "first_seen": "2026-11-26",
    "id": "NK-TM7NTHGYu6dc6jA2h3Btx2",
    "imo": "8027705"
@@ -3223,15 +3196,6 @@
    "datasets": "EU Council Official Journal Sanctioned Entities",
    "first_seen": "2026-11-26",
    "id": "NK-fuAt5ePboz4sMqNSU6RQ8f"
-  },
-  {
-   "name": "Ridha DAROUAZI",
-   "type": "Person",
-   "countries": "tn",
-   "programs": "ECOT2628558A du 20/11/2026 (Dispositif national de gel des avoirs - art L. 562-2 du code monétaire et financier)",
-   "datasets": "French National Asset Freezing System",
-   "first_seen": "2026-11-26",
-   "id": "fr-ga-12174"
   },
   {
    "name": "Aegean",
@@ -3261,6 +3225,15 @@
    "id": "NK-27s4pzQLufDhRG7CJcuMWN"
   },
   {
+   "name": "Ershov Andrei",
+   "type": "Person",
+   "countries": "ru",
+   "programs": "1135/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-24",
+   "id": "NK-74KgkL6oLXZNjVrjiFQ68X"
+  },
+  {
    "name": "Vinogradov Maksim",
    "type": "Person",
    "countries": "ru;ua",
@@ -3286,6 +3259,15 @@
    "datasets": "Ukraine NSDC State Register of Sanctions",
    "first_seen": "2026-11-24",
    "id": "NK-Bs5CMkQeRAieG6sySE648h"
+  },
+  {
+   "name": "GCU LNR \"Ediny Portal LNR\"",
+   "type": "Organization",
+   "countries": "ru",
+   "programs": "1135/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-24",
+   "id": "NK-DXwYuG5kaTGX9jYVFxmBM3"
   },
   {
    "name": "Joint-Stock Company \"Chernomorneftegaz Extraction\"",
@@ -3340,6 +3322,15 @@
    "datasets": "Ukraine NSDC State Register of Sanctions",
    "first_seen": "2026-11-24",
    "id": "NK-a7TNdWV97Lzt2MRzx4mPFk"
+  },
+  {
+   "name": "Miliaev Dmitrii",
+   "type": "Person",
+   "countries": "ru",
+   "programs": "1135/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
+   "datasets": "Ukraine NSDC State Register of Sanctions",
+   "first_seen": "2026-11-24",
+   "id": "NK-gexGvN4G4oJJToEmR9f2dp"
   },
   {
    "name": "Zaporozhye Directorate of the Federal Service for Environmental, Technological and Nuclear Supervision",
@@ -3531,15 +3522,6 @@
    "id": "ua-nsdc-37887-enaev-andrian-namirovic"
   },
   {
-   "name": "Ershov Andrei",
-   "type": "Person",
-   "countries": "ru",
-   "programs": "1135/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-24",
-   "id": "ua-nsdc-37888-ersov-andrij-mikolajovic"
-  },
-  {
    "name": "Kalachov Leonid",
    "type": "Person",
    "countries": "ua",
@@ -3592,15 +3574,6 @@
    "datasets": "Ukraine NSDC State Register of Sanctions",
    "first_seen": "2026-11-24",
    "id": "ua-nsdc-37894-mezinov-urij-gennadijovic"
-  },
-  {
-   "name": "Miliaev Dmitrii",
-   "type": "Person",
-   "countries": "ru",
-   "programs": "1135/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-24",
-   "id": "ua-nsdc-37895-milaev-dmitro-v-aceslavovic"
   },
   {
    "name": "Nemchenko Vladimir",
@@ -3684,15 +3657,6 @@
    "id": "ua-nsdc-37904-suvalkin-pavlo-valerijovic"
   },
   {
-   "name": "GCU LNR \"Ediny Portal LNR\"",
-   "type": "Organization",
-   "countries": "ru",
-   "programs": "1135/2026 - дії іноземної держави, іноземної юридичної чи фізичної особи, інших суб’єктів, які створюють реальні та/або потенційні загрози національним…",
-   "datasets": "Ukraine NSDC State Register of Sanctions",
-   "first_seen": "2026-11-24",
-   "id": "ua-nsdc-37906-derzavna-kazenna-ustanova-luganskoi-narodnoi-respubliki-edinij-informacijnij-portal-luganskoi-narodnoi-respubliki"
-  },
-  {
    "name": "ASPO \"FPSR\"",
    "type": "Organization",
    "countries": "ru",
@@ -3745,6 +3709,15 @@
    "datasets": "UK FCDO Sanctions List",
    "first_seen": "2026-11-23",
    "id": "NK-865bGMvabkDkHrA25fufVZ"
+  },
+  {
+   "name": "Berkeley Trading LLC",
+   "type": "Organization",
+   "countries": "ae",
+   "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
+   "datasets": "US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
+   "first_seen": "2026-11-23",
+   "id": "NK-MhfGv5rHonJHToiW4UZ9of"
   },
   {
    "name": "Rinaldo NAZZARO",
@@ -4015,15 +3988,6 @@
    "datasets": "US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2026-11-23",
    "id": "ofac-59183"
-  },
-  {
-   "name": "Berkeley Trading LLC",
-   "type": "Organization",
-   "countries": "ae",
-   "programs": "IRAN-EO13902 - Executive Order 13902 (Iran)",
-   "datasets": "US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
-   "first_seen": "2026-11-23",
-   "id": "ofac-59184"
   },
   {
    "name": "Integral Petro Energy Trading LLC",
@@ -4501,16 +4465,52 @@
    "datasets": "Iraq Terrorist Fund Freezing List",
    "first_seen": "2026-11-19",
    "id": "iq-aml-9d5fe0ba9cd02f3228a0d198a4a4de01502923f2"
+  },
+  {
+   "name": "Abbas Nizar Saleh Hassan Al-Jubouri",
+   "type": "Person",
+   "countries": "",
+   "programs": "\"\"",
+   "datasets": "Iraq Terrorist Fund Freezing List",
+   "first_seen": "2026-11-19",
+   "id": "iq-aml-a02c9f2fd18fbab7e8e802a3aeb7e0a4f474defc"
+  },
+  {
+   "name": "Ahmed Abdul Rahman Ahmed Ali Al-Jubouri",
+   "type": "Person",
+   "countries": "",
+   "programs": "\"\"",
+   "datasets": "Iraq Terrorist Fund Freezing List",
+   "first_seen": "2026-11-19",
+   "id": "iq-aml-a27c97e894eca4bbdc5f698c9da27f99c50de0a0"
+  },
+  {
+   "name": "Ali Jasim Mohammed Suleiman Al-Jubouri",
+   "type": "Person",
+   "countries": "",
+   "programs": "\"\"",
+   "datasets": "Iraq Terrorist Fund Freezing List",
+   "first_seen": "2026-11-19",
+   "id": "iq-aml-ab63cb7a9a2214e61a7debf3dba95b677cb69791"
+  },
+  {
+   "name": "Yusuf Ismail Jaru Hamid Al-Rukaybawi",
+   "type": "Person",
+   "countries": "",
+   "programs": "\"\"",
+   "datasets": "Iraq Terrorist Fund Freezing List",
+   "first_seen": "2026-11-19",
+   "id": "iq-aml-af07e9f517645704dece7ac8b46dc7969f50f10f"
   }
  ],
- "recent_total": 793,
+ "recent_total": 770,
  "vessels": [
   {
    "name": "IMO 8027705",
    "type": "Vessel",
    "countries": "mn;tr",
-   "programs": "1970 (Libya) - 2026-11-26;The Libya (Sanctions) (EU Exit) Regulations 2020 - 2026-11-24;\"décision du comité des sanctions des Nations unies du 24/11/2026 (ONU…",
-   "datasets": "Australian Sanctions Consolidated List;French National Asset Freezing System;UK FCDO Sanctions List",
+   "programs": "1970 (Libya) - 2026-11-26;\"Inscrit conformément aux paragraphes 10 a), 10 b), 10 c) et 10 d) de la résolution 2146 (2014), telle que modifiée par le paragraphe…",
+   "datasets": "Australian Sanctions Consolidated List;French National Asset Freezing System;Monaco National Fund Freezing List;UK FCDO Sanctions List",
    "first_seen": "2026-11-26",
    "id": "NK-TM7NTHGYu6dc6jA2h3Btx2",
    "imo": "8027705"
@@ -4919,7 +4919,7 @@
    "name": "IMO 9319404 (AVACHA)",
    "type": "Vessel",
    "countries": "ru",
-   "programs": "The Russia (Sanctions) (EU Exit) Regulations 2019 - The Secretary of State has reasonable grounds to suspect that IMO 9319404 (“AVACHA”) has been, is, and is…",
+   "programs": "The Russia (Sanctions) (EU Exit) Regulations 2019 - The Secretary of State has reasonable grounds to suspect that IMO 9319404 ('AVACHA') has been, is, and is…",
    "datasets": "UK FCDO Sanctions List",
    "first_seen": "2026-10-01",
    "id": "NK-AEgsu3TH5tJB8Rkv9xpPMM",
@@ -4939,7 +4939,7 @@
    "name": "IMO 9246621 (PORTOVYY)",
    "type": "Vessel",
    "countries": "ru",
-   "programs": "The Russia (Sanctions) (EU Exit) Regulations 2019 - The Secretary of State has reasonable grounds to suspect that IMO 9246621 (“PORTOVYY”) has been, is, and is…",
+   "programs": "The Russia (Sanctions) (EU Exit) Regulations 2019 - The Secretary of State has reasonable grounds to suspect that IMO 9246621 ('PORTOVYY') has been, is, and is…",
    "datasets": "UK FCDO Sanctions List",
    "first_seen": "2026-10-01",
    "id": "NK-ktS7xzTnHoqRhnePPZoLSn",
@@ -5129,7 +5129,7 @@
    "name": "IMO 9333591 (\"ARCTIC EXPRESS\")",
    "type": "Vessel",
    "countries": "ru",
-   "programs": "The Russia (Sanctions) (EU Exit) Regulations 2019 - The Secretary of State considers that there are reasonable grounds to suspect that IMO 9333591 ('ARCTIC…",
+   "programs": "The Russia (Sanctions) (EU Exit) Regulations 2019 - The Secretary of State considers that there are reasonable grounds to suspect that IMO 9333591 (“ARCTIC…",
    "datasets": "UK FCDO Sanctions List",
    "first_seen": "2026-08-06",
    "id": "NK-FsHRcnkzQebTatDt7UTns5",
@@ -5769,7 +5769,7 @@
    "name": "IMO 9294264 (\"ORION\")",
    "type": "Vessel",
    "countries": "ru",
-   "programs": "\"The Russia (Sanctions) (EU Exit) Regulations 2019 - The Secretary of State considers that there are reasonable grounds to suspect that IMO 9294264 (“ORION”)…",
+   "programs": "\"The Russia (Sanctions) (EU Exit) Regulations 2019 - The Secretary of State considers that there are reasonable grounds to suspect that IMO 9294264 ('ORION')…",
    "datasets": "UK FCDO Sanctions List",
    "first_seen": "2026-06-16",
    "id": "NK-DoqzSDcChJCiUY88oiz3kq",
@@ -9619,7 +9619,7 @@
    "name": "PIER",
    "type": "Vessel",
    "countries": "bb;ru",
-   "programs": "Russia / Russie - 1.1 - 2026-02-19;The Russia (Sanctions) (EU Exit) Regulations 2019 - IMO 9273442 (“Pier”) is, has been or is likely to be involved in…",
+   "programs": "Russia / Russie - 1.1 - 2026-02-19;The Russia (Sanctions) (EU Exit) Regulations 2019 - IMO 9273442 ('Pier') is, has been or is likely to be involved in…",
    "datasets": "Canadian Consolidated Autonomous Sanctions List;UK FCDO Sanctions List",
    "first_seen": "2025-07-21",
    "id": "NK-EXjphC6CWEwFR7wdaA9dzr",
@@ -9649,7 +9649,7 @@
    "name": "Da Wang",
    "type": "Vessel",
    "countries": "",
-   "programs": "2022-01-28 - 2020-08-18",
+   "programs": "2020-08-18 - 2022-01-28",
    "datasets": "US CBP Withhold Release Orders and Findings",
    "first_seen": "2025-07-21",
    "id": "us-cbpfl-ba32cb76e5dc3af2b8f2514cb7d4f84cfc34abda",
@@ -10889,7 +10889,7 @@
    "name": "VENGERY",
    "type": "Vessel",
    "countries": "ru",
-   "programs": "Russia / Russie - 1.1 - 2026-06-12;The Russia (Sanctions) (EU Exit) Regulations 2019 - IMO 9451642 ('VENGERY') is, has been, or is likely to be involved in…",
+   "programs": "Russia / Russie - 1.1 - 2026-06-12;The Russia (Sanctions) (EU Exit) Regulations 2019 - IMO 9451642 (“VENGERY”) is, has been, or is likely to be involved in…",
    "datasets": "Canadian Consolidated Autonomous Sanctions List;UK FCDO Sanctions List",
    "first_seen": "2025-05-09",
    "id": "NK-JsWcRPfrNLUPXKj85KjStf",
@@ -12939,7 +12939,7 @@
    "name": "OXIS",
    "type": "Vessel",
    "countries": "cm;ru",
-   "programs": "RUSSIA-EO14024 - Executive Order 14024 (Russia) - Executive Order 13224 (Terrorism);Russia / Russie - 1.1 - 2026-02-19;The Russia (Sanctions) (EU Exit)…",
+   "programs": "RUSSIA-EO14024 - Executive Order 13224 (Terrorism) - Executive Order 14024 (Russia);Russia / Russie - 1.1 - 2026-02-19;The Russia (Sanctions) (EU Exit)…",
    "datasets": "Canadian Consolidated Autonomous Sanctions List;UK FCDO Sanctions List;US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2025-01-10",
    "id": "NK-933VytZQRSXumMjr6xmJEL",
@@ -13179,7 +13179,7 @@
    "name": "TASCA",
    "type": "Vessel",
    "countries": "pa",
-   "programs": "RUSSIA-EO14024 - Executive Order 13846 (Iran) - Executive Order 14024 (Russia) - Executive Order 13662 (Ukraine)",
+   "programs": "RUSSIA-EO14024 - Executive Order 14024 (Russia) - Executive Order 13846 (Iran) - Executive Order 13662 (Ukraine)",
    "datasets": "US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2025-01-10",
    "id": "NK-HUJEizkjTuY5K6zQgWR5GG",
@@ -13759,7 +13759,7 @@
    "name": "Ivy",
    "type": "Vessel",
    "countries": "ru;vn",
-   "programs": "RUSSIA-EO14024 - Executive Order 13846 (Iran) - Executive Order 14024 (Russia) - Executive Order 13662 (Ukraine);Russia / Russie - 1.1 - 2025-11-06;The Russia…",
+   "programs": "RUSSIA-EO14024 - Executive Order 14024 (Russia) - Executive Order 13846 (Iran) - Executive Order 13662 (Ukraine);Russia / Russie - 1.1 - 2025-11-06;The Russia…",
    "datasets": "Canadian Consolidated Autonomous Sanctions List;UK FCDO Sanctions List;US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2025-01-10",
    "id": "NK-fGtcYxL5U8nVo7VDXBEEPz",
@@ -14339,7 +14339,7 @@
    "name": "CORTEX",
    "type": "Vessel",
    "countries": "km;ru",
-   "programs": "Autonomous (Vessels) - 2026-02-24;Russia / Russie - 1.1 - 2025-06-13;The Russia (Sanctions) (EU Exit) Regulations 2019 - IMO 9291250 (“CORTEX”) is involved in…",
+   "programs": "Autonomous (Vessels) - 2026-02-24;Russia / Russie - 1.1 - 2025-06-13;The Russia (Sanctions) (EU Exit) Regulations 2019 - IMO 9291250 ('CORTEX') is involved in…",
    "datasets": "Australian Sanctions Consolidated List;Canadian Consolidated Autonomous Sanctions List;EU Sanctions Map;UK FCDO Sanctions List",
    "first_seen": "2024-12-18",
    "id": "NK-MKidwShBWLnvCgUHcpj6KU",
@@ -18629,7 +18629,7 @@
    "name": "PARNIA",
    "type": "Vessel",
    "countries": "ir",
-   "programs": "IRAN - Executive Order 13382 (Non-proliferation) - Executive Order 13599 (Iran) - Executive Order - Convential Arms (Iran)",
+   "programs": "IRAN - Executive Order 13382 (Non-proliferation) - Executive Order - Convential Arms (Iran) - Executive Order 13599 (Iran)",
    "datasets": "US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2023-04-20",
    "id": "NK-7tYKKiC2Fuo4uCb38BYgfR",
@@ -18769,7 +18769,7 @@
    "name": "serenity",
    "type": "Vessel",
    "countries": "gy",
-   "programs": "VENEZUELA-EO13850 - Executive Order 13850 (Venezuela) - Executive Order 13224 (Terrorism)",
+   "programs": "VENEZUELA-EO13850 - Executive Order 13224 (Terrorism) - Executive Order 13850 (Venezuela)",
    "datasets": "US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2023-04-20",
    "id": "NK-9TGSUxPvDMWAhLKdfYjgTT",
@@ -19929,7 +19929,7 @@
    "name": "St. Vitamin",
    "type": "Vessel",
    "countries": "vc",
-   "programs": "CYBER2 - Executive Order 13661 (Ukraine) - Executive Order 13848 (Election) - Executive Order 13694 (Cyber)",
+   "programs": "CYBER2 - Executive Order 13694 (Cyber) - Executive Order 13661 (Ukraine) - Executive Order 13848 (Election)",
    "datasets": "US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2023-04-20",
    "id": "NK-HzbmbYendQzX5WcAx79sJa",
@@ -20259,7 +20259,7 @@
    "name": "Ostap Sheremeta",
    "type": "Vessel",
    "countries": "ru",
-   "programs": "PEESA-EO14039 - Executive Order 14024 (Russia) - Protecting Europe's Energy Security Act (PEESA)",
+   "programs": "PEESA-EO14039 - Protecting Europe's Energy Security Act (PEESA) - Executive Order 14024 (Russia)",
    "datasets": "US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2023-04-20",
    "id": "NK-LTDqsGEkqJ9oHYmi9SKj77",
@@ -20339,7 +20339,7 @@
    "name": "SUSANGIRD",
    "type": "Vessel",
    "countries": "ir;mt;pa;tz",
-   "programs": "2022-01-26;IRAN - Executive Order 13599 (Iran) - Executive Order 13224 (Terrorism)",
+   "programs": "2022-01-26;IRAN - Executive Order 13224 (Terrorism) - Executive Order 13599 (Iran)",
    "datasets": "Saudi Arabia National Terrorism List (UNSCR 1373);US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2023-04-20",
    "id": "NK-Lqx5ms4MCtwLX4VKSWHrzQ",
@@ -20429,7 +20429,7 @@
    "name": "Destiny",
    "type": "Vessel",
    "countries": "ir;lr;mn;pa",
-   "programs": "2022-01-26;IRAN - Executive Order 13599 (Iran) - Executive Order 13224 (Terrorism)",
+   "programs": "2022-01-26;IRAN - Executive Order 13224 (Terrorism) - Executive Order 13599 (Iran)",
    "datasets": "Saudi Arabia National Terrorism List (UNSCR 1373);US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2023-04-20",
    "id": "NK-MLfdhQKBKsjEynrGXkq5mp",
@@ -21879,7 +21879,7 @@
    "name": "Fiona",
    "type": "Vessel",
    "countries": "ru",
-   "programs": "CAATSA - RUSSIA - Executive Order 14024 (Russia) - Executive Order 14039 - CAATSA - Section 232",
+   "programs": "CAATSA - RUSSIA - Executive Order 14024 (Russia) - CAATSA - Section 232 - Executive Order 14039",
    "datasets": "US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2023-04-20",
    "id": "NK-XYKC2aQigY5KX6NoCkpTgv",
@@ -22489,7 +22489,7 @@
    "name": "ESPERANZA",
    "type": "Vessel",
    "countries": "cu",
-   "programs": "VENEZUELA-EO13850 - Executive Order 13850 (Venezuela) - Executive Order 14404 (Cuba)",
+   "programs": "VENEZUELA-EO13850 - Executive Order 14404 (Cuba) - Executive Order 13850 (Venezuela)",
    "datasets": "US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2023-04-20",
    "id": "NK-bG3uZRFkYDqgPFNz4X8X5C",
@@ -23129,7 +23129,7 @@
    "name": "HAPPINESS I",
    "type": "Vessel",
    "countries": "ir;mt;pa;tv;tz",
-   "programs": "2022-01-26;IRAN - Executive Order 13599 (Iran) - Executive Order 13224 (Terrorism)",
+   "programs": "2022-01-26;IRAN - Executive Order 13224 (Terrorism) - Executive Order 13599 (Iran)",
    "datasets": "Saudi Arabia National Terrorism List (UNSCR 1373);US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2023-04-20",
    "id": "NK-fnCbiJENHXpKRLjpQ87ehU",
@@ -23229,7 +23229,7 @@
    "name": "Madame Gu",
    "type": "Vessel",
    "countries": "ky",
-   "programs": "RUSSIA-EO14024 - Executive Order 13661 (Ukraine) - Executive Order 14024 (Russia)",
+   "programs": "RUSSIA-EO14024 - Executive Order 14024 (Russia) - Executive Order 13661 (Ukraine)",
    "datasets": "US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2023-04-20",
    "id": "NK-gKFN5AEhpsYzLVAcXDx3Y4",
@@ -23829,7 +23829,7 @@
    "name": "Maria Cristina",
    "type": "Vessel",
    "countries": "cu",
-   "programs": "VENEZUELA-EO13850 - Executive Order 13850 (Venezuela) - Executive Order 14404 (Cuba)",
+   "programs": "VENEZUELA-EO13850 - Executive Order 14404 (Cuba) - Executive Order 13850 (Venezuela)",
    "datasets": "US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2023-04-20",
    "id": "NK-jvGx7GuXBxFd2AbxzmuspN",
@@ -23979,7 +23979,7 @@
    "name": "DELICE",
    "type": "Vessel",
    "countries": "ir;pa",
-   "programs": "2022-01-26;NPWMD - Executive Order 13382 (Non-proliferation) - Executive Order 13599 (Iran) - Executive Order 13224 (Terrorism)",
+   "programs": "2022-01-26;NPWMD - Executive Order 13224 (Terrorism) - Executive Order 13382 (Non-proliferation) - Executive Order 13599 (Iran)",
    "datasets": "Saudi Arabia National Terrorism List (UNSCR 1373);US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2023-04-20",
    "id": "NK-knHaQ9xFi4WthPB4vD98Eg",
@@ -24039,7 +24039,7 @@
    "name": "DEVREZ",
    "type": "Vessel",
    "countries": "ir;pa",
-   "programs": "NPWMD - Executive Order 13382 (Non-proliferation) - Executive Order 13599 (Iran) - Executive Order 13224 (Terrorism)",
+   "programs": "NPWMD - Executive Order 13224 (Terrorism) - Executive Order 13382 (Non-proliferation) - Executive Order 13599 (Iran)",
    "datasets": "US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2023-04-20",
    "id": "NK-m3TS2kznTB6eLAVeEvdrQz",
@@ -24209,7 +24209,7 @@
    "name": "Ivan Sidorenko",
    "type": "Vessel",
    "countries": "ru",
-   "programs": "PEESA-EO14039 - Executive Order 14024 (Russia) - Protecting Europe's Energy Security Act (PEESA)",
+   "programs": "PEESA-EO14039 - Protecting Europe's Energy Security Act (PEESA) - Executive Order 14024 (Russia)",
    "datasets": "US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2023-04-20",
    "id": "NK-no6qUosL9USWGJ7fr2a5bg",
@@ -24359,7 +24359,7 @@
    "name": "Ryong Gun Bong",
    "type": "Vessel",
    "countries": "kp",
-   "programs": "1718 (DPRK) - 2026-08-28;2016-03-02;DPRK - Executive Order 13551 (North Korea);Décision du comité de sanction des Nations unies du 02/03/2016 (ONU Corée du…",
+   "programs": "(UE) 2017/1509 du 30/08/2017 (ONU Corée du Nord - RCSNU 1718 (2006) et R (UE) 2017/1509) - (UE) 2022/1503 du 09/09/2022 (ONU Corée du Nord - RCSNU 1718 (2006)…",
    "datasets": "Australian Sanctions Consolidated List;EU Council Official Journal Sanctioned Entities;French National Asset Freezing System;Monaco National Fund Freezing List;Switzerland SECO Sanctions/Embargoes;UN Security Council 1718 Designated Vessels List;US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2020-06-04",
    "id": "NK-FcnC2NqwdeTFB8g8dbha2X",
@@ -24399,7 +24399,7 @@
    "name": "Jon Jin 2",
    "type": "Vessel",
    "countries": "kp",
-   "programs": "1718 (DPRK) - 2026-08-28;2016-03-02;DPRK - Executive Order 13551 (North Korea);Décision du comité de sanction des Nations unies du 02/03/2016 (ONU Corée du…",
+   "programs": "(UE) 2017/1509 du 30/08/2017 (ONU Corée du Nord - RCSNU 1718 (2006) et R (UE) 2017/1509) - (UE) 2022/1503 du 09/09/2022 (ONU Corée du Nord - RCSNU 1718 (2006)…",
    "datasets": "Australian Sanctions Consolidated List;EU Council Official Journal Sanctioned Entities;French National Asset Freezing System;Monaco National Fund Freezing List;Switzerland SECO Sanctions/Embargoes;UN Security Council 1718 Designated Vessels List;US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2020-06-04",
    "id": "NK-HyML2U3kLfq5s365haDfQh",
@@ -24419,7 +24419,7 @@
    "name": "Tong Hung 1",
    "type": "Vessel",
    "countries": "kp",
-   "programs": "1718 (DPRK) - 2026-08-28;2016-03-02;DPRK3 - Executive Order 13722 (North Korea);Décision du comité de sanction des Nations unies du 02/03/2016 (ONU Corée du…",
+   "programs": "(UE) 2017/1509 du 30/08/2017 (ONU Corée du Nord - RCSNU 1718 (2006) et R (UE) 2017/1509) - (UE) 2022/1503 du 09/09/2022 (ONU Corée du Nord - RCSNU 1718 (2006)…",
    "datasets": "Australian Sanctions Consolidated List;EU Council Official Journal Sanctioned Entities;French National Asset Freezing System;Monaco National Fund Freezing List;Switzerland SECO Sanctions/Embargoes;UN Security Council 1718 Designated Vessels List;US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2020-06-04",
    "id": "NK-Ku3wRRnBqPkkLYH2LtMCKc",
@@ -24439,7 +24439,7 @@
    "name": "South Hill 2",
    "type": "Vessel",
    "countries": "sl",
-   "programs": "1718 (DPRK) - 2026-08-28;2016-03-02;DPRK - Executive Order 13551 (North Korea);Décision du comité de sanction des Nations unies du 02/03/2016 (ONU Corée du…",
+   "programs": "(UE) 2022/1503 du 09/09/2022 (ONU Corée du Nord - RCSNU 1718 (2006) et R (UE) 2017/1509) - (UE) 2017/1509 du 30/08/2017 (ONU Corée du Nord - RCSNU 1718 (2006)…",
    "datasets": "Australian Sanctions Consolidated List;EU Council Official Journal Sanctioned Entities;French National Asset Freezing System;Monaco National Fund Freezing List;Switzerland SECO Sanctions/Embargoes;UN Security Council 1718 Designated Vessels List;US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2020-06-04",
    "id": "NK-NqTj5MzhwpQAidDh3nAcfk",
@@ -24479,7 +24479,7 @@
    "name": "Rak Won 2",
    "type": "Vessel",
    "countries": "kp",
-   "programs": "1718 (DPRK) - 2026-08-28;2016-03-02;DPRK - Executive Order 13551 (North Korea);Décision du comité de sanction des Nations unies du 02/03/2016 (ONU Corée du…",
+   "programs": "(UE) 2022/1503 du 09/09/2022 (ONU Corée du Nord - RCSNU 1718 (2006) et R (UE) 2017/1509) - (UE) 2017/1509 du 30/08/2017 (ONU Corée du Nord - RCSNU 1718 (2006)…",
    "datasets": "Australian Sanctions Consolidated List;EU Council Official Journal Sanctioned Entities;French National Asset Freezing System;Monaco National Fund Freezing List;Switzerland SECO Sanctions/Embargoes;UN Security Council 1718 Designated Vessels List;US OFAC Specially Designated Nationals (SDN) List;US Trade Consolidated Screening List (CSL)",
    "first_seen": "2020-06-04",
    "id": "NK-RRGAQx3txVZaG2rr5TbUHa",

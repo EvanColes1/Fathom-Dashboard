@@ -1,7 +1,109 @@
 {
- "updated": "2026-12-05T07:59:03.302385+00:00",
+ "updated": "2026-12-05T14:43:04.357857+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "825f26afe1e1026e",
+   "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+   "summary": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
+   "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-05T12:57:42+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": [
+    "Russia",
+    "Qatar"
+   ]
+  },
+  {
+   "id": "4cda4a14455425b6",
+   "title": "Community cafe tackles food poverty and isolation",
+   "summary": "New community kitchen will help those struggling with the cost of living and loneliness.",
+   "url": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-05T12:20:06+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Economy"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "9da480d2305ecb60",
+   "title": "British public are ‘ready for a conversation’ about closer EU ties, says Louise Haigh",
+   "summary": "Cabinet minister says lack of backlash to Burnham’s plans shows UK is ‘ahead of the curve’",
+   "url": "https://www.independent.co.uk/news/uk/politics/louise-haigh-eu-brexit-europe-burnham-b3097273.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-05T11:33:34+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Party leadership",
+    "Europe"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "b2b67206a0d02a74",
+   "title": "The reality behind Andy Burnham’s AI warning",
+   "summary": "AI models have reached a point where they can build upon themselves without human control, experts warn",
+   "url": "https://www.independent.co.uk/news/uk/home-news/ai-burnham-dwp-warning-dangers-openai-google-b3094469.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-05T10:16:58+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "fce2577e5978f756",
+   "title": "Nvidia boss says ‘I don’t know’ more than 120 times during closed-door interview",
+   "summary": "A summary of the interviews released by the committees reported Mr Huang answered ‘I don’t know’ 122 times and ‘I do not recall’ 138 times.",
+   "url": "https://www.independent.co.uk/news/uk/politics/nvidia-donald-trump-john-kennedy-tim-scott-elizabeth-warren-b3097232.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-05T08:42:00+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "74a63b7e23d17a09",
+   "title": "Channel 4 braced for board shake-up in wake of Huw Edwards documentary row",
+   "summary": "Three of Channel 4's non-executive directors will step down next month in a boardroom shake-up amid the row over its now-abandoned documentary on Huw Edwards, the disgraced former BBC newsreader.",
+   "url": "https://news.sky.com/story/channel-4-braced-for-board-shake-up-in-wake-of-huw-edwards-documentary-row-13620176",
+   "source": "Sky News Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-05T07:18:00+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
   {
    "id": "a7a6138474b1ef3f",
    "title": "Thousands of toys on offer from £1 at charity sale",
@@ -11,21 +113,6 @@
    "group": "Economy news",
    "party_voice": "",
    "published": "2026-12-05T07:16:33+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "fce2577e5978f756",
-   "title": "Nvidia boss says ‘I don’t know’ more than 120 times during closed-door interview",
-   "summary": "A summary of the interviews released by the committees reported Mr Huang answered “I don’t know” 122 times and “I do not recall” 138 times.",
-   "url": "https://www.independent.co.uk/news/uk/politics/nvidia-donald-trump-john-kennedy-tim-scott-elizabeth-warren-b3097232.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-05T07:01:42+00:00",
    "dateonly": false,
    "parties": [],
    "topics": [],
@@ -360,7 +447,7 @@
    "group": "Government",
    "kind": "press_release",
    "party_voice": "",
-   "published": "2026-12-04T17:18:29Z",
+   "published": "2026-12-04T17:18:00Z",
    "parties": [],
    "topics": [
     "Tax and spending"
@@ -14427,140 +14514,6 @@
    "countries": []
   },
   {
-   "id": "7a7d1240c478520e",
-   "title": "Scouts say they face £1m tourist tax cost for overnight trips",
-   "summary": "The increased cost after the proposed Visitors Levy is imposed could price some young people out of joining Scout camps and other trips, the group said.",
-   "url": "https://www.bbc.co.uk/news/articles/cxdd1e9yvlzjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-21T13:29:55+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Tax and spending"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "b28eefa3bc614ca7",
-   "title": "Reform UK considers pact with Restore Britain to overcome stalling performance in polls",
-   "summary": "Thursday’s byelection in Castle Bromwich will be latest test for Nigel Farage’s party as rival eats into support Voters go to the polls in the village of Castle Bromwich in the West Midlands on Thursday in a little-noticed election that is the latest test for Reform at a time when it is…",
-   "url": "https://www.theguardian.com/politics/2026/nov/21/reform-uk-considers-pact-restore-britain-stalling-performance-polls",
-   "source": "Guardian Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-21T12:22:54+00:00",
-   "dateonly": false,
-   "parties": [
-    "Reform UK",
-    "Restore Britain"
-   ],
-   "topics": [
-    "Elections"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "9fc0b61bdeb0c015",
-   "title": "Sessions offer advice on rising energy costs",
-   "summary": "A council is urging people to seek support with rising energy costs on heating this winter.",
-   "url": "https://www.bbc.co.uk/news/articles/cmy49l3x893jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-11-21T12:09:49+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Elections",
-    "Energy bills"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "d0d19939b320e45a",
-   "title": "Rejoining EU ‘on the table’ as UK makes deals on trade and young people",
-   "summary": "All options open in future talks, says Ed Miliband, while prime minister hails ‘a good day for Britain and Europe’ The UK rejoining the EU could be on the table in informal discussions between Andy Burnham and European leaders in Brussels, Ed Miliband has said. The foreign secretary said “all…",
-   "url": "https://www.theguardian.com/politics/2026/nov/21/rejoining-eu-uk-trade-youth-deals-ed-miliband",
-   "source": "Guardian Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-21T11:33:01+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Party leadership",
-    "Europe"
-   ],
-   "tax": [],
-   "countries": [
-    "Belgium"
-   ]
-  },
-  {
-   "id": "39b53b91e77e43d0",
-   "title": "Burnham ‘determined to take UK back into EU’ after landmark deal with Brussels",
-   "summary": "It comes as foreign secretary Ed Miliband said ‘all options’ are on the table",
-   "url": "https://www.independent.co.uk/news/uk/politics/burnham-uk-eu-summit-brexit-b3089086.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-21T11:25:35+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Europe"
-   ],
-   "tax": [],
-   "countries": [
-    "Belgium"
-   ]
-  },
-  {
-   "id": "619a6a5c2b00496d",
-   "title": "‘National scandal’: residents in England rally against surge in mega-warehouse developments",
-   "summary": "Campaigners call out ‘greed’ of developers after 95% of ‘megashed’ planning applications approved in last 10 years When a planning application for a lot next to his new home landed in his letterbox, Jon Davis was crestfallen. He had just moved into the property in Bingham, Nottinghamshire, with his…",
-   "url": "https://www.theguardian.com/politics/2026/nov/21/national-scandal-residents-in-england-rally-against-surge-in-mega-warehouse-developments",
-   "source": "Guardian Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-21T10:00:54+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Housing"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "0c6a9c176423fbee",
-   "title": "Deal with EU not dependent on tuition fees agreement, Miliband says",
-   "summary": "Brussels sources had previously suggested the bloc might not apply the wider deal until fees were lowered for EU students in Britain.",
-   "url": "https://www.bbc.co.uk/news/articles/cm9w9p4geke8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-21T09:40:55+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Europe"
-   ],
-   "tax": [],
-   "countries": [
-    "Belgium"
-   ]
-  },
-  {
    "id": "d9c51d3510a38e74",
    "title": "Productivity: Economic indicators",
    "summary": "The level of output the economy produces for a given input is called productivity. Find the latest data on UK and international productivity.",
@@ -15127,6 +15080,40 @@
    ],
    "tax": [],
    "countries": []
+  },
+  {
+   "id": "a529be8bf209f4de",
+   "title": "HM Treasury Market Engagement Group summary minutes – November 2026",
+   "summary": "A senior level forum for financial market participants to share their views on UK-related developments in financial markets, including gilts and sterling, and broader market themes with the Chancellor of the Exchequer.",
+   "url": "https://www.gov.uk/government/publications/hm-treasury-market-engagement-group-summary-minutes-november-2026",
+   "source": "HMT",
+   "group": "Government",
+   "kind": "policy_paper",
+   "party_voice": "",
+   "published": "2026-11-19T07:30:00Z",
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "a3e5c5013abcbb66",
+   "title": "Three figures we should all pay attention to in the Milburn Review",
+   "summary": "It’s finally here: the Milburn Review of young people and work was published today. It’s big (over 250 pages); it’s bold (“a new settlement for the next generation”); and it’s brash (if its recommendations were implemented in full, it claims the UK would be “NEET Zero” by 2036-7). There are many,…",
+   "url": "https://www.resolutionfoundation.org/comment/three-figures-we-should-all-pay-attention-to-in-the-milburn-review/",
+   "source": "Resolution Foundation",
+   "group": "Tax and fiscal",
+   "party_voice": "",
+   "published": "2026-11-17T17:20:10+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Economy"
+   ],
+   "tax": [],
+   "countries": []
   }
  ],
  "feeds": [
@@ -15134,7 +15121,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 2,
+   "new": 1,
    "note": ""
   },
   {
@@ -15148,14 +15135,14 @@
    "name": "Sky News Politics",
    "group": "News",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 3,
+   "new": 2,
    "note": ""
   },
   {
@@ -15169,7 +15156,7 @@
    "name": "Sky News Business",
    "group": "Economy news",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
@@ -15197,7 +15184,7 @@
    "name": "UK in a Changing Europe",
    "group": "Analysis",
    "ok": true,
-   "new": 5,
+   "new": 4,
    "note": ""
   },
   {
@@ -15666,7 +15653,7 @@
   {
    "id": 769762,
    "title": "Do not extend the BBC licence fee to streaming services",
-   "signatures": 1154812,
+   "signatures": 1161138,
    "created": "2026-05-12T19:23:10.205Z",
    "responded": true,
    "debate": true,
@@ -15675,7 +15662,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 181899,
+   "signatures": 181930,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": false,
    "debate": true,
@@ -15684,7 +15671,7 @@
   {
    "id": 769589,
    "title": "End the mandatory fortification of white flour with folic acid immediately",
-   "signatures": 154529,
+   "signatures": 154744,
    "created": "2026-05-11T11:31:25.296Z",
    "responded": true,
    "debate": true,
@@ -15693,7 +15680,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 127735,
+   "signatures": 127800,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -15702,7 +15689,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 116755,
+   "signatures": 116798,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -15711,7 +15698,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 107934,
+   "signatures": 107959,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -15720,7 +15707,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 97336,
+   "signatures": 97409,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": false,
@@ -15729,7 +15716,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 88702,
+   "signatures": 88766,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -15738,7 +15725,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 84322,
+   "signatures": 84427,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -15747,7 +15734,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 65552,
+   "signatures": 65585,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": false,
    "debate": false,
@@ -15756,7 +15743,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 63405,
+   "signatures": 64297,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": false,
@@ -15765,7 +15752,7 @@
   {
    "id": 769616,
    "title": "Provide lifelong vet care and financial support for retired service animals",
-   "signatures": 56717,
+   "signatures": 56728,
    "created": "2026-05-11T16:52:32.448Z",
    "responded": true,
    "debate": false,
