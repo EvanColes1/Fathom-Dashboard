@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-05T14:43:04.357857+00:00",
- "since": "2026-11-05",
+ "updated": "2026-12-06T14:42:04.419671+00:00",
+ "since": "2026-11-06",
  "whitehall": [
+  {
+   "title": "Guatemala travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/guatemala",
+   "published": "2026-12-06T00:34:01Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "americas"
+   ],
+   "countries": [
+    "Guatemala"
+   ]
+  },
   {
    "title": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026",
    "url": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
@@ -1540,20 +1556,6 @@
    ]
   },
   {
-   "title": "Marshall Islands travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/marshall-islands",
-   "published": "2026-12-02T16:35:02Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
    "title": "Guns, knives, swords and other offensive weapons: UK border control",
    "url": "https://www.gov.uk/guidance/import-controls-on-offensive-weapons",
    "published": "2026-12-02T16:33:29Z",
@@ -2523,87 +2525,87 @@
  "attention": [
   {
    "country": "United States",
-   "news_7d": 395,
+   "news_7d": 409,
    "contributions": 128,
    "debates": 1,
    "statements": 2
   },
   {
    "country": "Russia",
-   "news_7d": 257,
+   "news_7d": 262,
    "contributions": 108,
    "debates": 2,
    "statements": 0
   },
   {
    "country": "Ukraine",
-   "news_7d": 222,
+   "news_7d": 220,
    "contributions": 161,
    "debates": 3,
    "statements": 2
   },
   {
-   "country": "Israel",
-   "news_7d": 160,
-   "contributions": 72,
-   "debates": 0,
-   "statements": 0
-  },
-  {
    "country": "France",
-   "news_7d": 153,
+   "news_7d": 163,
    "contributions": 83,
    "debates": 0,
    "statements": 1
   },
   {
+   "country": "Israel",
+   "news_7d": 162,
+   "contributions": 72,
+   "debates": 0,
+   "statements": 0
+  },
+  {
    "country": "Iran",
-   "news_7d": 125,
+   "news_7d": 131,
    "contributions": 86,
    "debates": 1,
    "statements": 1
   },
   {
    "country": "China",
-   "news_7d": 124,
+   "news_7d": 126,
    "contributions": 136,
    "debates": 5,
    "statements": 2
   },
   {
    "country": "Palestine",
-   "news_7d": 111,
+   "news_7d": 119,
    "contributions": 86,
    "debates": 2,
    "statements": 1
   },
   {
    "country": "Spain",
-   "news_7d": 89,
+   "news_7d": 76,
    "contributions": 33,
    "debates": 0,
    "statements": 0
   },
   {
-   "country": "Yemen",
-   "news_7d": 69,
-   "contributions": 10,
+   "country": "Nigeria",
+   "news_7d": 61,
+   "contributions": 14,
    "debates": 0,
-   "statements": 1
+   "statements": 0
   },
   {
    "country": "Saudi Arabia",
-   "news_7d": 65,
+   "news_7d": 59,
    "contributions": 9,
    "debates": 0,
    "statements": 1
   },
   {
-   "country": "Nigeria",
-   "news_7d": 56,
-   "contributions": 14,
+   "country": "Yemen",
+   "news_7d": 58,
+   "contributions": 10,
    "debates": 0,
-   "statements": 0
+   "statements": 1
   }
  ],
  "issues": [
