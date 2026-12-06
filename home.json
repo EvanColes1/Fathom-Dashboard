@@ -1,7 +1,44 @@
 {
- "updated": "2026-12-05T18:08:19.460110+00:00",
+ "updated": "2026-12-06T00:13:33.593493+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "12f4b5e913a29915",
+   "title": "People going without heating due to 'diabolical' price of oil",
+   "summary": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+   "url": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-06T00:04:01+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Elections",
+    "Energy bills"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "c0eda8f2ef6fc642",
+   "title": "Tories reportedly plan radical overhaul of UK pensions",
+   "summary": "The Tories’ new proposal could see the employee’s pension contributions paid into an individual pot throughout their careers",
+   "url": "https://www.independent.co.uk/news/uk/politics/conservatives-pension-savings-new-plan-isas-b3097400.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-05T22:00:18+00:00",
+   "dateonly": false,
+   "parties": [
+    "Conservative"
+   ],
+   "topics": [],
+   "tax": [
+    "Pensions"
+   ],
+   "countries": []
+  },
   {
    "id": "5756d5f40810c464",
    "title": "MI6 tracking ‘potentially catastrophic risks’ linked to AI – spy chief",
@@ -14405,92 +14442,6 @@
    "countries": []
   },
   {
-   "id": "2338b4329255d3a2",
-   "title": "Hundreds of applications, no replies: Inside the job ghosting problem‌",
-   "summary": "People say they often hear nothing back after applying for jobs. But could employers be forced to respond to every applicant?",
-   "url": "https://www.bbc.co.uk/news/articles/cm2d94le23xyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-11-22T00:04:07+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Economy"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "11354a95189bd921",
-   "title": "Spitting Image co-creator Peter Fluck dies aged 85",
-   "summary": "The 85-year-old he died in the early hours of Saturday at home in Cornwall, following a recent illness.",
-   "url": "https://www.bbc.co.uk/news/articles/cm3vg9dqr6zyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-21T21:39:22+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "77dc6699879b94fc",
-   "title": "Reform vows to ban foreign graduates who fail to repay student loans from UK",
-   "summary": "Reform had already pledged to ban foreign students from taxpayer-funded student loan",
-   "url": "https://www.independent.co.uk/news/uk/politics/reform-foreign-graduate-student-loan-ban-b3089282.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-21T21:35:55+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "581a425588067580",
-   "title": "UK should only rejoin EU if it innovates on technology, Blair warns",
-   "summary": "The former prime minister argues the European Union is probably moving in the wrong direction on technology innovation.",
-   "url": "https://www.bbc.co.uk/news/articles/c893r4923wngo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-21T19:33:49+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Party leadership",
-    "Europe"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "5c8e1d526d4f4662",
-   "title": "How Farage is ‘not dead yet’ and plotting his political comeback",
-   "summary": "The return of Brexit has come just at the right time for Nigel Farage as he tries to fix his problems with Rupert Lowe and Putin and professionalise Reform UK in a bid to make a comeback, writes political editor David Maddox",
-   "url": "https://www.independent.co.uk/news/uk/politics/nigel-farage-reform-political-comeback-b3089164.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-21T19:17:03+00:00",
-   "dateonly": false,
-   "parties": [
-    "Reform UK"
-   ],
-   "topics": [
-    "Europe"
-   ],
-   "tax": [],
-   "countries": [
-    "Russia"
-   ]
-  },
-  {
    "id": "d9c51d3510a38e74",
    "title": "Productivity: Economic indicators",
    "summary": "The level of output the economy produces for a given input is called productivity. Find the latest data on UK and international productivity.",
@@ -15106,6 +15057,53 @@
    "topics": [],
    "tax": [],
    "countries": []
+  },
+  {
+   "id": "1429ca31f72cd7b4",
+   "title": "Firm concentration & job design: the case of schedule flexible work arrangements",
+   "summary": "",
+   "url": "https://ifs.org.uk/publications/firm-concentration-job-design-case-schedule-flexible-work-arrangements",
+   "source": "Institute for Fiscal Studies",
+   "group": "Tax and fiscal",
+   "party_voice": "",
+   "published": "2026-11-16T00:00:00+00:00",
+   "dateonly": true,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "9b58fa2daa58c5dd",
+   "title": "You’ve got mail (finally): your Milburn cram sheet inside",
+   "summary": "Afternoon all, If you’re reading this then we have survived not only doomsday but also an email free Friday – hope you enjoyed it. And avoiding the end of the world is not the only forecast to be improved upon this week. GDP grew 0.7 per cent in Q3, putting our year-to-date growth second in ……",
+   "url": "https://www.resolutionfoundation.org/comment/youve-got-mail-finally-your-milburn-cram-sheet-inside/",
+   "source": "Resolution Foundation",
+   "group": "Tax and fiscal",
+   "party_voice": "",
+   "published": "2026-11-13T15:04:30+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Economy"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "d1d1355a14fb3e60",
+   "title": "The injunction that permanently silenced Russell Brand’s accuser",
+   "summary": "Now updated following Jemima Goldsmith’s response to our original report. In 2014, a massage therapist called Sylvie Berki accused Russell Brand of assaulting her. The police took no further action. Mr Brand and his then girlfriend, Jemima Goldsmith, sued her. Ms Berki had no lawyer, and there was…",
+   "url": "https://taxpolicy.org.uk/2026/11/07/russell-brand-secret-injunction/",
+   "source": "Tax Policy Associates",
+   "group": "Tax and fiscal",
+   "party_voice": "",
+   "published": "2026-11-07T09:17:36+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
   }
  ],
  "feeds": [
@@ -15134,14 +15132,14 @@
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 3,
+   "new": 1,
    "note": ""
   },
   {
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
@@ -15197,7 +15195,7 @@
    "name": "Institute for Fiscal Studies",
    "group": "Tax and fiscal",
    "ok": true,
-   "new": 2,
+   "new": 1,
    "note": ""
   },
   {
@@ -15645,7 +15643,7 @@
   {
    "id": 769762,
    "title": "Do not extend the BBC licence fee to streaming services",
-   "signatures": 1163506,
+   "signatures": 1166887,
    "created": "2026-05-12T19:23:10.205Z",
    "responded": true,
    "debate": true,
@@ -15654,7 +15652,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 181934,
+   "signatures": 181961,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": false,
    "debate": true,
@@ -15663,7 +15661,7 @@
   {
    "id": 769589,
    "title": "End the mandatory fortification of white flour with folic acid immediately",
-   "signatures": 154824,
+   "signatures": 155020,
    "created": "2026-05-11T11:31:25.296Z",
    "responded": true,
    "debate": true,
@@ -15672,7 +15670,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 127825,
+   "signatures": 127864,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -15681,7 +15679,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 116820,
+   "signatures": 116847,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -15690,7 +15688,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 107963,
+   "signatures": 107972,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -15699,7 +15697,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 97443,
+   "signatures": 97487,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": false,
@@ -15708,7 +15706,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 88796,
+   "signatures": 88883,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -15717,7 +15715,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 84464,
+   "signatures": 84527,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -15726,7 +15724,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 65599,
+   "signatures": 65626,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": false,
    "debate": false,
@@ -15735,7 +15733,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 64939,
+   "signatures": 65479,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": false,
@@ -15744,7 +15742,7 @@
   {
    "id": 769616,
    "title": "Provide lifelong vet care and financial support for retired service animals",
-   "signatures": 56734,
+   "signatures": 56742,
    "created": "2026-05-11T16:52:32.448Z",
    "responded": true,
    "debate": false,
@@ -16310,7 +16308,7 @@
    "source": "Bank of England",
    "series": [
     {
-     "d": "2024-11-05",
+     "d": "2024-11-06",
      "v": 5.0
     },
     {
