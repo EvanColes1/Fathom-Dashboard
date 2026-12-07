@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-06T17:58:15.345215+00:00",
+ "updated": "2026-12-07T00:21:26.573409+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "01c581274e2ef4e0",
+   "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+   "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+   "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-07T00:05:38+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "6355fa0752f5874a",
+   "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+   "summary": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-07T00:05:33+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [],
+   "countries": []
+  },
   {
    "id": "0bc647dcb2b2e9a0",
    "title": "Top Tory defies Badenoch and backs Burnham over ‘eminently sensible’ Brexit rethink",
@@ -10,7 +44,7 @@
    "source": "Independent Politics",
    "group": "News",
    "party_voice": "",
-   "published": "2026-12-06T17:48:44+00:00",
+   "published": "2026-12-06T19:37:39+00:00",
    "dateonly": false,
    "parties": [
     "Labour",
@@ -19,6 +53,38 @@
    "topics": [
     "Economy",
     "Europe"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "845a16bca8a38ce3",
+   "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+   "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-06T18:46:09+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "2eeb87f14b02ba5f",
+   "title": "AI risks largely ‘traditional challenges with modern technology’, Streeting says",
+   "summary": "The Defence Secretary drew comparisons with the fears that came with developments in the nuclear and other fields.",
+   "url": "https://www.independent.co.uk/news/uk/politics/jonathan-reynolds-wes-streeting-defence-secretary-andy-burnham-b3097616.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-06T17:44:03+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Defence"
    ],
    "tax": [],
    "countries": []
@@ -2367,8 +2433,8 @@
    "title": "Tech companies issue urgent call for advanced security over AI threat",
    "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
    "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
+   "source": "BBC Politics",
+   "group": "News",
    "party_voice": "",
    "published": "2026-12-03T14:55:41+00:00",
    "dateonly": false,
@@ -14420,40 +14486,6 @@
    ]
   },
   {
-   "id": "8fce329df41e4d8a",
-   "title": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
-   "summary": "AI employees in the industry's epicentre - San Francisco - worry that the sector is overheated.",
-   "url": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-11-23T00:08:00+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "9e0e59e94b700d88",
-   "title": "Theresa May’s blast from the past calls Tories back to their unhappy place | Peter Walker",
-   "summary": "Conservatives may instinctively want to push back against closer EU ties, but they have to train their focus elsewhere Anyone who accidentally switched to BBC One at about 9.45am on Sunday to be greeted by Theresa May awkwardly espousing the virtues of Brexit could have been forgiven for thinking…",
-   "url": "https://www.theguardian.com/politics/2026/nov/22/theresa-may-blast-from-the-past-tories-brexit",
-   "source": "Guardian Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-22T22:00:58+00:00",
-   "dateonly": false,
-   "parties": [
-    "Conservative"
-   ],
-   "topics": [
-    "Europe"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "d9c51d3510a38e74",
    "title": "Productivity: Economic indicators",
    "summary": "The level of output the economy produces for a given input is called productivity. Find the latest data on UK and international productivity.",
@@ -15054,36 +15086,6 @@
    ],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "ecae46373f640a93",
-   "title": "Institutional transmission of social preferences",
-   "summary": "",
-   "url": "https://ifs.org.uk/publications/institutional-transmission-social-preferences",
-   "source": "Institute for Fiscal Studies",
-   "group": "Tax and fiscal",
-   "party_voice": "",
-   "published": "2026-11-17T00:00:00+00:00",
-   "dateonly": true,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "1429ca31f72cd7b4",
-   "title": "Firm concentration & job design: the case of schedule flexible work arrangements",
-   "summary": "",
-   "url": "https://ifs.org.uk/publications/firm-concentration-job-design-case-schedule-flexible-work-arrangements",
-   "source": "Institute for Fiscal Studies",
-   "group": "Tax and fiscal",
-   "party_voice": "",
-   "published": "2026-11-16T00:00:00+00:00",
-   "dateonly": true,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
   }
  ],
  "feeds": [
@@ -15112,14 +15114,14 @@
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 4,
+   "new": 1,
    "note": ""
   },
   {
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 0,
+   "new": 3,
    "note": ""
   },
   {
@@ -15175,7 +15177,7 @@
    "name": "Institute for Fiscal Studies",
    "group": "Tax and fiscal",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
@@ -15623,7 +15625,7 @@
   {
    "id": 769762,
    "title": "Do not extend the BBC licence fee to streaming services",
-   "signatures": 1177262,
+   "signatures": 1180540,
    "created": "2026-05-12T19:23:10.205Z",
    "responded": true,
    "debate": true,
@@ -15632,7 +15634,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 182029,
+   "signatures": 182071,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": false,
    "debate": true,
@@ -15641,7 +15643,7 @@
   {
    "id": 769589,
    "title": "End the mandatory fortification of white flour with folic acid immediately",
-   "signatures": 155396,
+   "signatures": 155590,
    "created": "2026-05-11T11:31:25.296Z",
    "responded": true,
    "debate": true,
@@ -15650,7 +15652,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 127979,
+   "signatures": 128067,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -15659,7 +15661,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 116909,
+   "signatures": 116961,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -15668,7 +15670,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 108004,
+   "signatures": 108017,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -15677,7 +15679,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 97625,
+   "signatures": 97687,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": false,
@@ -15686,7 +15688,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 89076,
+   "signatures": 89241,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -15695,7 +15697,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 84677,
+   "signatures": 84728,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -15704,7 +15706,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 66133,
+   "signatures": 66353,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": false,
@@ -15713,20 +15715,20 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 65655,
+   "signatures": 65696,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": false,
    "debate": false,
    "url": "https://petition.parliament.uk/petitions/781048"
   },
   {
-   "id": 769616,
-   "title": "Provide lifelong vet care and financial support for retired service animals",
-   "signatures": 56757,
-   "created": "2026-05-11T16:52:32.448Z",
+   "id": 778680,
+   "title": "Launch a public inquiry into the regulation of animal experimentation",
+   "signatures": 56846,
+   "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
-   "url": "https://petition.parliament.uk/petitions/769616"
+   "url": "https://petition.parliament.uk/petitions/778680"
   }
  ],
  "indicators": [
@@ -16287,10 +16289,6 @@
    "good": "",
    "source": "Bank of England",
    "series": [
-    {
-     "d": "2024-11-06",
-     "v": 5.0
-    },
     {
      "d": "2024-11-07",
      "v": 4.75
