@@ -1,25 +1,285 @@
 {
- "updated": "2026-12-07T13:46:03.064372+00:00",
+ "updated": "2026-12-07T17:34:14.370281+00:00",
  "government": "Labour",
  "articles": [
   {
    "id": "42385d929a48b750",
-   "title": "UK will continue to 'stand with Ukraine', PM says as he meets Zelensky in London",
-   "summary": "The prime minister also confirmed details of a new package of Storm Shadow long-range missiles for Ukraine.",
+   "title": "UK to provide more Storm Shadow missiles to Ukraine as Zelensky meets PM and Prince William",
+   "summary": "It marks the Ukrainian president's first official audience with the Prince of Wales.",
    "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Politics",
    "group": "News",
    "party_voice": "",
-   "published": "2026-12-07T13:43:38+00:00",
+   "published": "2026-12-07T17:04:55+00:00",
    "dateonly": false,
    "parties": [],
-   "topics": [
-    "Party leadership"
-   ],
+   "topics": [],
    "tax": [],
    "countries": [
     "Ukraine"
    ]
+  },
+  {
+   "id": "0e8852cc6677f33b",
+   "title": "Peer calls for Hillsborough Law duty of candour to cover MPs and Lords",
+   "summary": "The Public Office (Accountability) Bill aims to prevent cover-ups after the Hillsborough disaster.",
+   "url": "https://www.bbc.co.uk/news/articles/cwe854ze5pgmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-07T17:04:09+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "70af7a764fe21ffe",
+   "title": "Burnham: Russia will not break us apart",
+   "summary": "Burnham’s defiant message comes after Zelensky warned that Putin would try to crash Britain’s financial markets",
+   "url": "https://www.independent.co.uk/news/uk/politics/burnham-russia-ukraine-uk-disinformation-putin-b3098030.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-07T16:52:28+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "9b6061cc7899a539",
+   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+   "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+   "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-07T16:46:39+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "0e9b781f03a711e5",
+   "title": "Unemployment by ethnic background",
+   "summary": "This short briefing summarises trends in unemployment rates and looks at how rates vary by ethnicity, age and sex.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/sn06385/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-12-07T16:25:42+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Economy"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "5efc3cf9e727d9d5",
+   "title": "Home CCTV systems and data protection law",
+   "summary": "The domestic use of CCTV must comply with data protection law if a camera captures other people's property or a public area.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/sn01803/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-12-07T16:04:02+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "bc8d382e17260f56",
+   "title": "Rent Officer Functions privacy notice",
+   "summary": "Find out about Rent Officer Functions’ data protection policy and procedures.",
+   "url": "https://www.gov.uk/government/publications/rent-officer-functions-privacy-notice",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "guidance",
+   "party_voice": "",
+   "published": "2026-12-07T15:55:39Z",
+   "parties": [],
+   "topics": [
+    "Housing"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "3a2c804fb78a669b",
+   "title": "UK participation in the EU Erasmus+ programme 2027/2028",
+   "summary": "The UK will rejoin the EU Erasmus+ programme from 1 January 2027, initially for one year, with future ongoing participation to be decided later",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12397/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-12-07T15:53:48+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Europe"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "76d7e3a4ad60d4bc",
+   "title": "Report calls for government spending transparency",
+   "summary": "Report says it is more important than ever the government can demonstrate how public money is spent.",
+   "url": "https://www.bbc.co.uk/news/articles/cmewv781exqgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-07T15:36:27+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "b7a7a220263a90c7",
+   "title": "Water reform: “A new vision for water”",
+   "summary": "The government has announced a series of water reforms. Find out more about these plans and the next steps.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10998/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-12-07T15:14:33+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "2af3bce369b0d413",
+   "title": "Frank Millard: The Burnham mythology is based on half truths and crafted contradictions",
+   "summary": "When the mythology wears off the Labour Party will be demoralised and split again, but if Burnham calls an election while there is still glitter in his hair… The post Frank Millard: The Burnham mythology is based on half truths and crafted contradictions appeared first on Conservative Home .",
+   "url": "https://conservativehome.com/2026/12/07/frank-millard-the-burnham-mythology-is-based-on-half-truths-and-crafted-contradictions/",
+   "source": "ConservativeHome",
+   "group": "Party voices",
+   "party_voice": "Conservative",
+   "published": "2026-12-07T15:00:15+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour",
+    "Conservative"
+   ],
+   "topics": [
+    "Elections"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "61470501acc8299c",
+   "title": "Financial Inclusion Committee",
+   "summary": "Information about the work of the Financial Inclusion Committee, including Terms of Reference and list of Committee members.",
+   "url": "https://www.gov.uk/government/publications/financial-inclusion-committee",
+   "source": "HMT",
+   "group": "Government",
+   "kind": "policy_paper",
+   "party_voice": "",
+   "published": "2026-12-07T14:53:37Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "b65c99e9c229445d",
+   "title": "I save £10k a year in childcare by crossing the border",
+   "summary": "One parent from Northern Ireland says she saves £10,000 a year by sending her child to a nursery in the Republic.",
+   "url": "https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-07T14:52:24+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": [
+    "Ireland"
+   ]
+  },
+  {
+   "id": "01549ef386cfb846",
+   "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+   "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
+   "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-07T14:50:45+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "2562a808e6b7334c",
+   "title": "Change in bonus rates for Save As You Earn (SAYE) share option schemes",
+   "summary": "The latest changes to the bonus rates for Save As You Earn (SAYE) share option schemes.",
+   "url": "https://www.gov.uk/government/publications/change-in-bonus-rates-for-save-as-you-earn-saye-share-option-schemes",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "guidance",
+   "party_voice": "",
+   "published": "2026-12-07T14:30:08Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "20643c6a463a210e",
+   "title": "Local reference rent levels",
+   "summary": "Local reference rent (LRR) levels in broad rental market areas, residential property in England, by number of rooms collection.",
+   "url": "https://www.gov.uk/government/collections/local-reference-rents-levels-collection",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "document_collection",
+   "party_voice": "",
+   "published": "2026-12-07T14:17:41Z",
+   "parties": [],
+   "topics": [
+    "Housing"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "02b333e6339e24f1",
+   "title": "Local reference rents, listed by BRMA and property size (November 2026)",
+   "summary": "Local reference rent (LRR) levels by number of rooms and broad rental market areas (BRMA) for residential properties in England in November 2026.",
+   "url": "https://www.gov.uk/government/publications/local-reference-rents-listed-by-brma-and-property-size-november-2026",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "research",
+   "party_voice": "",
+   "published": "2026-12-07T14:04:14Z",
+   "parties": [],
+   "topics": [
+    "Housing"
+   ],
+   "tax": [],
+   "countries": []
   },
   {
    "id": "2105abe826cfcb12",
@@ -37,28 +297,6 @@
    ],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "70af7a764fe21ffe",
-   "title": "Burnham: Russia will not break us apart",
-   "summary": "The prime minister was speaking at a Ukraine summit in London",
-   "url": "https://www.independent.co.uk/news/uk/politics/burnham-russia-ukraine-uk-disinformation-putin-b3098030.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-07T13:22:37+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Party leadership"
-   ],
-   "tax": [],
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
   },
   {
    "id": "0a6fa5a033f9726f",
@@ -96,28 +334,13 @@
   },
   {
    "id": "79a5fd06d0b155c5",
-   "title": "Under-fire Poundland boss steps aside as retail charity ambassador",
+   "title": "Under-fire boss of Poundland owner steps aside as retail charity ambassador",
    "summary": "The executive who presided over last month's collapse of Poundland has stepped aside from his post at Britain's leading retail charity after a wave of employee protests.",
    "url": "https://news.sky.com/story/under-fire-poundland-boss-steps-aside-as-retail-charity-ambassador-13621197",
    "source": "Sky News Business",
    "group": "Economy news",
    "party_voice": "",
    "published": "2026-12-07T13:15:00+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "0e8852cc6677f33b",
-   "title": "Peer calls for Hillsborough Law's duty of candour to cover MPs and Lords",
-   "summary": "The Public Office (Accountability) Bill aims to prevent cover-ups after the Hillsborough disaster.",
-   "url": "https://www.bbc.co.uk/news/articles/cwe854ze5pgmo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-07T13:13:36+00:00",
    "dateonly": false,
    "parties": [],
    "topics": [],
@@ -140,21 +363,6 @@
     "Energy bills",
     "Europe"
    ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "01549ef386cfb846",
-   "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-   "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
-   "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-07T13:04:24+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
    "tax": [],
    "countries": []
   },
@@ -200,6 +408,21 @@
    "kind": "guidance",
    "party_voice": "",
    "published": "2026-12-07T12:33:16Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "6663bcd4dedf7493",
+   "title": "AI safety",
+   "summary": "This briefing provides an introduction to artificial intelligence (AI) safety, focusing on possible AI risks and harms, as well as AI safety governance.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12231/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-12-07T12:22:50+00:00",
+   "dateonly": false,
    "parties": [],
    "topics": [],
    "tax": [],
@@ -270,6 +493,21 @@
    ]
   },
   {
+   "id": "e20d5ac9572dcf58",
+   "title": "Constituency data: Green belt land in England",
+   "summary": "This interactive dashboard provides statistics on land designated as green belt for parliamentary constituencies in England.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10898/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-12-07T11:54:18+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
    "id": "f03356e4af3b64c3",
    "title": "Plans to digitise UK financial markets unveiled by regulators",
    "summary": "The plans could see the UK’s first digital native government bond, DIGIT, issued early next year.",
@@ -309,6 +547,21 @@
    "kind": "guidance",
    "party_voice": "",
    "published": "2026-12-07T11:26:11Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "c011c2f9a8836437",
+   "title": "BBC Charter Renewal: A reading list",
+   "summary": "The BBC's Charter review, launched in December 2025, aims to \"futureproof\" the BBC.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10465/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-12-07T11:19:41+00:00",
+   "dateonly": false,
    "parties": [],
    "topics": [],
    "tax": [],
@@ -394,6 +647,21 @@
    "countries": [
     "United States"
    ]
+  },
+  {
+   "id": "7117d777d56f3433",
+   "title": "Financial markets: Economic indicators",
+   "summary": "The price of shares and commodities can help show the health of the economy. Find the latest data on the prices of shares, oil and gold.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/sn05207/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-12-07T10:39:31+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
   },
   {
    "id": "88eaa9d053b99279",
@@ -653,21 +921,6 @@
    "countries": []
   },
   {
-   "id": "7117d777d56f3433",
-   "title": "Financial markets: Economic indicators",
-   "summary": "The price of shares and commodities can help show the health of the economy. Find the latest data on the prices of shares, oil and gold.",
-   "url": "https://commonslibrary.parliament.uk/research-briefings/sn05207/",
-   "source": "House of Commons Library",
-   "group": "Analysis",
-   "party_voice": "",
-   "published": "2026-12-07T08:53:46+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "1dc83db0d52633a4",
    "title": "Reform has returned to BBC bashing and Brexit because fearmongering about migrants is no longer working",
    "summary": "Political editor David Maddox looks at how a drop in public concern over immigration is linked to a collapse in support for Reform UK",
@@ -824,23 +1077,6 @@
    ],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "b65c99e9c229445d",
-   "title": "I save £10k a year in childcare by crossing the border",
-   "summary": "One parent from Northern Ireland says she saves £10,000 a year by sending her child to a nursery in the Republic.",
-   "url": "https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-07T06:19:22+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "Ireland"
-   ]
   },
   {
    "id": "716c0f4765e674ff",
@@ -3622,13 +3858,13 @@
   {
    "id": "daaffad6901f08ad",
    "title": "More help for people sleeping rough",
-   "summary": "Drug and alcohol treatment alongside housing support as part of Prime Minister pledge",
+   "summary": "Drug and alcohol treatment alongside housing support as part of Prime Minister's pledge.",
    "url": "https://www.gov.uk/government/news/more-help-for-people-sleeping-rough",
    "source": "DHSC",
    "group": "Government",
    "kind": "press_release",
    "party_voice": "",
-   "published": "2026-12-03T11:02:03Z",
+   "published": "2026-12-03T11:02:00Z",
    "parties": [],
    "topics": [
     "Party leadership",
@@ -14094,41 +14330,6 @@
    "countries": []
   },
   {
-   "id": "dff70a59c1fec65c",
-   "title": "Armenian prime minister proposes new constitution in bid for peace with Azerbaijan",
-   "summary": "Armenian Prime Minister Nikol Pashinyan has presented a proposed draft version of the country’s new constitution in the latest step toward a peace agreement with neighboring Azerbaijan",
-   "url": "https://www.independent.co.uk/news/uk/politics/nikol-pashinyan-azerbaijan-russia-united-states-european-union-b3090127.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-23T17:16:22+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Party leadership"
-   ],
-   "tax": [],
-   "countries": [
-    "Armenia",
-    "Azerbaijan"
-   ]
-  },
-  {
-   "id": "c125439552528f8f",
-   "title": "Faisal Islam: Why Jensen Huang proved too big to fire",
-   "summary": "Huang's role at the centre of his company's journey to lynchpin of AI proved crucial.",
-   "url": "https://www.bbc.co.uk/news/articles/ckr5g8edl94eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-11-23T17:11:58+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "492b50e8eb720480",
    "title": "Self Assessment payment plan: service availability and issues",
    "summary": "Check the availability and any issues affecting the Self Assessment payment plan service.",
@@ -14144,64 +14345,6 @@
    "countries": []
   },
   {
-   "id": "67972d5bb286c3d7",
-   "title": "Burnham: Help young people build the future they deserve",
-   "summary": "The prime minister has backed The Independent’ s Christmas appeal, saying it will ‘put hope in the hearts’ of some of Britain’s most disadvantaged young people",
-   "url": "https://www.independent.co.uk/news/uk/home-news/andy-burnham-project-nest-everyyouth-independent-christmas-campaign-b3090063.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-23T16:59:53+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Party leadership"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "f1abf2755af8d1ad",
-   "title": "Burnham says next decade can be ‘better one for Britain’ as he sets out new EU-UK deal in Commons – UK politics live",
-   "summary": "Prime minister gives update to MPs about his deal with the EU after Friday’s summit in Brussels In her speech, Louise Haigh announced that Juergen Maier, chair of Great British Energy, has been appointed as the government’s northern economy and reindustrialisation commissioner. She said: Giving…",
-   "url": "https://www.theguardian.com/politics/live/2026/nov/23/andy-burnham-brexit-europe-eu-uk-summit-deal-commons-cbi-farage-badenoch-haigh-politics-latest-news-updates",
-   "source": "Guardian Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-23T16:13:40+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Party leadership",
-    "Europe"
-   ],
-   "tax": [],
-   "countries": [
-    "Belgium"
-   ]
-  },
-  {
-   "id": "f2571879ac6543f8",
-   "title": "How important are Nvidia and Jensen Huang to the US economy?",
-   "summary": "The Nvidia chief executive has been at the centre of the artificial intelligence boom.",
-   "url": "https://www.bbc.co.uk/news/articles/c68798vdprwpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-11-23T16:12:35+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "United States"
-   ]
-  },
-  {
    "id": "5684ebac185188ce",
    "title": "Employers PAYE payment plan: service availability and issues",
    "summary": "Check the availability and any issues affecting the Employers PAYE payment plan service.",
@@ -14215,23 +14358,6 @@
    "topics": [],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "2e1a248a9e3640ac",
-   "title": "Children left without parental care after Home Office stops them joining father in UK",
-   "summary": "Two boys, whose mother died in 2019, stuck in Ghana for a year after ‘irrational’ decisions to reject applications Two children aged 11 and 12 have been left in Ghana without parental care for a year after the Home Office denied multiple applications for them to join their father in the UK. Their…",
-   "url": "https://www.theguardian.com/uk-news/2026/nov/23/children-home-office-stops-joining-father-uk-ghana",
-   "source": "Guardian Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-23T16:00:50+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "Ghana"
-   ]
   },
   {
    "id": "f91a2e281c4b1eb4",
@@ -14252,21 +14378,6 @@
    ]
   },
   {
-   "id": "b04f871e66a6a66a",
-   "title": "The rise and fall and rise again of Jensen Huang",
-   "summary": "Days after resigning while mired in scandal of extra-marital affairs, Nvidia's Jensen Huang is making a remarkable return.",
-   "url": "https://www.bbc.co.uk/news/articles/cmze750zg0jeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-11-23T15:49:52+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "57ae2c67d452127a",
    "title": "Check and challenge your Central Rating List business rates valuation — register to use the service",
    "summary": "Use this form to register for the 2026 Central Rating List check and challenge service in England and Wales.",
@@ -14278,26 +14389,6 @@
    "published": "2026-11-23T15:30:23Z",
    "parties": [],
    "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "069d42981daab188",
-   "title": "Tom Collins: Labour’s tourist tax is a terrible idea",
-   "summary": "Now, just as then, the Conservatives are fighting for common sense. Pledging to cut tax, cut tape, and cut energy costs, the Conservatives would make it easier to find a job, make it cheaper to buy your first home, end the war on our high streets – and our tourists - and get Britain working again.…",
-   "url": "https://conservativehome.com/2026/11/23/tom-collins-labours-tourist-tax-is-a-terrible-idea/",
-   "source": "ConservativeHome",
-   "group": "Party voices",
-   "party_voice": "Conservative",
-   "published": "2026-11-23T15:00:17+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour",
-    "Conservative"
-   ],
-   "topics": [
-    "Tax and spending"
-   ],
    "tax": [],
    "countries": []
   },
@@ -14435,38 +14526,6 @@
    "kind": "detailed_guide",
    "party_voice": "",
    "published": "2026-11-23T14:14:52Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "4bed9e30e7a407dd",
-   "title": "Welsh Greens back plan to separate from English party",
-   "summary": "Welsh Greens back plan to separate from English party by 2035.",
-   "url": "https://www.bbc.co.uk/news/articles/cjy5xewrw657o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-23T14:01:33+00:00",
-   "dateonly": false,
-   "parties": [
-    "Green Party"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "ad1a65f8589f46f8",
-   "title": "Welfare cuts: What's been happening with Pip and universal credit?",
-   "summary": "The government commissioned a review into Pip last year after it was forced to water down planned cuts to benefits.",
-   "url": "https://www.bbc.co.uk/news/articles/cj924xvzrr2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-11-23T13:52:40+00:00",
-   "dateonly": false,
    "parties": [],
    "topics": [],
    "tax": [],
@@ -14987,89 +15046,6 @@
    "topics": [],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "56b3baeb1bad4c38",
-   "title": "CIL Appeal 1896473 — 21 September 26 — alterations and extension",
-   "summary": "Conversion and extension of agricultural buildings to create 6 residential units, alteration to the existing access, and construction of ancillary buildings and of parking areas.",
-   "url": "https://www.gov.uk/government/publications/cil-appeal-1896473-21-september-26-alterations-and-extension",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "decision",
-   "party_voice": "",
-   "published": "2026-11-20T09:30:08Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "68933f3d6d06aee4",
-   "title": "Value Added Tax (Drugs and Medicines) (Health and Welfare) Order 2026",
-   "summary": "This tax information and impact note is about the VAT zero rate for medicines applying to qualifying medicines dispensed under the supervision of registered pharmacists.",
-   "url": "https://www.gov.uk/government/publications/value-added-tax-drugs-and-medicines-health-and-welfare-order-2026",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "policy_paper",
-   "party_voice": "",
-   "published": "2026-11-20T08:29:32Z",
-   "parties": [],
-   "topics": [
-    "Tax and spending"
-   ],
-   "tax": [
-    "VAT"
-   ],
-   "countries": []
-  },
-  {
-   "id": "4f4ab1b1b369806f",
-   "title": "HMRC tax receipts and National Insurance contributions for the UK",
-   "summary": "Summary of HM Revenue and Customs' tax receipts, National Insurance contributions (NICs), and expenditure for the UK.",
-   "url": "https://www.gov.uk/government/statistics/hmrc-tax-and-nics-receipts-for-the-uk",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "national_statistics",
-   "party_voice": "",
-   "published": "2026-11-20T07:00:02Z",
-   "parties": [],
-   "topics": [
-    "Tax and spending"
-   ],
-   "tax": [
-    "National Insurance"
-   ],
-   "countries": []
-  },
-  {
-   "id": "73f6983ec54ef4a6",
-   "title": "Public sector finances bulletin",
-   "summary": "The public sector finances statistical bulletin.",
-   "url": "https://www.gov.uk/government/statistics/public-sector-finances-bulletin",
-   "source": "HMT",
-   "group": "Government",
-   "kind": "national_statistics",
-   "party_voice": "",
-   "published": "2026-11-20T07:00:02Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "9cdd86773656e811",
-   "title": "What to expect from the Timms Review",
-   "summary": "",
-   "url": "https://ifs.org.uk/articles/what-expect-timms-review",
-   "source": "Institute for Fiscal Studies",
-   "group": "Tax and fiscal",
-   "party_voice": "",
-   "published": "2026-11-20T00:00:00+00:00",
-   "dateonly": true,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
   }
  ],
  "feeds": [
@@ -15077,7 +15053,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 4,
+   "new": 0,
    "note": ""
   },
   {
@@ -15091,35 +15067,35 @@
    "name": "Sky News Politics",
    "group": "News",
    "ok": true,
-   "new": 2,
+   "new": 0,
    "note": ""
   },
   {
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 7,
+   "new": 0,
    "note": ""
   },
   {
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 7,
+   "new": 2,
    "note": ""
   },
   {
    "name": "Sky News Business",
    "group": "Economy news",
    "ok": true,
-   "new": 4,
+   "new": 0,
    "note": ""
   },
   {
    "name": "ConservativeHome",
    "group": "Party voices",
    "ok": true,
-   "new": 7,
+   "new": 1,
    "note": ""
   },
   {
@@ -15147,7 +15123,7 @@
    "name": "House of Commons Library",
    "group": "Analysis",
    "ok": true,
-   "new": 1,
+   "new": 7,
    "note": ""
   },
   {
@@ -15168,7 +15144,7 @@
    "name": "Resolution Foundation",
    "group": "Tax and fiscal",
    "ok": true,
-   "new": 1,
+   "new": 2,
    "note": ""
   },
   {
@@ -15621,13 +15597,994 @@
    "level": "ballot",
    "by": true,
    "org": "London Borough of Southwark"
+  },
+  {
+   "id": "local.antrim-and-newtownabbey.2027-05-06",
+   "title": "Antrim and Newtownabbey local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Antrim and Newtownabbey Borough Council"
+  },
+  {
+   "id": "local.antrim-and-newtownabbey.airport.2027-05-06",
+   "title": "Antrim and Newtownabbey local election Airport",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Antrim and Newtownabbey Borough Council"
+  },
+  {
+   "id": "local.antrim-and-newtownabbey.antrim.2027-05-06",
+   "title": "Antrim and Newtownabbey local election Antrim",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Antrim and Newtownabbey Borough Council"
+  },
+  {
+   "id": "local.antrim-and-newtownabbey.ballyclare.2027-05-06",
+   "title": "Antrim and Newtownabbey local election Ballyclare",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Antrim and Newtownabbey Borough Council"
+  },
+  {
+   "id": "local.antrim-and-newtownabbey.dunsilly.2027-05-06",
+   "title": "Antrim and Newtownabbey local election Dunsilly",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Antrim and Newtownabbey Borough Council"
+  },
+  {
+   "id": "local.antrim-and-newtownabbey.glengormley-urban.2027-05-06",
+   "title": "Antrim and Newtownabbey local election Glengormley Urban",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Antrim and Newtownabbey Borough Council"
+  },
+  {
+   "id": "local.antrim-and-newtownabbey.macedon.2027-05-06",
+   "title": "Antrim and Newtownabbey local election Macedon",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Antrim and Newtownabbey Borough Council"
+  },
+  {
+   "id": "local.antrim-and-newtownabbey.three-mile-water.2027-05-06",
+   "title": "Antrim and Newtownabbey local election Three Mile Water",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Antrim and Newtownabbey Borough Council"
+  },
+  {
+   "id": "local.ards-and-north-down.2027-05-06",
+   "title": "Ards and North Down local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Ards and North Down Borough Council"
+  },
+  {
+   "id": "local.ards-and-north-down.ards-peninsula.2027-05-06",
+   "title": "Ards and North Down local election Ards Peninsula",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Ards and North Down Borough Council"
+  },
+  {
+   "id": "local.ards-and-north-down.bangor-central.2027-05-06",
+   "title": "Ards and North Down local election Bangor Central",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Ards and North Down Borough Council"
+  },
+  {
+   "id": "local.ards-and-north-down.bangor-east-and-donaghadee.2027-05-06",
+   "title": "Ards and North Down local election Bangor East and Donaghadee",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Ards and North Down Borough Council"
+  },
+  {
+   "id": "local.ards-and-north-down.bangor-west.2027-05-06",
+   "title": "Ards and North Down local election Bangor West",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Ards and North Down Borough Council"
+  },
+  {
+   "id": "local.ards-and-north-down.comber.2027-05-06",
+   "title": "Ards and North Down local election Comber",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Ards and North Down Borough Council"
+  },
+  {
+   "id": "local.ards-and-north-down.holywood-and-clandeboye.2027-05-06",
+   "title": "Ards and North Down local election Holywood and Clandeboye",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Ards and North Down Borough Council"
+  },
+  {
+   "id": "local.ards-and-north-down.newtownards.2027-05-06",
+   "title": "Ards and North Down local election Newtownards",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Ards and North Down Borough Council"
+  },
+  {
+   "id": "local.armagh-city-banbridge-and-craigavon.2027-05-06",
+   "title": "Armagh City, Banbridge and Craigavon local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Armagh City, Banbridge and Craigavon Borough Council"
+  },
+  {
+   "id": "local.armagh-city-banbridge-and-craigavon.armagh.2027-05-06",
+   "title": "Armagh City, Banbridge and Craigavon local election Armagh",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Armagh City, Banbridge and Craigavon Borough Council"
+  },
+  {
+   "id": "local.armagh-city-banbridge-and-craigavon.banbridge.2027-05-06",
+   "title": "Armagh City, Banbridge and Craigavon local election Banbridge",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Armagh City, Banbridge and Craigavon Borough Council"
+  },
+  {
+   "id": "local.armagh-city-banbridge-and-craigavon.craigavon.2027-05-06",
+   "title": "Armagh City, Banbridge and Craigavon local election Craigavon",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Armagh City, Banbridge and Craigavon Borough Council"
+  },
+  {
+   "id": "local.armagh-city-banbridge-and-craigavon.cusher.2027-05-06",
+   "title": "Armagh City, Banbridge and Craigavon local election Cusher",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Armagh City, Banbridge and Craigavon Borough Council"
+  },
+  {
+   "id": "local.armagh-city-banbridge-and-craigavon.lagan-river.2027-05-06",
+   "title": "Armagh City, Banbridge and Craigavon local election Lagan River",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Armagh City, Banbridge and Craigavon Borough Council"
+  },
+  {
+   "id": "local.armagh-city-banbridge-and-craigavon.lurgan.2027-05-06",
+   "title": "Armagh City, Banbridge and Craigavon local election Lurgan",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Armagh City, Banbridge and Craigavon Borough Council"
+  },
+  {
+   "id": "local.armagh-city-banbridge-and-craigavon.portadown.2027-05-06",
+   "title": "Armagh City, Banbridge and Craigavon local election Portadown",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Armagh City, Banbridge and Craigavon Borough Council"
+  },
+  {
+   "id": "local.belfast.2027-05-06",
+   "title": "Belfast local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Belfast City Council"
+  },
+  {
+   "id": "local.belfast.balmoral.2027-05-06",
+   "title": "Belfast local election Balmoral",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Belfast City Council"
+  },
+  {
+   "id": "local.belfast.black-mountain.2027-05-06",
+   "title": "Belfast local election Black Mountain",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Belfast City Council"
+  },
+  {
+   "id": "local.belfast.botanic.2027-05-06",
+   "title": "Belfast local election Botanic",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Belfast City Council"
+  },
+  {
+   "id": "local.belfast.castle.2027-05-06",
+   "title": "Belfast local election Castle",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Belfast City Council"
+  },
+  {
+   "id": "local.belfast.collin.2027-05-06",
+   "title": "Belfast local election Collin",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Belfast City Council"
+  },
+  {
+   "id": "local.belfast.court.2027-05-06",
+   "title": "Belfast local election Court",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Belfast City Council"
+  },
+  {
+   "id": "local.belfast.lisnasharragh.2027-05-06",
+   "title": "Belfast local election Lisnasharragh",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Belfast City Council"
+  },
+  {
+   "id": "local.belfast.oldpark.2027-05-06",
+   "title": "Belfast local election Oldpark",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Belfast City Council"
+  },
+  {
+   "id": "local.belfast.ormiston.2027-05-06",
+   "title": "Belfast local election Ormiston",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Belfast City Council"
+  },
+  {
+   "id": "local.belfast.titanic.2027-05-06",
+   "title": "Belfast local election Titanic",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Belfast City Council"
+  },
+  {
+   "id": "local.causeway-coast-and-glens.2027-05-06",
+   "title": "Causeway Coast and Glens local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Causeway Coast and Glens Borough Council"
+  },
+  {
+   "id": "local.causeway-coast-and-glens.ballymoney.2027-05-06",
+   "title": "Causeway Coast and Glens local election Ballymoney",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Causeway Coast and Glens Borough Council"
+  },
+  {
+   "id": "local.causeway-coast-and-glens.bann.2027-05-06",
+   "title": "Causeway Coast and Glens local election Bann",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Causeway Coast and Glens Borough Council"
+  },
+  {
+   "id": "local.causeway-coast-and-glens.benbradagh.2027-05-06",
+   "title": "Causeway Coast and Glens local election Benbradagh",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Causeway Coast and Glens Borough Council"
+  },
+  {
+   "id": "local.causeway-coast-and-glens.causeway.2027-05-06",
+   "title": "Causeway Coast and Glens local election Causeway",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Causeway Coast and Glens Borough Council"
+  },
+  {
+   "id": "local.causeway-coast-and-glens.coleraine.2027-05-06",
+   "title": "Causeway Coast and Glens local election Coleraine",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Causeway Coast and Glens Borough Council"
+  },
+  {
+   "id": "local.causeway-coast-and-glens.limavady.2027-05-06",
+   "title": "Causeway Coast and Glens local election Limavady",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Causeway Coast and Glens Borough Council"
+  },
+  {
+   "id": "local.causeway-coast-and-glens.the-glens.2027-05-06",
+   "title": "Causeway Coast and Glens local election The Glens",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Causeway Coast and Glens Borough Council"
+  },
+  {
+   "id": "local.derry-city-and-strabane.2027-05-06",
+   "title": "Derry City and Strabane local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Derry City and Strabane District Council"
+  },
+  {
+   "id": "local.derry-city-and-strabane.ballyarnett.2027-05-06",
+   "title": "Derry City and Strabane local election Ballyarnett",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Derry City and Strabane District Council"
+  },
+  {
+   "id": "local.derry-city-and-strabane.derg.2027-05-06",
+   "title": "Derry City and Strabane local election Derg",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Derry City and Strabane District Council"
+  },
+  {
+   "id": "local.derry-city-and-strabane.faughan.2027-05-06",
+   "title": "Derry City and Strabane local election Faughan",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Derry City and Strabane District Council"
+  },
+  {
+   "id": "local.derry-city-and-strabane.foyleside.2027-05-06",
+   "title": "Derry City and Strabane local election Foyleside",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Derry City and Strabane District Council"
+  },
+  {
+   "id": "local.derry-city-and-strabane.sperrin.2027-05-06",
+   "title": "Derry City and Strabane local election Sperrin",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Derry City and Strabane District Council"
+  },
+  {
+   "id": "local.derry-city-and-strabane.the-moor.2027-05-06",
+   "title": "Derry City and Strabane local election The Moor",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Derry City and Strabane District Council"
+  },
+  {
+   "id": "local.derry-city-and-strabane.waterside.2027-05-06",
+   "title": "Derry City and Strabane local election Waterside",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Derry City and Strabane District Council"
+  },
+  {
+   "id": "local.fermanagh-and-omagh.2027-05-06",
+   "title": "Fermanagh and Omagh local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Fermanagh and Omagh District Council"
+  },
+  {
+   "id": "local.fermanagh-and-omagh.enniskillen.2027-05-06",
+   "title": "Fermanagh and Omagh local election Enniskillen",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Fermanagh and Omagh District Council"
+  },
+  {
+   "id": "local.fermanagh-and-omagh.erne-east.2027-05-06",
+   "title": "Fermanagh and Omagh local election Erne East",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Fermanagh and Omagh District Council"
+  },
+  {
+   "id": "local.fermanagh-and-omagh.erne-north.2027-05-06",
+   "title": "Fermanagh and Omagh local election Erne North",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Fermanagh and Omagh District Council"
+  },
+  {
+   "id": "local.fermanagh-and-omagh.erne-west.2027-05-06",
+   "title": "Fermanagh and Omagh local election Erne West",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Fermanagh and Omagh District Council"
+  },
+  {
+   "id": "local.fermanagh-and-omagh.mid-tyrone.2027-05-06",
+   "title": "Fermanagh and Omagh local election Mid Tyrone",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Fermanagh and Omagh District Council"
+  },
+  {
+   "id": "local.fermanagh-and-omagh.omagh.2027-05-06",
+   "title": "Fermanagh and Omagh local election Omagh",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Fermanagh and Omagh District Council"
+  },
+  {
+   "id": "local.fermanagh-and-omagh.west-tyrone.2027-05-06",
+   "title": "Fermanagh and Omagh local election West Tyrone",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Fermanagh and Omagh District Council"
+  },
+  {
+   "id": "local.lisburn-and-castlereagh.2027-05-06",
+   "title": "Lisburn and Castlereagh local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Lisburn and Castlereagh City Council"
+  },
+  {
+   "id": "local.lisburn-and-castlereagh.castlereagh-east.2027-05-06",
+   "title": "Lisburn and Castlereagh local election Castlereagh East",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Lisburn and Castlereagh City Council"
+  },
+  {
+   "id": "local.lisburn-and-castlereagh.castlereagh-south.2027-05-06",
+   "title": "Lisburn and Castlereagh local election Castlereagh South",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Lisburn and Castlereagh City Council"
+  },
+  {
+   "id": "local.lisburn-and-castlereagh.downshire-east.2027-05-06",
+   "title": "Lisburn and Castlereagh local election Downshire East",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Lisburn and Castlereagh City Council"
+  },
+  {
+   "id": "local.lisburn-and-castlereagh.downshire-west.2027-05-06",
+   "title": "Lisburn and Castlereagh local election Downshire West",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Lisburn and Castlereagh City Council"
+  },
+  {
+   "id": "local.lisburn-and-castlereagh.killultagh.2027-05-06",
+   "title": "Lisburn and Castlereagh local election Killultagh",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Lisburn and Castlereagh City Council"
+  },
+  {
+   "id": "local.lisburn-and-castlereagh.lisburn-north.2027-05-06",
+   "title": "Lisburn and Castlereagh local election Lisburn North",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Lisburn and Castlereagh City Council"
+  },
+  {
+   "id": "local.lisburn-and-castlereagh.lisburn-south.2027-05-06",
+   "title": "Lisburn and Castlereagh local election Lisburn South",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Lisburn and Castlereagh City Council"
+  },
+  {
+   "id": "local.mid-and-east-antrim.2027-05-06",
+   "title": "Mid and East Antrim local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Mid and East Antrim Borough Council"
+  },
+  {
+   "id": "local.mid-and-east-antrim.ballymena.2027-05-06",
+   "title": "Mid and East Antrim local election Ballymena",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Mid and East Antrim Borough Council"
+  },
+  {
+   "id": "local.mid-and-east-antrim.bannside.2027-05-06",
+   "title": "Mid and East Antrim local election Bannside",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Mid and East Antrim Borough Council"
+  },
+  {
+   "id": "local.mid-and-east-antrim.braid.2027-05-06",
+   "title": "Mid and East Antrim local election Braid",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Mid and East Antrim Borough Council"
+  },
+  {
+   "id": "local.mid-and-east-antrim.carrick-castle.2027-05-06",
+   "title": "Mid and East Antrim local election Carrick Castle",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Mid and East Antrim Borough Council"
+  },
+  {
+   "id": "local.mid-and-east-antrim.coast-road.2027-05-06",
+   "title": "Mid and East Antrim local election Coast Road",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Mid and East Antrim Borough Council"
+  },
+  {
+   "id": "local.mid-and-east-antrim.knockagh.2027-05-06",
+   "title": "Mid and East Antrim local election Knockagh",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Mid and East Antrim Borough Council"
+  },
+  {
+   "id": "local.mid-and-east-antrim.larne-lough.2027-05-06",
+   "title": "Mid and East Antrim local election Larne Lough",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Mid and East Antrim Borough Council"
+  },
+  {
+   "id": "local.mid-ulster.2027-05-06",
+   "title": "Mid Ulster local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Mid Ulster District Council"
+  },
+  {
+   "id": "local.mid-ulster.carntogher.2027-05-06",
+   "title": "Mid Ulster local election Carntogher",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Mid Ulster District Council"
+  },
+  {
+   "id": "local.mid-ulster.clogher-valley.2027-05-06",
+   "title": "Mid Ulster local election Clogher Valley",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Mid Ulster District Council"
+  },
+  {
+   "id": "local.mid-ulster.cookstown.2027-05-06",
+   "title": "Mid Ulster local election Cookstown",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Mid Ulster District Council"
+  },
+  {
+   "id": "local.mid-ulster.dungannon.2027-05-06",
+   "title": "Mid Ulster local election Dungannon",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Mid Ulster District Council"
+  },
+  {
+   "id": "local.mid-ulster.magherafelt.2027-05-06",
+   "title": "Mid Ulster local election Magherafelt",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Mid Ulster District Council"
+  },
+  {
+   "id": "local.mid-ulster.moyola.2027-05-06",
+   "title": "Mid Ulster local election Moyola",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Mid Ulster District Council"
+  },
+  {
+   "id": "local.mid-ulster.torrent.2027-05-06",
+   "title": "Mid Ulster local election Torrent",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Mid Ulster District Council"
+  },
+  {
+   "id": "local.newry-mourne-and-down.2027-05-06",
+   "title": "Newry, Mourne and Down  local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Newry, Mourne and Down District Council"
+  },
+  {
+   "id": "local.newry-mourne-and-down.crotlieve.2027-05-06",
+   "title": "Newry, Mourne and Down  local election Crotlieve",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Newry, Mourne and Down District Council"
+  },
+  {
+   "id": "local.newry-mourne-and-down.downpatrick.2027-05-06",
+   "title": "Newry, Mourne and Down  local election Downpatrick",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Newry, Mourne and Down District Council"
+  },
+  {
+   "id": "local.newry-mourne-and-down.newry.2027-05-06",
+   "title": "Newry, Mourne and Down  local election Newry",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Newry, Mourne and Down District Council"
+  },
+  {
+   "id": "local.newry-mourne-and-down.rowallane.2027-05-06",
+   "title": "Newry, Mourne and Down  local election Rowallane",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Newry, Mourne and Down District Council"
+  },
+  {
+   "id": "local.newry-mourne-and-down.slieve-croob.2027-05-06",
+   "title": "Newry, Mourne and Down  local election Slieve Croob",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Newry, Mourne and Down District Council"
+  },
+  {
+   "id": "local.newry-mourne-and-down.slieve-gullion.2027-05-06",
+   "title": "Newry, Mourne and Down  local election Slieve Gullion",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Newry, Mourne and Down District Council"
+  },
+  {
+   "id": "local.newry-mourne-and-down.the-mournes.2027-05-06",
+   "title": "Newry, Mourne and Down  local election The Mournes",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Newry, Mourne and Down District Council"
+  },
+  {
+   "id": "nia.belfast-east.2027-05-06",
+   "title": "Belfast East",
+   "date": "2027-05-06",
+   "type": "Northern Ireland Assembly elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Northern Ireland assembly"
+  },
+  {
+   "id": "nia.belfast-north.2027-05-06",
+   "title": "Belfast North",
+   "date": "2027-05-06",
+   "type": "Northern Ireland Assembly elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Northern Ireland assembly"
+  },
+  {
+   "id": "nia.belfast-south-and-mid-down.2027-05-06",
+   "title": "Belfast South and Mid Down",
+   "date": "2027-05-06",
+   "type": "Northern Ireland Assembly elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Northern Ireland assembly"
+  },
+  {
+   "id": "nia.belfast-west.2027-05-06",
+   "title": "Belfast West",
+   "date": "2027-05-06",
+   "type": "Northern Ireland Assembly elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Northern Ireland assembly"
+  },
+  {
+   "id": "nia.east-antrim.2027-05-06",
+   "title": "East Antrim",
+   "date": "2027-05-06",
+   "type": "Northern Ireland Assembly elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Northern Ireland assembly"
+  },
+  {
+   "id": "nia.east-londonderry.2027-05-06",
+   "title": "East Londonderry",
+   "date": "2027-05-06",
+   "type": "Northern Ireland Assembly elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Northern Ireland assembly"
+  },
+  {
+   "id": "nia.fermanagh-and-south-tyrone.2027-05-06",
+   "title": "Fermanagh and South Tyrone",
+   "date": "2027-05-06",
+   "type": "Northern Ireland Assembly elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Northern Ireland assembly"
+  },
+  {
+   "id": "nia.foyle.2027-05-06",
+   "title": "Foyle",
+   "date": "2027-05-06",
+   "type": "Northern Ireland Assembly elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Northern Ireland assembly"
+  },
+  {
+   "id": "nia.lagan-valley.2027-05-06",
+   "title": "Lagan Valley",
+   "date": "2027-05-06",
+   "type": "Northern Ireland Assembly elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Northern Ireland assembly"
+  },
+  {
+   "id": "nia.mid-ulster.2027-05-06",
+   "title": "Mid Ulster",
+   "date": "2027-05-06",
+   "type": "Northern Ireland Assembly elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Northern Ireland assembly"
+  },
+  {
+   "id": "nia.newry-and-armagh.2027-05-06",
+   "title": "Newry and Armagh",
+   "date": "2027-05-06",
+   "type": "Northern Ireland Assembly elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Northern Ireland assembly"
+  },
+  {
+   "id": "nia.north-antrim.2027-05-06",
+   "title": "North Antrim",
+   "date": "2027-05-06",
+   "type": "Northern Ireland Assembly elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Northern Ireland assembly"
+  },
+  {
+   "id": "nia.north-down.2027-05-06",
+   "title": "North Down",
+   "date": "2027-05-06",
+   "type": "Northern Ireland Assembly elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Northern Ireland assembly"
+  },
+  {
+   "id": "nia.south-antrim.2027-05-06",
+   "title": "South Antrim",
+   "date": "2027-05-06",
+   "type": "Northern Ireland Assembly elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Northern Ireland assembly"
+  },
+  {
+   "id": "nia.south-down.2027-05-06",
+   "title": "South Down",
+   "date": "2027-05-06",
+   "type": "Northern Ireland Assembly elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Northern Ireland assembly"
+  },
+  {
+   "id": "nia.strangford.2027-05-06",
+   "title": "Strangford",
+   "date": "2027-05-06",
+   "type": "Northern Ireland Assembly elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Northern Ireland assembly"
+  },
+  {
+   "id": "nia.upper-bann.2027-05-06",
+   "title": "Upper Bann",
+   "date": "2027-05-06",
+   "type": "Northern Ireland Assembly elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Northern Ireland assembly"
+  },
+  {
+   "id": "nia.west-tyrone.2027-05-06",
+   "title": "West Tyrone",
+   "date": "2027-05-06",
+   "type": "Northern Ireland Assembly elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Northern Ireland assembly"
   }
  ],
  "petitions": [
   {
    "id": 769762,
    "title": "Do not extend the BBC licence fee to streaming services",
-   "signatures": 1183436,
+   "signatures": 1184775,
    "created": "2026-05-12T19:23:10.205Z",
    "responded": true,
    "debate": true,
@@ -15636,7 +16593,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 182112,
+   "signatures": 182124,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": false,
    "debate": true,
@@ -15645,7 +16602,7 @@
   {
    "id": 769589,
    "title": "End the mandatory fortification of white flour with folic acid immediately",
-   "signatures": 156818,
+   "signatures": 157490,
    "created": "2026-05-11T11:31:25.296Z",
    "responded": true,
    "debate": true,
@@ -15654,7 +16611,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 128138,
+   "signatures": 128170,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -15663,7 +16620,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 116988,
+   "signatures": 117009,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -15672,7 +16629,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 108037,
+   "signatures": 108042,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -15681,7 +16638,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 97777,
+   "signatures": 97824,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": false,
@@ -15690,7 +16647,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 89389,
+   "signatures": 89439,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -15699,7 +16656,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 84888,
+   "signatures": 85025,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -15708,7 +16665,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 66553,
+   "signatures": 66821,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": false,
@@ -15717,7 +16674,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 65743,
+   "signatures": 65759,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": false,
    "debate": false,
@@ -15726,7 +16683,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 56924,
+   "signatures": 56975,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
