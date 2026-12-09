@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:27:20.163188+00:00",
+ "updated": "2026-12-09T21:17:40.162713+00:00",
  "government": "Labour",
  "articles": [
   {
@@ -10,7 +10,7 @@
    "source": "BBC Business",
    "group": "Economy news",
    "party_voice": "",
-   "published": "2026-12-09T19:27:20.163188+00:00",
+   "published": "2026-12-09T21:05:59+00:00",
    "dateonly": false,
    "parties": [],
    "topics": [
@@ -20,6 +20,116 @@
    "countries": [
     "United States"
    ]
+  },
+  {
+   "id": "1724b988b0ff69b7",
+   "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+   "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+   "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-09T21:02:37+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Economy"
+   ],
+   "tax": [],
+   "countries": [
+    "United States"
+   ]
+  },
+  {
+   "id": "56ea5c8a8b1faa8e",
+   "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+   "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+   "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-09T20:30:14+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "6a9c7b6618afa4d4",
+   "title": "Labour Party investigating potential hack of members' details",
+   "summary": "A party spokesperson said they had \"taken steps\" to contain the incident and reported it to authorities.",
+   "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-09T20:25:34+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "622f24e8f2b54452",
+   "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+   "summary": "Andy Burnham repeatedly refused to rule out various options to fund the BBC, including adding a charge to household bills.",
+   "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-09T20:02:32+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Tax and spending",
+    "Elections"
+   ],
+   "tax": [
+    "Council tax"
+   ],
+   "countries": []
+  },
+  {
+   "id": "c011c2f9a8836437",
+   "title": "BBC Charter Renewal: A reading list",
+   "summary": "The BBC's Charter review, launched in December 2025, aims to \"futureproof\" the BBC.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10465/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-12-09T19:54:20+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "8a5e7bc36a70434a",
+   "title": "Pressure mounts on Burnham over SEND crisis as mother reports council to police",
+   "summary": "Jane Town has reported Surrey County Council to the police for misconduct in public office after her son Lewis tried to end his life",
+   "url": "https://www.independent.co.uk/news/uk/politics/send-children-crisis-surrey-council-police-b3099214.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-09T19:40:49+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Elections"
+   ],
+   "tax": [],
+   "countries": []
   },
   {
    "id": "b5c88266c51af05b",
@@ -74,28 +184,6 @@
    "parties": [],
    "topics": [],
    "tax": [],
-   "countries": []
-  },
-  {
-   "id": "622f24e8f2b54452",
-   "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
-   "summary": "Andy Burnham repeatedly refused to rule out various options to fund the BBC, including adding a charge to household bills.",
-   "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-09T18:29:42+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Tax and spending",
-    "Elections"
-   ],
-   "tax": [
-    "Council tax"
-   ],
    "countries": []
   },
   {
@@ -312,24 +400,6 @@
    "topics": [],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "56ea5c8a8b1faa8e",
-   "title": "UK government drops JCB from event after claims it sold diggers to Russia",
-   "summary": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
-   "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-09T16:08:16+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
   },
   {
    "id": "b7ddf36bca0fe0ba",
@@ -2299,21 +2369,6 @@
     "China",
     "United States"
    ]
-  },
-  {
-   "id": "c011c2f9a8836437",
-   "title": "BBC Charter Renewal: A reading list",
-   "summary": "The BBC's Charter review, launched in December 2025, aims to \"futureproof\" the BBC.",
-   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10465/",
-   "source": "House of Commons Library",
-   "group": "Analysis",
-   "party_voice": "",
-   "published": "2026-12-08T10:14:20+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
   },
   {
    "id": "900c6741067123a2",
@@ -14358,21 +14413,6 @@
    "countries": []
   },
   {
-   "id": "9b0b31fecb363cf3",
-   "title": "Douglas Alexander has exposed a fatal flaw in Ed Miliband’s political judgement",
-   "summary": "Politicians’ judgement is often exposed, not by their own actions, but by the questionable people they choose to associate with – as Ed Miliband, Sir Keir Starmer and Boris Johnson have all discovered writes political editor David Maddox",
-   "url": "https://www.independent.co.uk/news/uk/politics/ed-miliband-russell-brand-douglas-alexander-b3091495.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-25T20:06:50+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "e2a49eec5877cd5a",
    "title": "£100 Household Energy Payment factsheet",
    "summary": "A factsheet on Household Energy Payments and the £100 million discretionary fund.",
@@ -14980,41 +15020,6 @@
    "topics": [],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "24bfc81d1c267e62",
-   "title": "HMRC videos and webinars for Making Tax Digital for Income Tax",
-   "summary": "Learn more about Making Tax Digital for Income Tax if you're an agent, sole trader or landlord.",
-   "url": "https://www.gov.uk/guidance/help-and-support-for-making-tax-digital",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "detailed_guide",
-   "party_voice": "",
-   "published": "2026-11-24T11:50:16Z",
-   "parties": [],
-   "topics": [
-    "Tax and spending",
-    "Housing"
-   ],
-   "tax": [
-    "Income tax"
-   ],
-   "countries": []
-  },
-  {
-   "id": "bb952935aab92c66",
-   "title": "Terms of Reference - Chair of the Better Regulation Executive",
-   "summary": "Terms of Reference for William Sargent who has been appointed Chair of the Better Regulation Executive",
-   "url": "https://www.gov.uk/government/publications/terms-of-reference-chair-of-the-better-regulation-executive",
-   "source": "HMT",
-   "group": "Government",
-   "kind": "independent_report",
-   "party_voice": "",
-   "published": "2026-11-24T11:21:24Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
   }
  ],
  "feeds": [
@@ -15022,7 +15027,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 7,
+   "new": 1,
    "note": ""
   },
   {
@@ -15036,35 +15041,35 @@
    "name": "Sky News Politics",
    "group": "News",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 14,
+   "new": 1,
    "note": ""
   },
   {
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 10,
+   "new": 1,
    "note": ""
   },
   {
    "name": "Sky News Business",
    "group": "Economy news",
    "ok": true,
-   "new": 3,
+   "new": 0,
    "note": ""
   },
   {
    "name": "ConservativeHome",
    "group": "Party voices",
    "ok": true,
-   "new": 7,
+   "new": 0,
    "note": ""
   },
   {
@@ -15085,14 +15090,14 @@
    "name": "UK in a Changing Europe",
    "group": "Analysis",
    "ok": true,
-   "new": 2,
+   "new": 3,
    "note": ""
   },
   {
    "name": "House of Commons Library",
    "group": "Analysis",
    "ok": true,
-   "new": 9,
+   "new": 0,
    "note": ""
   },
   {
@@ -15106,14 +15111,14 @@
    "name": "Institute for Fiscal Studies",
    "group": "Tax and fiscal",
    "ok": true,
-   "new": 1,
+   "new": 2,
    "note": ""
   },
   {
    "name": "Resolution Foundation",
    "group": "Tax and fiscal",
    "ok": true,
-   "new": 2,
+   "new": 5,
    "note": ""
   },
   {
@@ -15244,31 +15249,13 @@
  ],
  "elections": [
   {
-   "id": "local.bolton.2026-12-10",
-   "title": "Bolton local election",
+   "id": "local.dacorum.2026-12-10",
+   "title": "Dacorum local election",
    "date": "2026-12-10",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "Bolton Metropolitan Borough Council"
-  },
-  {
-   "id": "local.bolton.2026-12-10",
-   "title": "Bolton local election",
-   "date": "2026-12-10",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Bolton Metropolitan Borough Council"
-  },
-  {
-   "id": "local.dumfries-and-galloway.2026-12-10",
-   "title": "Dumfries and Galloway local election",
-   "date": "2026-12-10",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "The Dumfries and Galloway Council"
+   "org": "Dacorum Borough Council"
   },
   {
    "id": "local.east-ayrshire.2026-12-10",
@@ -15289,24 +15276,6 @@
    "org": "East Surrey Council"
   },
   {
-   "id": "local.leeds.2026-12-10",
-   "title": "Leeds local election",
-   "date": "2026-12-10",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Leeds City Council"
-  },
-  {
-   "id": "local.mid-sussex.2026-12-10",
-   "title": "Mid Sussex local election",
-   "date": "2026-12-10",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Mid Sussex District Council"
-  },
-  {
    "id": "local.redcar-and-cleveland.2026-12-10",
    "title": "Redcar and Cleveland local election",
    "date": "2026-12-10",
@@ -15316,110 +15285,128 @@
    "org": "Redcar and Cleveland Borough Council"
   },
   {
-   "id": "local.sefton.2026-12-10",
-   "title": "Sefton local election",
-   "date": "2026-12-10",
+   "id": "local.rhondda-cynon-taf.2026-12-15",
+   "title": "Rhondda Cynon Taf local election",
+   "date": "2026-12-15",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "Sefton Metropolitan Borough Council"
+   "org": "Rhondda Cynon Taf County Borough Council"
   },
   {
-   "id": "local.southend-on-sea.2026-12-10",
-   "title": "Southend-on-Sea local election",
-   "date": "2026-12-10",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Southend-on-Sea Borough Council"
-  },
-  {
-   "id": "local.amber-valley.2026-12-17",
-   "title": "Amber Valley local election",
+   "id": "local.north-hertfordshire.2026-12-17",
+   "title": "North Hertfordshire local election",
    "date": "2026-12-17",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "Amber Valley Borough Council"
+   "org": "North Hertfordshire District Council"
   },
   {
-   "id": "local.staffordshire.2026-12-17",
-   "title": "Staffordshire local election",
-   "date": "2026-12-17",
+   "id": "local.bradford.2027-01-14",
+   "title": "Bradford local election",
+   "date": "2027-01-14",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "Staffordshire County Council"
+   "org": "City of Bradford Metropolitan District Council"
   },
   {
-   "id": "local.staffordshire.2026-12-17",
-   "title": "Staffordshire local election",
-   "date": "2026-12-17",
+   "id": "local.bradford.2027-01-14",
+   "title": "Bradford local election",
+   "date": "2027-01-14",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "Staffordshire County Council"
+   "org": "City of Bradford Metropolitan District Council"
   },
   {
-   "id": "local.north-east-lincolnshire.2027-01-12",
-   "title": "North East Lincolnshire local election",
-   "date": "2027-01-12",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.southwark.2027-01-21",
-   "title": "Southwark local election",
+   "id": "local.scottish-borders.2027-01-21",
+   "title": "Scottish Borders local election",
    "date": "2027-01-21",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "London Borough of Southwark"
+   "org": "The Scottish Borders Council"
   },
   {
-   "id": "local.aberdeen-city.2027-05-06",
-   "title": "Aberdeen City local election",
+   "id": "local.scottish-borders.2027-01-21",
+   "title": "Scottish Borders local election",
+   "date": "2027-01-21",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "The Scottish Borders Council"
+  },
+  {
+   "id": "local.aberdeenshire.2027-05-06",
+   "title": "Aberdeenshire local election",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "The Aberdeen City Council"
-  },
-  {
-   "id": "local.aberdeen-city.torryferryhill.2027-05-06",
-   "title": "Aberdeen City local election Torry/Ferryhill",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "The Aberdeen City Council"
-  },
-  {
-   "id": "local.aberdeenshire.central-buchan.2027-05-06",
-   "title": "Aberdeenshire local election Central Buchan",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
    "org": "The Aberdeenshire Council"
   },
   {
-   "id": "local.aberdeenshire.westhill-and-district.2027-05-06",
-   "title": "Aberdeenshire local election Westhill and District",
+   "id": "local.amber-valley.alfreton.2027-05-06",
+   "title": "Amber Valley local election Alfreton",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
-   "org": "The Aberdeenshire Council"
+   "org": "Amber Valley Borough Council"
   },
   {
-   "id": "local.amber-valley.2027-05-06",
-   "title": "Amber Valley local election",
+   "id": "local.amber-valley.alport-south-west-parishes.2027-05-06",
+   "title": "Amber Valley local election Alport & South West Parishes",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "organisation",
+   "level": "ballot",
+   "by": false,
+   "org": "Amber Valley Borough Council"
+  },
+  {
+   "id": "local.amber-valley.belper-east.2027-05-06",
+   "title": "Amber Valley local election Belper East",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Amber Valley Borough Council"
+  },
+  {
+   "id": "local.amber-valley.duffield-quarndon.2027-05-06",
+   "title": "Amber Valley local election Duffield & Quarndon",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Amber Valley Borough Council"
+  },
+  {
+   "id": "local.amber-valley.heage-ambergate.2027-05-06",
+   "title": "Amber Valley local election Heage & Ambergate",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Amber Valley Borough Council"
+  },
+  {
+   "id": "local.amber-valley.heanor-east.2027-05-06",
+   "title": "Amber Valley local election Heanor East",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Amber Valley Borough Council"
+  },
+  {
+   "id": "local.amber-valley.ripley.2027-05-06",
+   "title": "Amber Valley local election Ripley",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
    "by": false,
    "org": "Amber Valley Borough Council"
   },
@@ -15433,49 +15420,31 @@
    "org": "The Angus Council"
   },
   {
-   "id": "local.antrim-and-newtownabbey.2027-05-06",
-   "title": "Antrim and Newtownabbey local election",
+   "id": "local.angus.2027-05-06",
+   "title": "Angus local election",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "Antrim and Newtownabbey Borough Council"
+   "org": "The Angus Council"
   },
   {
-   "id": "local.antrim-and-newtownabbey.2027-05-06",
-   "title": "Antrim and Newtownabbey local election",
+   "id": "local.angus.kirriemuir-and-dean.2027-05-06",
+   "title": "Angus local election Kirriemuir and Dean",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "organisation",
+   "level": "ballot",
    "by": false,
-   "org": "Antrim and Newtownabbey Borough Council"
+   "org": "The Angus Council"
   },
   {
-   "id": "local.antrim-and-newtownabbey.airport.2027-05-06",
-   "title": "Antrim and Newtownabbey local election Airport",
+   "id": "local.antrim-and-newtownabbey.ballyclare.2027-05-06",
+   "title": "Antrim and Newtownabbey local election Ballyclare",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
    "org": "Antrim and Newtownabbey Borough Council"
-  },
-  {
-   "id": "local.ards-and-north-down.2027-05-06",
-   "title": "Ards and North Down local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Ards and North Down Borough Council"
-  },
-  {
-   "id": "local.ards-and-north-down.comber.2027-05-06",
-   "title": "Ards and North Down local election Comber",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Ards and North Down Borough Council"
   },
   {
    "id": "local.argyll-and-bute.2027-05-06",
@@ -15487,11 +15456,20 @@
    "org": "The Argyll and Bute Council"
   },
   {
-   "id": "local.arun.yapton.2027-05-06",
-   "title": "Arun local election Yapton",
+   "id": "local.armagh-city-banbridge-and-craigavon.2027-05-06",
+   "title": "Armagh City, Banbridge and Craigavon local election",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "ballot",
+   "level": "organisation",
+   "by": false,
+   "org": "Armagh City, Banbridge and Craigavon Borough Council"
+  },
+  {
+   "id": "local.arun.2027-05-06",
+   "title": "Arun local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
    "by": false,
    "org": "Arun District Council"
   },
@@ -15505,256 +15483,31 @@
    "org": "Ashfield District Council"
   },
   {
-   "id": "local.ashfield.abbey-hill.2027-05-06",
-   "title": "Ashfield local election Abbey Hill",
+   "id": "local.ashfield.2027-05-06",
+   "title": "Ashfield local election",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "ballot",
+   "level": "organisation",
    "by": false,
    "org": "Ashfield District Council"
   },
   {
-   "id": "local.ashfield.skegby.2027-05-06",
-   "title": "Ashfield local election Skegby",
+   "id": "local.babergh.east-bergholt.2027-05-06",
+   "title": "Babergh local election East Bergholt",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
-   "by": false,
-   "org": "Ashfield District Council"
-  },
-  {
-   "id": "local.ashford.2027-05-06",
-   "title": "Ashford local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Ashford Borough Council"
-  },
-  {
-   "id": "local.ashford.2027-05-06",
-   "title": "Ashford local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Ashford Borough Council"
-  },
-  {
-   "id": "local.ashford.conningbrook-little-burton-farm.2027-05-06",
-   "title": "Ashford local election Conningbrook & Little Burton Farm",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Ashford Borough Council"
-  },
-  {
-   "id": "local.ashford.singleton-east.2027-05-06",
-   "title": "Ashford local election Singleton East",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Ashford Borough Council"
-  },
-  {
-   "id": "local.babergh.2027-05-06",
-   "title": "Babergh local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
    "by": false,
    "org": "Babergh District Council"
   },
   {
-   "id": "local.babergh.2027-05-06",
-   "title": "Babergh local election",
+   "id": "local.basingstoke-and-deane.2027-05-06",
+   "title": "Basingstoke and Deane local election",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "Babergh District Council"
-  },
-  {
-   "id": "local.basildon.billericay-east.2027-05-06",
-   "title": "Basildon local election Billericay East",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Basildon Borough Council"
-  },
-  {
-   "id": "local.basildon.billericay-east.2027-05-06",
-   "title": "Basildon local election Billericay East",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Basildon Borough Council"
-  },
-  {
-   "id": "local.basildon.billericay-west.2027-05-06",
-   "title": "Basildon local election Billericay West",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Basildon Borough Council"
-  },
-  {
-   "id": "local.basildon.billericay-west.2027-05-06",
-   "title": "Basildon local election Billericay West",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Basildon Borough Council"
-  },
-  {
-   "id": "local.basildon.burstead.2027-05-06",
-   "title": "Basildon local election Burstead",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Basildon Borough Council"
-  },
-  {
-   "id": "local.basildon.burstead.2027-05-06",
-   "title": "Basildon local election Burstead",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Basildon Borough Council"
-  },
-  {
-   "id": "local.basildon.castledon-crouch.2027-05-06",
-   "title": "Basildon local election Castledon & Crouch",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Basildon Borough Council"
-  },
-  {
-   "id": "local.basildon.castledon-crouch.2027-05-06",
-   "title": "Basildon local election Castledon & Crouch",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Basildon Borough Council"
-  },
-  {
-   "id": "local.basildon.fryerns.2027-05-06",
-   "title": "Basildon local election Fryerns",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Basildon Borough Council"
-  },
-  {
-   "id": "local.basildon.fryerns.2027-05-06",
-   "title": "Basildon local election Fryerns",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Basildon Borough Council"
-  },
-  {
-   "id": "local.basildon.laindon-park.2027-05-06",
-   "title": "Basildon local election Laindon Park",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Basildon Borough Council"
-  },
-  {
-   "id": "local.basildon.laindon-park.2027-05-06",
-   "title": "Basildon local election Laindon Park",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Basildon Borough Council"
-  },
-  {
-   "id": "local.basildon.langdon-hills.2027-05-06",
-   "title": "Basildon local election Langdon Hills",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Basildon Borough Council"
-  },
-  {
-   "id": "local.basildon.langdon-hills.2027-05-06",
-   "title": "Basildon local election Langdon Hills",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Basildon Borough Council"
-  },
-  {
-   "id": "local.basildon.lee-chapel-north.2027-05-06",
-   "title": "Basildon local election Lee Chapel North",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Basildon Borough Council"
-  },
-  {
-   "id": "local.basildon.lee-chapel-north.2027-05-06",
-   "title": "Basildon local election Lee Chapel North",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Basildon Borough Council"
-  },
-  {
-   "id": "local.basildon.nethermayne.2027-05-06",
-   "title": "Basildon local election Nethermayne",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Basildon Borough Council"
-  },
-  {
-   "id": "local.basildon.nethermayne.2027-05-06",
-   "title": "Basildon local election Nethermayne",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Basildon Borough Council"
-  },
-  {
-   "id": "local.basildon.pitsea-north-west.2027-05-06",
-   "title": "Basildon local election Pitsea North West",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Basildon Borough Council"
-  },
-  {
-   "id": "local.basildon.pitsea-north-west.2027-05-06",
-   "title": "Basildon local election Pitsea North West",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Basildon Borough Council"
+   "org": "Basingstoke and Deane Borough Council"
   },
   {
    "id": "local.bassetlaw.2027-05-06",
@@ -15766,6 +15519,51 @@
    "org": "Bassetlaw District Council"
   },
   {
+   "id": "local.bassetlaw.worksop-north.2027-05-06",
+   "title": "Bassetlaw local election Worksop North",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Bassetlaw District Council"
+  },
+  {
+   "id": "local.bath-and-north-east-somerset.2027-05-06",
+   "title": "Bath and North East Somerset local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Bath and North East Somerset Council"
+  },
+  {
+   "id": "local.bath-and-north-east-somerset.lambridge.2027-05-06",
+   "title": "Bath and North East Somerset local election Lambridge",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Bath and North East Somerset Council"
+  },
+  {
+   "id": "local.bath-and-north-east-somerset.lansdown.2027-05-06",
+   "title": "Bath and North East Somerset local election Lansdown",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Bath and North East Somerset Council"
+  },
+  {
+   "id": "local.bath-and-north-east-somerset.mendip.2027-05-06",
+   "title": "Bath and North East Somerset local election Mendip",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Bath and North East Somerset Council"
+  },
+  {
    "id": "local.bedford.2027-05-06",
    "title": "Bedford Borough Council",
    "date": "2027-05-06",
@@ -15775,13 +15573,31 @@
    "org": "Bedford Borough Council"
   },
   {
-   "id": "local.belfast.2027-05-06",
-   "title": "Belfast local election",
+   "id": "local.bedford.2027-05-06",
+   "title": "Bedford Borough Council",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "Belfast City Council"
+   "org": "Bedford Borough Council"
+  },
+  {
+   "id": "local.bedford.clapham-oakley.2027-05-06",
+   "title": "Bedford Borough Council Clapham & Oakley",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Bedford Borough Council"
+  },
+  {
+   "id": "local.bedford.goldington.2027-05-06",
+   "title": "Bedford Borough Council Goldington",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Bedford Borough Council"
   },
   {
    "id": "local.blaby.2027-05-06",
@@ -15800,33 +15616,6 @@
    "level": "organisation",
    "by": false,
    "org": "Blaby District Council"
-  },
-  {
-   "id": "local.blaby.countesthorpe.2027-05-06",
-   "title": "Blaby local election Countesthorpe",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Blaby District Council"
-  },
-  {
-   "id": "local.blaby.thorpe-astley-st-marys.2027-05-06",
-   "title": "Blaby local election Thorpe Astley & St Mary's",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Blaby District Council"
-  },
-  {
-   "id": "local.blackburn-with-darwen.2027-05-06",
-   "title": "Blackburn with Darwen local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Blackburn with Darwen Borough Council"
   },
   {
    "id": "local.blackburn-with-darwen.2027-05-06",
@@ -15845,6 +15634,33 @@
    "level": "organisation",
    "by": false,
    "org": "Blackpool Borough Council"
+  },
+  {
+   "id": "local.blackpool.2027-05-06",
+   "title": "Blackpool local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Blackpool Borough Council"
+  },
+  {
+   "id": "local.blackpool.park.2027-05-06",
+   "title": "Blackpool local election Park",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Blackpool Borough Council"
+  },
+  {
+   "id": "local.blaenau-gwent.2027-05-06",
+   "title": "Blaenau Gwent local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Blaenau Gwent County Borough Council"
   },
   {
    "id": "local.bolsover.2027-05-06",
@@ -15874,6 +15690,15 @@
    "org": "Bolton Metropolitan Borough Council"
   },
   {
+   "id": "local.bolton.2027-05-06",
+   "title": "Bolton local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Bolton Metropolitan Borough Council"
+  },
+  {
    "id": "local.boston.2027-05-06",
    "title": "Boston local election",
    "date": "2027-05-06",
@@ -15883,11 +15708,11 @@
    "org": "Boston Borough Council"
   },
   {
-   "id": "local.boston.2027-05-06",
-   "title": "Boston local election",
+   "id": "local.boston.witham.2027-05-06",
+   "title": "Boston local election Witham",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "organisation",
+   "level": "ballot",
    "by": false,
    "org": "Boston Borough Council"
   },
@@ -15901,13 +15726,13 @@
    "org": "Bournemouth, Christchurch and Poole Council"
   },
   {
-   "id": "local.bournemouth-christchurch-and-poole.mudeford-stanpit-west-highcliffe.2027-05-06",
-   "title": "Bournemouth, Christchurch and Poole local election Mudeford, Stanpit & West Highcliffe",
+   "id": "local.bracknell-forest.2027-05-06",
+   "title": "Bracknell Forest local election",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "ballot",
+   "level": "organisation",
    "by": false,
-   "org": "Bournemouth, Christchurch and Poole Council"
+   "org": "Bracknell Forest Council"
   },
   {
    "id": "local.bracknell-forest.2027-05-06",
@@ -15919,8 +15744,26 @@
    "org": "Bracknell Forest Council"
   },
   {
-   "id": "local.bracknell-forest.crowthorne.2027-05-06",
-   "title": "Bracknell Forest local election Crowthorne",
+   "id": "local.bracknell-forest.hanworth.2027-05-06",
+   "title": "Bracknell Forest local election Hanworth",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Bracknell Forest Council"
+  },
+  {
+   "id": "local.bracknell-forest.owlsmoor-college-town.2027-05-06",
+   "title": "Bracknell Forest local election Owlsmoor & College Town",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Bracknell Forest Council"
+  },
+  {
+   "id": "local.bracknell-forest.winkfield-warfield-east.2027-05-06",
+   "title": "Bracknell Forest local election Winkfield & Warfield East",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -15955,8 +15798,8 @@
    "org": "Braintree District Council"
   },
   {
-   "id": "local.braintree.braintree-central-beckers-green.2027-05-06",
-   "title": "Braintree local election Braintree Central & Beckers Green",
+   "id": "local.braintree.braintree-south.2027-05-06",
+   "title": "Braintree local election Braintree South",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -15964,8 +15807,8 @@
    "org": "Braintree District Council"
   },
   {
-   "id": "local.braintree.braintree-west.2027-05-06",
-   "title": "Braintree local election Braintree West",
+   "id": "local.braintree.coggeshall.2027-05-06",
+   "title": "Braintree local election Coggeshall",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -15973,13 +15816,22 @@
    "org": "Braintree District Council"
   },
   {
-   "id": "local.braintree.halstead-st-andrews.2027-05-06",
-   "title": "Braintree local election Halstead St Andrew's",
+   "id": "local.braintree.gosfield-greenstead-green.2027-05-06",
+   "title": "Braintree local election Gosfield & Greenstead Green",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
    "org": "Braintree District Council"
+  },
+  {
+   "id": "local.breckland.2027-05-06",
+   "title": "Breckland local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Breckland District Council"
   },
   {
    "id": "local.brentwood.2027-05-06",
@@ -15996,105 +15848,6 @@
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
-   "by": false,
-   "org": "Brentwood Borough Council"
-  },
-  {
-   "id": "local.brentwood.2027-05-06",
-   "title": "Brentwood local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Brentwood Borough Council"
-  },
-  {
-   "id": "local.brentwood.hutton-south.2027-05-06",
-   "title": "Brentwood local election Hutton South",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Brentwood Borough Council"
-  },
-  {
-   "id": "local.brentwood.hutton-south.2027-05-06",
-   "title": "Brentwood local election Hutton South",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Brentwood Borough Council"
-  },
-  {
-   "id": "local.brentwood.ingatestone-fryerning-mountnessing.2027-05-06",
-   "title": "Brentwood local election Ingatestone, Fryerning & Mountnessing",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Brentwood Borough Council"
-  },
-  {
-   "id": "local.brentwood.ingatestone-fryerning-mountnessing.2027-05-06",
-   "title": "Brentwood local election Ingatestone, Fryerning & Mountnessing",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Brentwood Borough Council"
-  },
-  {
-   "id": "local.brentwood.pilgrims-hatch.2027-05-06",
-   "title": "Brentwood local election Pilgrims Hatch",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Brentwood Borough Council"
-  },
-  {
-   "id": "local.brentwood.pilgrims-hatch.2027-05-06",
-   "title": "Brentwood local election Pilgrims Hatch",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Brentwood Borough Council"
-  },
-  {
-   "id": "local.brentwood.shenfield.2027-05-06",
-   "title": "Brentwood local election Shenfield",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Brentwood Borough Council"
-  },
-  {
-   "id": "local.brentwood.shenfield.2027-05-06",
-   "title": "Brentwood local election Shenfield",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Brentwood Borough Council"
-  },
-  {
-   "id": "local.brentwood.warley.2027-05-06",
-   "title": "Brentwood local election Warley",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Brentwood Borough Council"
-  },
-  {
-   "id": "local.brentwood.warley.2027-05-06",
-   "title": "Brentwood local election Warley",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
    "by": false,
    "org": "Brentwood Borough Council"
   },
@@ -16108,33 +15861,6 @@
    "org": "Bridgend County Borough Council"
   },
   {
-   "id": "local.brighton-and-hove.2027-05-06",
-   "title": "Brighton and Hove local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Brighton and Hove City Council"
-  },
-  {
-   "id": "local.brighton-and-hove.moulsecoomb-bevendean.2027-05-06",
-   "title": "Brighton and Hove local election Moulsecoomb & Bevendean",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Brighton and Hove City Council"
-  },
-  {
-   "id": "local.brighton-and-hove.regency.2027-05-06",
-   "title": "Brighton and Hove local election Regency",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Brighton and Hove City Council"
-  },
-  {
    "id": "local.broadland.2027-05-06",
    "title": "Broadland local election",
    "date": "2027-05-06",
@@ -16144,11 +15870,11 @@
    "org": "Broadland District Council"
   },
   {
-   "id": "local.broadland.blofield-with-south-walsham.2027-05-06",
-   "title": "Broadland local election Blofield with South Walsham",
+   "id": "local.broadland.2027-05-06",
+   "title": "Broadland local election",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "ballot",
+   "level": "organisation",
    "by": false,
    "org": "Broadland District Council"
   },
@@ -16162,8 +15888,8 @@
    "org": "Bromsgrove District Council"
   },
   {
-   "id": "local.bromsgrove.cofton.2027-05-06",
-   "title": "Bromsgrove local election Cofton",
+   "id": "local.bromsgrove.hagley-west.2027-05-06",
+   "title": "Bromsgrove local election Hagley West",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -16171,17 +15897,8 @@
    "org": "Bromsgrove District Council"
   },
   {
-   "id": "local.bromsgrove.drakes-cross.2027-05-06",
-   "title": "Bromsgrove local election Drakes Cross",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Bromsgrove District Council"
-  },
-  {
-   "id": "local.bromsgrove.hagley-east.2027-05-06",
-   "title": "Bromsgrove local election Hagley East",
+   "id": "local.bromsgrove.wythall-east.2027-05-06",
+   "title": "Bromsgrove local election Wythall East",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -16198,13 +15915,58 @@
    "org": "Broxbourne Borough Council"
   },
   {
-   "id": "local.bury.2027-05-06",
-   "title": "Bury local election",
+   "id": "local.broxbourne.2027-05-06",
+   "title": "Broxbourne local election",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "Bury Metropolitan Borough Council"
+   "org": "Broxbourne Borough Council"
+  },
+  {
+   "id": "local.burnley.2027-05-06",
+   "title": "Burnley local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Burnley Borough Council"
+  },
+  {
+   "id": "local.burnley.2027-05-06",
+   "title": "Burnley local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Burnley Borough Council"
+  },
+  {
+   "id": "local.burnley.coal-clough-with-deerplay.2027-05-06",
+   "title": "Burnley local election Coal Clough with Deerplay",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Burnley Borough Council"
+  },
+  {
+   "id": "local.burnley.daneshouse-with-stoneyholme.2027-05-06",
+   "title": "Burnley local election Daneshouse with Stoneyholme",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Burnley Borough Council"
+  },
+  {
+   "id": "local.burnley.gannow.2027-05-06",
+   "title": "Burnley local election Gannow",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Burnley Borough Council"
   },
   {
    "id": "local.bury.2027-05-06",
@@ -16225,67 +15987,22 @@
    "org": "Calderdale Metropolitan Borough Council"
   },
   {
-   "id": "local.calderdale.brighouse.2027-05-06",
-   "title": "Calderdale local election Brighouse",
+   "id": "local.cannock-chase.chadsmoor.2027-05-06",
+   "title": "Cannock Chase local election Chadsmoor",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
-   "org": "Calderdale Metropolitan Borough Council"
+   "org": "Cannock Chase District Council"
   },
   {
-   "id": "local.calderdale.todmorden-west.2027-05-06",
-   "title": "Calderdale local election Todmorden West",
+   "id": "local.cannock-chase.hawks-green-with-rumer-hill.2027-05-06",
+   "title": "Cannock Chase local election Hawks Green with Rumer Hill",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
-   "org": "Calderdale Metropolitan Borough Council"
-  },
-  {
-   "id": "local.calderdale.todmorden-west.2027-05-06",
-   "title": "Calderdale local election Todmorden West",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Calderdale Metropolitan Borough Council"
-  },
-  {
-   "id": "local.cambridge.abbey.2027-05-06",
-   "title": "Cambridge local election Abbey",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Cambridge City Council"
-  },
-  {
-   "id": "local.cambridge.abbey.2027-05-06",
-   "title": "Cambridge local election Abbey",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Cambridge City Council"
-  },
-  {
-   "id": "local.cambridge.arbury.2027-05-06",
-   "title": "Cambridge local election Arbury",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Cambridge City Council"
-  },
-  {
-   "id": "local.cambridge.arbury.2027-05-06",
-   "title": "Cambridge local election Arbury",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Cambridge City Council"
+   "org": "Cannock Chase District Council"
   },
   {
    "id": "local.canterbury.2027-05-06",
@@ -16297,11 +16014,11 @@
    "org": "Canterbury City Council"
   },
   {
-   "id": "local.canterbury.2027-05-06",
-   "title": "Canterbury local election",
+   "id": "local.canterbury.chestfield-south-tankerton.2027-05-06",
+   "title": "Canterbury local election Chestfield & South Tankerton",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "organisation",
+   "level": "ballot",
    "by": false,
    "org": "Canterbury City Council"
   },
@@ -16315,11 +16032,47 @@
    "org": "City of Cardiff Council"
   },
   {
+   "id": "local.cardiff.2027-05-06",
+   "title": "Cardiff local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "City of Cardiff Council"
+  },
+  {
+   "id": "local.causeway-coast-and-glens.2027-05-06",
+   "title": "Causeway Coast and Glens local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Causeway Coast and Glens Borough Council"
+  },
+  {
    "id": "local.central-bedfordshire.2027-05-06",
    "title": "Central Bedfordshire local election",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
+   "by": false,
+   "org": "Central Bedfordshire Council"
+  },
+  {
+   "id": "local.central-bedfordshire.2027-05-06",
+   "title": "Central Bedfordshire local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Central Bedfordshire Council"
+  },
+  {
+   "id": "local.central-bedfordshire.leighton-linslade-west.2027-05-06",
+   "title": "Central Bedfordshire local election Leighton-Linslade West",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
    "by": false,
    "org": "Central Bedfordshire Council"
   },
@@ -16333,13 +16086,22 @@
    "org": "Ceredigion County Council"
   },
   {
-   "id": "local.chelmsford.boreham-and-the-leighs.2027-05-06",
-   "title": "Chelmsford local election Boreham and The Leighs",
+   "id": "local.charnwood.loughborough-nanpantan.2027-05-06",
+   "title": "Charnwood local election Loughborough Nanpantan",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
-   "org": "Chelmsford City Council"
+   "org": "Charnwood Borough Council"
+  },
+  {
+   "id": "local.charnwood.south-charnwood.2027-05-06",
+   "title": "Charnwood local election South Charnwood",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Charnwood Borough Council"
   },
   {
    "id": "local.cherwell.2027-05-06",
@@ -16351,8 +16113,71 @@
    "org": "Cherwell District Council"
   },
   {
-   "id": "local.cheshire-east.handforth.2027-05-06",
-   "title": "Cheshire East local election Handforth",
+   "id": "local.cherwell.cropredy-sibfords-wroxton.2027-05-06",
+   "title": "Cherwell local election Cropredy, Sibfords & Wroxton",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Cherwell District Council"
+  },
+  {
+   "id": "local.cherwell.deddington.2027-05-06",
+   "title": "Cherwell local election Deddington",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Cherwell District Council"
+  },
+  {
+   "id": "local.cherwell.fringford-heyfords.2027-05-06",
+   "title": "Cherwell local election Fringford & Heyfords",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Cherwell District Council"
+  },
+  {
+   "id": "local.cherwell.kidlington-east.2027-05-06",
+   "title": "Cherwell local election Kidlington East",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Cherwell District Council"
+  },
+  {
+   "id": "local.cherwell.kidlington-west.2027-05-06",
+   "title": "Cherwell local election Kidlington West",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Cherwell District Council"
+  },
+  {
+   "id": "local.cherwell.launton-otmoor.2027-05-06",
+   "title": "Cherwell local election Launton & Otmoor",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Cherwell District Council"
+  },
+  {
+   "id": "local.cheshire-east.2027-05-06",
+   "title": "Cheshire East local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Cheshire East Council"
+  },
+  {
+   "id": "local.cheshire-east.disley.2027-05-06",
+   "title": "Cheshire East local election Disley",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -16360,17 +16185,17 @@
    "org": "Cheshire East Council"
   },
   {
-   "id": "local.cheshire-west-and-chester.2027-05-06",
-   "title": "Cheshire West and Chester local election",
+   "id": "local.cheshire-east.macclesfield-east.2027-05-06",
+   "title": "Cheshire East local election Macclesfield East",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "organisation",
+   "level": "ballot",
    "by": false,
-   "org": "Cheshire West and Chester Council"
+   "org": "Cheshire East Council"
   },
   {
-   "id": "local.cheshire-west-and-chester.wolverham.2027-05-06",
-   "title": "Cheshire West and Chester local election Wolverham",
+   "id": "local.cheshire-west-and-chester.westminster.2027-05-06",
+   "title": "Cheshire West and Chester local election Westminster",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -16396,13 +16221,22 @@
    "org": "Chesterfield Borough Council"
   },
   {
-   "id": "local.chorley.2027-05-06",
-   "title": "Chorley local election",
+   "id": "local.chesterfield.walton.2027-05-06",
+   "title": "Chesterfield local election Walton",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "organisation",
+   "level": "ballot",
    "by": false,
-   "org": "Chorley Borough Council"
+   "org": "Chesterfield Borough Council"
+  },
+  {
+   "id": "local.chichester.midhurst.2027-05-06",
+   "title": "Chichester local election Midhurst",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Chichester District Council"
   },
   {
    "id": "local.chorley.2027-05-06",
@@ -16412,6 +16246,24 @@
    "level": "organisation",
    "by": false,
    "org": "Chorley Borough Council"
+  },
+  {
+   "id": "local.city-of-lincoln.carholme.2027-05-06",
+   "title": "City of Lincoln local election Carholme",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "City of Lincoln Council"
+  },
+  {
+   "id": "local.clackmannanshire.2027-05-06",
+   "title": "Clackmannanshire local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "The Clackmannanshire Council"
   },
   {
    "id": "local.colchester.2027-05-06",
@@ -16428,240 +16280,6 @@
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.lexden-braiswick.2027-05-06",
-   "title": "Colchester local election Lexden & Braiswick",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.lexden-braiswick.2027-05-06",
-   "title": "Colchester local election Lexden & Braiswick",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.marks-tey-layer.2027-05-06",
-   "title": "Colchester local election Marks Tey & Layer",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.marks-tey-layer.2027-05-06",
-   "title": "Colchester local election Marks Tey & Layer",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.mersea-pyefleet.2027-05-06",
-   "title": "Colchester local election Mersea & Pyefleet",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.mersea-pyefleet.2027-05-06",
-   "title": "Colchester local election Mersea & Pyefleet",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.mile-end.2027-05-06",
-   "title": "Colchester local election Mile End",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.mile-end.2027-05-06",
-   "title": "Colchester local election Mile End",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.new-town-christ-church.2027-05-06",
-   "title": "Colchester local election New Town & Christ Church",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.new-town-christ-church.2027-05-06",
-   "title": "Colchester local election New Town & Christ Church",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.old-heath-the-hythe.2027-05-06",
-   "title": "Colchester local election Old Heath & The Hythe",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.old-heath-the-hythe.2027-05-06",
-   "title": "Colchester local election Old Heath & The Hythe",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.prettygate.2027-05-06",
-   "title": "Colchester local election Prettygate",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.prettygate.2027-05-06",
-   "title": "Colchester local election Prettygate",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.rural-north.2027-05-06",
-   "title": "Colchester local election Rural North",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.rural-north.2027-05-06",
-   "title": "Colchester local election Rural North",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.shrub-end.2027-05-06",
-   "title": "Colchester local election Shrub End",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.shrub-end.2027-05-06",
-   "title": "Colchester local election Shrub End",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.st-annes-st-johns.2027-05-06",
-   "title": "Colchester local election St Anne's & St John's",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.st-annes-st-johns.2027-05-06",
-   "title": "Colchester local election St Anne's & St John's",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.stanway.2027-05-06",
-   "title": "Colchester local election Stanway",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.stanway.2027-05-06",
-   "title": "Colchester local election Stanway",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.tiptree.2027-05-06",
-   "title": "Colchester local election Tiptree",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.tiptree.2027-05-06",
-   "title": "Colchester local election Tiptree",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.wivenhoe.2027-05-06",
-   "title": "Colchester local election Wivenhoe",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Colchester Borough Council"
-  },
-  {
-   "id": "local.colchester.wivenhoe.2027-05-06",
-   "title": "Colchester local election Wivenhoe",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
    "by": false,
    "org": "Colchester Borough Council"
   },
@@ -16675,98 +16293,71 @@
    "org": "Conwy County Borough Council"
   },
   {
-   "id": "local.cotswold.northleach.2027-05-06",
-   "title": "Cotswold local election Northleach",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Cotswold District Council"
-  },
-  {
-   "id": "local.cotswold.tetbury-east-rural.2027-05-06",
-   "title": "Cotswold local election Tetbury East & Rural",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Cotswold District Council"
-  },
-  {
-   "id": "local.cotswold.tetbury-east-rural.2027-05-06",
-   "title": "Cotswold local election Tetbury East & Rural",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Cotswold District Council"
-  },
-  {
-   "id": "local.cotswold.tetbury-town.2027-05-06",
-   "title": "Cotswold local election Tetbury Town",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Cotswold District Council"
-  },
-  {
-   "id": "local.cotswold.tetbury-town.2027-05-06",
-   "title": "Cotswold local election Tetbury Town",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Cotswold District Council"
-  },
-  {
-   "id": "local.cotswold.the-beeches.2027-05-06",
-   "title": "Cotswold local election The Beeches",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Cotswold District Council"
-  },
-  {
-   "id": "local.cotswold.the-beeches.2027-05-06",
-   "title": "Cotswold local election The Beeches",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Cotswold District Council"
-  },
-  {
-   "id": "local.cotswold.the-rissingtons.2027-05-06",
-   "title": "Cotswold local election The Rissingtons",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Cotswold District Council"
-  },
-  {
-   "id": "local.cotswold.the-rissingtons.2027-05-06",
-   "title": "Cotswold local election The Rissingtons",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Cotswold District Council"
-  },
-  {
-   "id": "local.coventry.2027-05-06",
-   "title": "Coventry local election",
+   "id": "local.conwy.2027-05-06",
+   "title": "Conwy local election",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "Coventry City Council"
+   "org": "Conwy County Borough Council"
   },
   {
-   "id": "local.coventry.earlsdon.2027-05-06",
-   "title": "Coventry local election Earlsdon",
+   "id": "local.cotswold.2027-05-06",
+   "title": "Cotswold local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Cotswold District Council"
+  },
+  {
+   "id": "local.cotswold.2027-05-06",
+   "title": "Cotswold local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Cotswold District Council"
+  },
+  {
+   "id": "local.cotswold.blockley.2027-05-06",
+   "title": "Cotswold local election Blockley",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Cotswold District Council"
+  },
+  {
+   "id": "local.cotswold.campden-vale.2027-05-06",
+   "title": "Cotswold local election Campden & Vale",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Cotswold District Council"
+  },
+  {
+   "id": "local.cotswold.coln-valley.2027-05-06",
+   "title": "Cotswold local election Coln Valley",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Cotswold District Council"
+  },
+  {
+   "id": "local.cotswold.fairford-north.2027-05-06",
+   "title": "Cotswold local election Fairford North",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Cotswold District Council"
+  },
+  {
+   "id": "local.coventry.cheylesmore.2027-05-06",
+   "title": "Coventry local election Cheylesmore",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -16774,22 +16365,238 @@
    "org": "Coventry City Council"
   },
   {
-   "id": "local.cumberland.2027-05-06",
-   "title": "Cumberland local election",
+   "id": "local.coventry.foleshill.2027-05-06",
+   "title": "Coventry local election Foleshill",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Coventry City Council"
+  },
+  {
+   "id": "local.coventry.henley.2027-05-06",
+   "title": "Coventry local election Henley",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Coventry City Council"
+  },
+  {
+   "id": "local.coventry.holbrooks.2027-05-06",
+   "title": "Coventry local election Holbrooks",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Coventry City Council"
+  },
+  {
+   "id": "local.coventry.longford.2027-05-06",
+   "title": "Coventry local election Longford",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Coventry City Council"
+  },
+  {
+   "id": "local.coventry.radford.2027-05-06",
+   "title": "Coventry local election Radford",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Coventry City Council"
+  },
+  {
+   "id": "local.coventry.sherbourne.2027-05-06",
+   "title": "Coventry local election Sherbourne",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Coventry City Council"
+  },
+  {
+   "id": "local.coventry.tile-hill-canley.2027-05-06",
+   "title": "Coventry local election Tile Hill & Canley",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Coventry City Council"
+  },
+  {
+   "id": "local.coventry.wainbody.2027-05-06",
+   "title": "Coventry local election Wainbody",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Coventry City Council"
+  },
+  {
+   "id": "local.coventry.woodlands.2027-05-06",
+   "title": "Coventry local election Woodlands",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Coventry City Council"
+  },
+  {
+   "id": "local.coventry.wyken.2027-05-06",
+   "title": "Coventry local election Wyken",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Coventry City Council"
+  },
+  {
+   "id": "local.crawley.2027-05-06",
+   "title": "Crawley local election",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
+   "by": false,
+   "org": "Crawley Borough Council"
+  },
+  {
+   "id": "local.cumberland.currock.2027-05-06",
+   "title": "Cumberland local election Currock",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
    "by": false,
    "org": "Cumberland Council"
   },
   {
-   "id": "local.dartford.darenth.2027-05-06",
-   "title": "Dartford local election Darenth",
+   "id": "local.dacorum.berkhamsted-west.2027-05-06",
+   "title": "Dacorum local election Berkhamsted West",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Dacorum Borough Council"
+  },
+  {
+   "id": "local.dacorum.kings-langley.2027-05-06",
+   "title": "Dacorum local election Kings Langley",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Dacorum Borough Council"
+  },
+  {
+   "id": "local.dacorum.leverstock-green.2027-05-06",
+   "title": "Dacorum local election Leverstock Green",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Dacorum Borough Council"
+  },
+  {
+   "id": "local.dacorum.nash-mills.2027-05-06",
+   "title": "Dacorum local election Nash Mills",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Dacorum Borough Council"
+  },
+  {
+   "id": "local.dacorum.northchurch.2027-05-06",
+   "title": "Dacorum local election Northchurch",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Dacorum Borough Council"
+  },
+  {
+   "id": "local.dacorum.tring-central.2027-05-06",
+   "title": "Dacorum local election Tring Central",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Dacorum Borough Council"
+  },
+  {
+   "id": "local.dacorum.tring-east.2027-05-06",
+   "title": "Dacorum local election Tring East",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Dacorum Borough Council"
+  },
+  {
+   "id": "local.dacorum.tring-west-and-rural.2027-05-06",
+   "title": "Dacorum local election Tring West and Rural",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Dacorum Borough Council"
+  },
+  {
+   "id": "local.dacorum.woodhall-farm.2027-05-06",
+   "title": "Dacorum local election Woodhall Farm",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Dacorum Borough Council"
+  },
+  {
+   "id": "local.dartford.2027-05-06",
+   "title": "Dartford local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Dartford Borough Council"
+  },
+  {
+   "id": "local.dartford.2027-05-06",
+   "title": "Dartford local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Dartford Borough Council"
+  },
+  {
+   "id": "local.dartford.bean-village-park.2027-05-06",
+   "title": "Dartford local election Bean & Village Park",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
    "org": "Dartford Borough Council"
+  },
+  {
+   "id": "local.dartford.brent.2027-05-06",
+   "title": "Dartford local election Brent",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Dartford Borough Council"
+  },
+  {
+   "id": "local.denbighshire.2027-05-06",
+   "title": "Denbighshire local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Denbighshire County Council"
   },
   {
    "id": "local.denbighshire.2027-05-06",
@@ -16810,13 +16617,13 @@
    "org": "Derby City Council"
   },
   {
-   "id": "local.derbyshire-dales.2027-05-06",
-   "title": "Derbyshire Dales local election",
+   "id": "local.derby.2027-05-06",
+   "title": "Derby local election",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "Derbyshire Dales District Council"
+   "org": "Derby City Council"
   },
   {
    "id": "local.derbyshire-dales.2027-05-06",
@@ -16828,22 +16635,31 @@
    "org": "Derbyshire Dales District Council"
   },
   {
-   "id": "local.dover.2027-05-06",
-   "title": "Dover local election",
+   "id": "local.derbyshire-dales.tideswell.2027-05-06",
+   "title": "Derbyshire Dales local election Tideswell",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "organisation",
+   "level": "ballot",
    "by": false,
-   "org": "Dover District Council"
+   "org": "Derbyshire Dales District Council"
   },
   {
-   "id": "local.dudley.2027-05-06",
-   "title": "Dudley local election",
+   "id": "local.derry-city-and-strabane.2027-05-06",
+   "title": "Derry City and Strabane local election",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "Dudley Metropolitan Borough Council"
+   "org": "Derry City and Strabane District Council"
+  },
+  {
+   "id": "local.derry-city-and-strabane.2027-05-06",
+   "title": "Derry City and Strabane local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Derry City and Strabane District Council"
   },
   {
    "id": "local.dumfries-and-galloway.2027-05-06",
@@ -16855,11 +16671,11 @@
    "org": "The Dumfries and Galloway Council"
   },
   {
-   "id": "local.dumfries-and-galloway.annandale-south.2027-05-06",
-   "title": "Dumfries and Galloway local election Annandale South",
+   "id": "local.dumfries-and-galloway.2027-05-06",
+   "title": "Dumfries and Galloway local election",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "ballot",
+   "level": "organisation",
    "by": false,
    "org": "The Dumfries and Galloway Council"
   },
@@ -16873,22 +16689,22 @@
    "org": "The Dundee City Council"
   },
   {
-   "id": "local.dundee-city.lochee.2027-05-06",
-   "title": "Dundee City local election Lochee",
+   "id": "local.east-ayrshire.2027-05-06",
+   "title": "East Ayrshire local election",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "ballot",
+   "level": "organisation",
    "by": false,
-   "org": "The Dundee City Council"
+   "org": "The East Ayrshire Council"
   },
   {
-   "id": "local.dundee-city.north-east.2027-05-06",
-   "title": "Dundee City local election North East",
+   "id": "local.east-ayrshire.2027-05-06",
+   "title": "East Ayrshire local election",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "ballot",
+   "level": "organisation",
    "by": false,
-   "org": "The Dundee City Council"
+   "org": "The East Ayrshire Council"
   },
   {
    "id": "local.east-cambridgeshire.2027-05-06",
@@ -16896,6 +16712,60 @@
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
+   "by": false,
+   "org": "East Cambridgeshire District Council"
+  },
+  {
+   "id": "local.east-cambridgeshire.2027-05-06",
+   "title": "East Cambridgeshire local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "East Cambridgeshire District Council"
+  },
+  {
+   "id": "local.east-cambridgeshire.2027-05-06",
+   "title": "East Cambridgeshire local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "East Cambridgeshire District Council"
+  },
+  {
+   "id": "local.east-cambridgeshire.bottisham.2027-05-06",
+   "title": "East Cambridgeshire local election Bottisham",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "East Cambridgeshire District Council"
+  },
+  {
+   "id": "local.east-cambridgeshire.burwell.2027-05-06",
+   "title": "East Cambridgeshire local election Burwell",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "East Cambridgeshire District Council"
+  },
+  {
+   "id": "local.east-cambridgeshire.ely-east.2027-05-06",
+   "title": "East Cambridgeshire local election Ely East",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "East Cambridgeshire District Council"
+  },
+  {
+   "id": "local.east-cambridgeshire.fordham-isleham.2027-05-06",
+   "title": "East Cambridgeshire local election Fordham & Isleham",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
    "by": false,
    "org": "East Cambridgeshire District Council"
   },
@@ -16909,8 +16779,8 @@
    "org": "East Devon District Council"
   },
   {
-   "id": "local.east-devon.axminster.2027-05-06",
-   "title": "East Devon local election Axminster",
+   "id": "local.east-devon.ottery-st-mary.2027-05-06",
+   "title": "East Devon local election Ottery St Mary",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -16918,8 +16788,8 @@
    "org": "East Devon District Council"
   },
   {
-   "id": "local.east-devon.beer-branscombe.2027-05-06",
-   "title": "East Devon local election Beer & Branscombe",
+   "id": "local.east-devon.trinity.2027-05-06",
+   "title": "East Devon local election Trinity",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -16927,22 +16797,13 @@
    "org": "East Devon District Council"
   },
   {
-   "id": "local.east-devon.cranbrook.2027-05-06",
-   "title": "East Devon local election Cranbrook",
+   "id": "local.east-dunbartonshire.2027-05-06",
+   "title": "East Dunbartonshire local election",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "ballot",
+   "level": "organisation",
    "by": false,
-   "org": "East Devon District Council"
-  },
-  {
-   "id": "local.east-devon.seaton.2027-05-06",
-   "title": "East Devon local election Seaton",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "East Devon District Council"
+   "org": "The East Dunbartonshire Council"
   },
   {
    "id": "local.east-dunbartonshire.2027-05-06",
@@ -16963,17 +16824,8 @@
    "org": "East Hampshire District Council"
   },
   {
-   "id": "local.east-hampshire.2027-05-06",
-   "title": "East Hampshire local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "East Hampshire District Council"
-  },
-  {
-   "id": "local.east-hampshire.buriton-east-meon.2027-05-06",
-   "title": "East Hampshire local election Buriton & East Meon",
+   "id": "local.east-hampshire.petersfield-bell-hill.2027-05-06",
+   "title": "East Hampshire local election Petersfield Bell Hill",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -16981,71 +16833,8 @@
    "org": "East Hampshire District Council"
   },
   {
-   "id": "local.east-hampshire.four-marks-medstead.2027-05-06",
-   "title": "East Hampshire local election Four Marks & Medstead",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "East Hampshire District Council"
-  },
-  {
-   "id": "local.east-hampshire.froxfield-sheet-steep.2027-05-06",
-   "title": "East Hampshire local election Froxfield, Sheet & Steep",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "East Hampshire District Council"
-  },
-  {
-   "id": "local.east-hampshire.ropley-hawkley-hangers.2027-05-06",
-   "title": "East Hampshire local election Ropley, Hawkley & Hangers",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "East Hampshire District Council"
-  },
-  {
-   "id": "local.east-hertfordshire.2027-05-06",
-   "title": "East Hertfordshire local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "East Hertfordshire District Council"
-  },
-  {
-   "id": "local.east-hertfordshire.buntingford.2027-05-06",
-   "title": "East Hertfordshire local election Buntingford",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "East Hertfordshire District Council"
-  },
-  {
-   "id": "local.east-hertfordshire.great-amwell-stansteads.2027-05-06",
-   "title": "East Hertfordshire local election Great Amwell & Stansteads",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "East Hertfordshire District Council"
-  },
-  {
-   "id": "local.east-hertfordshire.hertford-bengeo.2027-05-06",
-   "title": "East Hertfordshire local election Hertford Bengeo",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "East Hertfordshire District Council"
-  },
-  {
-   "id": "local.east-hertfordshire.hertford-heath-brickendon.2027-05-06",
-   "title": "East Hertfordshire local election Hertford Heath & Brickendon",
+   "id": "local.east-hertfordshire.ware-rural.2027-05-06",
+   "title": "East Hertfordshire local election Ware Rural",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -17062,22 +16851,13 @@
    "org": "East Lindsey District Council"
   },
   {
-   "id": "local.east-lothian.2027-05-06",
-   "title": "East Lothian local election",
+   "id": "local.east-lindsey.coningsby-mareham.2027-05-06",
+   "title": "East Lindsey local election Coningsby & Mareham",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "organisation",
+   "level": "ballot",
    "by": false,
-   "org": "The East Lothian Council"
-  },
-  {
-   "id": "local.east-renfrewshire.2027-05-06",
-   "title": "East Renfrewshire local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "The East Renfrewshire Council"
+   "org": "East Lindsey District Council"
   },
   {
    "id": "local.east-riding-of-yorkshire.2027-05-06",
@@ -17098,6 +16878,15 @@
    "org": "East Staffordshire Borough Council"
   },
   {
+   "id": "local.east-staffordshire.2027-05-06",
+   "title": "East Staffordshire local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "East Staffordshire Borough Council"
+  },
+  {
    "id": "local.east-suffolk.2027-05-06",
    "title": "East Suffolk local election",
    "date": "2027-05-06",
@@ -17107,13 +16896,49 @@
    "org": "East Suffolk Council"
   },
   {
-   "id": "local.east-suffolk.2027-05-06",
-   "title": "East Suffolk local election",
+   "id": "local.eastbourne.2027-05-06",
+   "title": "Eastbourne local election",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "East Suffolk Council"
+   "org": "Eastbourne Borough Council"
+  },
+  {
+   "id": "local.eastbourne.langney.2027-05-06",
+   "title": "Eastbourne local election Langney",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Eastbourne Borough Council"
+  },
+  {
+   "id": "local.eastbourne.meads.2027-05-06",
+   "title": "Eastbourne local election Meads",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Eastbourne Borough Council"
+  },
+  {
+   "id": "local.eastbourne.old-town.2027-05-06",
+   "title": "Eastbourne local election Old Town",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Eastbourne Borough Council"
+  },
+  {
+   "id": "local.eastbourne.sovereign.2027-05-06",
+   "title": "Eastbourne local election Sovereign",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Eastbourne Borough Council"
   },
   {
    "id": "local.eastleigh.2027-05-06",
@@ -17123,105 +16948,6 @@
    "level": "organisation",
    "by": false,
    "org": "Eastleigh Borough Council"
-  },
-  {
-   "id": "local.eastleigh.2027-05-06",
-   "title": "Eastleigh local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Eastleigh Borough Council"
-  },
-  {
-   "id": "local.edinburgh.2027-05-06",
-   "title": "Edinburgh local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "The City of Edinburgh Council"
-  },
-  {
-   "id": "local.edinburgh.corstorphinemurrayfield.2027-05-06",
-   "title": "Edinburgh local election Corstorphine/Murrayfield",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "The City of Edinburgh Council"
-  },
-  {
-   "id": "local.epping-forest.buckhurst-hill-east-whitebridge.2027-05-06",
-   "title": "Epping Forest local election Buckhurst Hill East & Whitebridge",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Epping Forest District Council"
-  },
-  {
-   "id": "local.epping-forest.buckhurst-hill-east-whitebridge.2027-05-06",
-   "title": "Epping Forest local election Buckhurst Hill East & Whitebridge",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Epping Forest District Council"
-  },
-  {
-   "id": "local.epping-forest.buckhurst-hill-west.2027-05-06",
-   "title": "Epping Forest local election Buckhurst Hill West",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Epping Forest District Council"
-  },
-  {
-   "id": "local.epping-forest.buckhurst-hill-west.2027-05-06",
-   "title": "Epping Forest local election Buckhurst Hill West",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Epping Forest District Council"
-  },
-  {
-   "id": "local.epping-forest.waltham-abbey-south-rural.2027-05-06",
-   "title": "Epping Forest local election Waltham Abbey South & Rural",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Epping Forest District Council"
-  },
-  {
-   "id": "local.epping-forest.waltham-abbey-south-rural.2027-05-06",
-   "title": "Epping Forest local election Waltham Abbey South & Rural",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Epping Forest District Council"
-  },
-  {
-   "id": "local.epping-forest.waltham-abbey-west.2027-05-06",
-   "title": "Epping Forest local election Waltham Abbey West",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Epping Forest District Council"
-  },
-  {
-   "id": "local.epping-forest.waltham-abbey-west.2027-05-06",
-   "title": "Epping Forest local election Waltham Abbey West",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Epping Forest District Council"
   },
   {
    "id": "local.erewash.2027-05-06",
@@ -17242,166 +16968,49 @@
    "org": "Erewash Borough Council"
   },
   {
-   "id": "local.exeter.alphington.2027-05-06",
-   "title": "Exeter local election Alphington",
+   "id": "local.erewash.kirk-hallam-stanton-by-dale.2027-05-06",
+   "title": "Erewash local election Kirk Hallam & Stanton-by-Dale",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
-   "org": "Exeter City Council"
+   "org": "Erewash Borough Council"
   },
   {
-   "id": "local.exeter.alphington.2027-05-06",
-   "title": "Exeter local election Alphington",
+   "id": "local.erewash.little-eaton-stanley.2027-05-06",
+   "title": "Erewash local election Little Eaton & Stanley",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
-   "org": "Exeter City Council"
+   "org": "Erewash Borough Council"
   },
   {
-   "id": "local.exeter.duryard-st-james.2027-05-06",
-   "title": "Exeter local election Duryard & St James",
+   "id": "local.erewash.little-hallam.2027-05-06",
+   "title": "Erewash local election Little Hallam",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
-   "org": "Exeter City Council"
+   "org": "Erewash Borough Council"
   },
   {
-   "id": "local.exeter.duryard-st-james.2027-05-06",
-   "title": "Exeter local election Duryard & St James",
+   "id": "local.erewash.sandiacre.2027-05-06",
+   "title": "Erewash local election Sandiacre",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
-   "org": "Exeter City Council"
+   "org": "Erewash Borough Council"
   },
   {
-   "id": "local.exeter.exwick.2027-05-06",
-   "title": "Exeter local election Exwick",
+   "id": "local.erewash.sawley.2027-05-06",
+   "title": "Erewash local election Sawley",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
-   "org": "Exeter City Council"
-  },
-  {
-   "id": "local.exeter.exwick.2027-05-06",
-   "title": "Exeter local election Exwick",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Exeter City Council"
-  },
-  {
-   "id": "local.exeter.heavitree.2027-05-06",
-   "title": "Exeter local election Heavitree",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Exeter City Council"
-  },
-  {
-   "id": "local.exeter.heavitree.2027-05-06",
-   "title": "Exeter local election Heavitree",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Exeter City Council"
-  },
-  {
-   "id": "local.exeter.mincinglake-whipton.2027-05-06",
-   "title": "Exeter local election Mincinglake & Whipton",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Exeter City Council"
-  },
-  {
-   "id": "local.exeter.mincinglake-whipton.2027-05-06",
-   "title": "Exeter local election Mincinglake & Whipton",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Exeter City Council"
-  },
-  {
-   "id": "local.exeter.newtown-st-leonards.2027-05-06",
-   "title": "Exeter local election Newtown & St Leonard's",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Exeter City Council"
-  },
-  {
-   "id": "local.exeter.pennsylvania.2027-05-06",
-   "title": "Exeter local election Pennsylvania",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Exeter City Council"
-  },
-  {
-   "id": "local.exeter.pinhoe.2027-05-06",
-   "title": "Exeter local election Pinhoe",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Exeter City Council"
-  },
-  {
-   "id": "local.exeter.priory.2027-05-06",
-   "title": "Exeter local election Priory",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Exeter City Council"
-  },
-  {
-   "id": "local.exeter.st-davids.2027-05-06",
-   "title": "Exeter local election St David's",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Exeter City Council"
-  },
-  {
-   "id": "local.exeter.st-loyes.2027-05-06",
-   "title": "Exeter local election St Loyes",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Exeter City Council"
-  },
-  {
-   "id": "local.exeter.st-thomas.2027-05-06",
-   "title": "Exeter local election St Thomas",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Exeter City Council"
-  },
-  {
-   "id": "local.falkirk.2027-05-06",
-   "title": "Falkirk local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "The Falkirk Council"
+   "org": "Erewash Borough Council"
   },
   {
    "id": "local.fenland.2027-05-06",
@@ -17413,11 +17022,47 @@
    "org": "Fenland District Council"
   },
   {
-   "id": "local.fenland.2027-05-06",
-   "title": "Fenland local election",
+   "id": "local.fenland.march-north.2027-05-06",
+   "title": "Fenland local election March North",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "organisation",
+   "level": "ballot",
+   "by": false,
+   "org": "Fenland District Council"
+  },
+  {
+   "id": "local.fenland.march-south.2027-05-06",
+   "title": "Fenland local election March South",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Fenland District Council"
+  },
+  {
+   "id": "local.fenland.march-west-benwick.2027-05-06",
+   "title": "Fenland local election March West & Benwick",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Fenland District Council"
+  },
+  {
+   "id": "local.fenland.parson-drove-wisbech-st-mary.2027-05-06",
+   "title": "Fenland local election Parson Drove & Wisbech St Mary",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Fenland District Council"
+  },
+  {
+   "id": "local.fenland.whittlesey-east-villages.2027-05-06",
+   "title": "Fenland local election Whittlesey East & Villages",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
    "by": false,
    "org": "Fenland District Council"
   },
@@ -17429,6 +17074,24 @@
    "level": "organisation",
    "by": false,
    "org": "Fermanagh and Omagh District Council"
+  },
+  {
+   "id": "local.fife.2027-05-06",
+   "title": "Fife local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "The Fife Council"
+  },
+  {
+   "id": "local.flintshire.2027-05-06",
+   "title": "Flintshire local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Flintshire County Council"
   },
   {
    "id": "local.flintshire.2027-05-06",
@@ -17467,6 +17130,24 @@
    "org": "Fylde Borough Council"
   },
   {
+   "id": "local.fylde.2027-05-06",
+   "title": "Fylde local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Fylde Borough Council"
+  },
+  {
+   "id": "local.fylde.2027-05-06",
+   "title": "Fylde local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Fylde Borough Council"
+  },
+  {
    "id": "local.gateshead.2027-05-06",
    "title": "Gateshead local election",
    "date": "2027-05-06",
@@ -17485,31 +17166,31 @@
    "org": "Gedling Borough Council"
   },
   {
-   "id": "local.gedling.carlton-hill.2027-05-06",
-   "title": "Gedling local election Carlton Hill",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Gedling Borough Council"
-  },
-  {
-   "id": "local.gedling.carlton-hill.2027-05-06",
-   "title": "Gedling local election Carlton Hill",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Gedling Borough Council"
-  },
-  {
-   "id": "local.glasgow-city.2027-05-06",
-   "title": "Glasgow City local election",
+   "id": "local.gravesham.2027-05-06",
+   "title": "Gravesham local election",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "The Glasgow City Council"
+   "org": "Gravesham Borough Council"
+  },
+  {
+   "id": "local.great-yarmouth.2027-05-06",
+   "title": "Great Yarmouth local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Great Yarmouth Borough Council"
+  },
+  {
+   "id": "local.gwynedd.2027-05-06",
+   "title": "Gwynedd local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Gwynedd Council"
   },
   {
    "id": "local.gwynedd.2027-05-06",
@@ -17530,26 +17211,35 @@
    "org": "Harlow District Council"
   },
   {
-   "id": "local.hart.odiham.2027-05-06",
-   "title": "Hart local election Odiham",
+   "id": "local.harlow.2027-05-06",
+   "title": "Harlow local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Harlow District Council"
+  },
+  {
+   "id": "local.harlow.latton-bush-stewards.2027-05-06",
+   "title": "Harlow local election Latton Bush & Stewards",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
-   "org": "Hart District Council"
+   "org": "Harlow District Council"
   },
   {
-   "id": "local.hart.odiham.2027-05-06",
-   "title": "Hart local election Odiham",
+   "id": "local.hartlepool.2027-05-06",
+   "title": "Hartlepool local election",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "ballot",
+   "level": "organisation",
    "by": false,
-   "org": "Hart District Council"
+   "org": "Hartlepool Borough Council"
   },
   {
-   "id": "local.hartlepool.victoria.2027-05-06",
-   "title": "Hartlepool local election Victoria",
+   "id": "local.hartlepool.headland-harbour.2027-05-06",
+   "title": "Hartlepool local election Headland & Harbour",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -17557,15 +17247,6 @@
    "org": "Hartlepool Borough Council"
   },
   {
-   "id": "local.hartlepool.victoria.2027-05-06",
-   "title": "Hartlepool local election Victoria",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Hartlepool Borough Council"
-  },
-  {
    "id": "local.havant.2027-05-06",
    "title": "Havant local election",
    "date": "2027-05-06",
@@ -17575,76 +17256,13 @@
    "org": "Havant Borough Council"
   },
   {
-   "id": "local.havant.2027-05-06",
-   "title": "Havant local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Havant Borough Council"
-  },
-  {
-   "id": "local.havant.2027-05-06",
-   "title": "Havant local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Havant Borough Council"
-  },
-  {
-   "id": "local.havant.emsworth.2027-05-06",
-   "title": "Havant local election Emsworth",
+   "id": "local.hertsmere.borehamwood-hillside.2027-05-06",
+   "title": "Hertsmere local election Borehamwood Hillside",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
-   "org": "Havant Borough Council"
-  },
-  {
-   "id": "local.havant.emsworth.2027-05-06",
-   "title": "Havant local election Emsworth",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Havant Borough Council"
-  },
-  {
-   "id": "local.havant.havant-st-faiths.2027-05-06",
-   "title": "Havant local election Havant St Faith's",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Havant Borough Council"
-  },
-  {
-   "id": "local.havant.havant-st-faiths.2027-05-06",
-   "title": "Havant local election Havant St Faith's",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Havant Borough Council"
-  },
-  {
-   "id": "local.havant.stakes.2027-05-06",
-   "title": "Havant local election Stakes",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Havant Borough Council"
-  },
-  {
-   "id": "local.havant.waterloo.2027-05-06",
-   "title": "Havant local election Waterloo",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Havant Borough Council"
+   "org": "Hertsmere Borough Council"
   },
   {
    "id": "local.high-peak.2027-05-06",
@@ -17656,17 +17274,89 @@
    "org": "High Peak Borough Council"
   },
   {
-   "id": "local.hinckley-and-bosworth.2027-05-06",
-   "title": "Hinckley and Bosworth local election",
+   "id": "local.high-peak.2027-05-06",
+   "title": "High Peak local election",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "Hinckley and Bosworth Borough Council"
+   "org": "High Peak Borough Council"
   },
   {
-   "id": "local.hinckley-and-bosworth.hinckley-trinity.2027-05-06",
-   "title": "Hinckley and Bosworth local election Hinckley Trinity",
+   "id": "local.high-peak.simmondley.2027-05-06",
+   "title": "High Peak local election Simmondley",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "High Peak Borough Council"
+  },
+  {
+   "id": "local.high-peak.st-johns.2027-05-06",
+   "title": "High Peak local election St John's",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "High Peak Borough Council"
+  },
+  {
+   "id": "local.high-peak.stone-bench.2027-05-06",
+   "title": "High Peak local election Stone Bench",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "High Peak Borough Council"
+  },
+  {
+   "id": "local.high-peak.temple.2027-05-06",
+   "title": "High Peak local election Temple",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "High Peak Borough Council"
+  },
+  {
+   "id": "local.high-peak.tintwistle.2027-05-06",
+   "title": "High Peak local election Tintwistle",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "High Peak Borough Council"
+  },
+  {
+   "id": "local.high-peak.whaley-bridge.2027-05-06",
+   "title": "High Peak local election Whaley Bridge",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "High Peak Borough Council"
+  },
+  {
+   "id": "local.high-peak.whitfield.2027-05-06",
+   "title": "High Peak local election Whitfield",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "High Peak Borough Council"
+  },
+  {
+   "id": "local.highland.2027-05-06",
+   "title": "Highland local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "The Highland Council"
+  },
+  {
+   "id": "local.hinckley-and-bosworth.groby.2027-05-06",
+   "title": "Hinckley and Bosworth local election Groby",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -17674,22 +17364,58 @@
    "org": "Hinckley and Bosworth Borough Council"
   },
   {
-   "id": "local.horsham.billingshurst.2027-05-06",
-   "title": "Horsham local election Billingshurst",
+   "id": "local.horsham.2027-05-06",
+   "title": "Horsham local election",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "ballot",
+   "level": "organisation",
    "by": false,
    "org": "Horsham District Council"
   },
   {
-   "id": "local.horsham.southwater-south-shipley.2027-05-06",
-   "title": "Horsham local election Southwater South & Shipley",
+   "id": "local.horsham.2027-05-06",
+   "title": "Horsham local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Horsham District Council"
+  },
+  {
+   "id": "local.hyndburn.altham.2027-05-06",
+   "title": "Hyndburn local election Altham",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
-   "org": "Horsham District Council"
+   "org": "Hyndburn Borough Council"
+  },
+  {
+   "id": "local.hyndburn.barnfield.2027-05-06",
+   "title": "Hyndburn local election Barnfield",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Hyndburn Borough Council"
+  },
+  {
+   "id": "local.hyndburn.baxenden.2027-05-06",
+   "title": "Hyndburn local election Baxenden",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Hyndburn Borough Council"
+  },
+  {
+   "id": "local.hyndburn.rishton.2027-05-06",
+   "title": "Hyndburn local election Rishton",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Hyndburn Borough Council"
   },
   {
    "id": "local.inverclyde.2027-05-06",
@@ -17710,6 +17436,15 @@
    "org": "Ipswich Borough Council"
   },
   {
+   "id": "local.ipswich.2027-05-06",
+   "title": "Ipswich local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Ipswich Borough Council"
+  },
+  {
    "id": "local.isle-of-anglesey.2027-05-06",
    "title": "Isle of Anglesey local election",
    "date": "2027-05-06",
@@ -17717,6 +17452,33 @@
    "level": "organisation",
    "by": false,
    "org": "Isle of Anglesey County Council"
+  },
+  {
+   "id": "local.isle-of-anglesey.2027-05-06",
+   "title": "Isle of Anglesey local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Isle of Anglesey County Council"
+  },
+  {
+   "id": "local.kings-lynn-and-west-norfolk.methwold.2027-05-06",
+   "title": "King's Lynn and West Norfolk local election Methwold",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Borough Council of King's Lynn and West Norfolk"
+  },
+  {
+   "id": "local.kings-lynn-and-west-norfolk.walsoken-west-walton-walpole.2027-05-06",
+   "title": "King's Lynn and West Norfolk local election Walsoken, West Walton & Walpole",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Borough Council of King's Lynn and West Norfolk"
   },
   {
    "id": "local.kingston-upon-hull.2027-05-06",
@@ -17728,42 +17490,6 @@
    "org": "Hull City Council"
   },
   {
-   "id": "local.kingston-upon-hull.avenue.2027-05-06",
-   "title": "Kingston upon Hull local election Avenue",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Hull City Council"
-  },
-  {
-   "id": "local.kingston-upon-hull.avenue.2027-05-06",
-   "title": "Kingston upon Hull local election Avenue",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Hull City Council"
-  },
-  {
-   "id": "local.kingston-upon-hull.pickering.2027-05-06",
-   "title": "Kingston upon Hull local election Pickering",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Hull City Council"
-  },
-  {
-   "id": "local.kingston-upon-hull.pickering.2027-05-06",
-   "title": "Kingston upon Hull local election Pickering",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Hull City Council"
-  },
-  {
    "id": "local.kirklees.2027-05-06",
    "title": "Kirklees local election",
    "date": "2027-05-06",
@@ -17773,76 +17499,13 @@
    "org": "Kirklees Council"
   },
   {
-   "id": "local.kirklees.2027-05-06",
-   "title": "Kirklees local election",
+   "id": "local.lancaster.2027-05-06",
+   "title": "Lancaster local election",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "Kirklees Council"
-  },
-  {
-   "id": "local.kirklees.ashbrow.2027-05-06",
-   "title": "Kirklees local election Ashbrow",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Kirklees Council"
-  },
-  {
-   "id": "local.kirklees.ashbrow.2027-05-06",
-   "title": "Kirklees local election Ashbrow",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Kirklees Council"
-  },
-  {
-   "id": "local.kirklees.batley-east.2027-05-06",
-   "title": "Kirklees local election Batley East",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Kirklees Council"
-  },
-  {
-   "id": "local.kirklees.batley-east.2027-05-06",
-   "title": "Kirklees local election Batley East",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Kirklees Council"
-  },
-  {
-   "id": "local.kirklees.batley-west.2027-05-06",
-   "title": "Kirklees local election Batley West",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Kirklees Council"
-  },
-  {
-   "id": "local.kirklees.batley-west.2027-05-06",
-   "title": "Kirklees local election Batley West",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Kirklees Council"
-  },
-  {
-   "id": "local.knowsley.2027-05-06",
-   "title": "Knowsley local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Knowsley Metropolitan Borough Council"
+   "org": "Lancaster City Council"
   },
   {
    "id": "local.lancaster.2027-05-06",
@@ -17859,24 +17522,6 @@
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
-   "by": false,
-   "org": "Leeds City Council"
-  },
-  {
-   "id": "local.leeds.morley-north.2027-05-06",
-   "title": "Leeds local election Morley North",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Leeds City Council"
-  },
-  {
-   "id": "local.leeds.morley-south.2027-05-06",
-   "title": "Leeds local election Morley South",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
    "by": false,
    "org": "Leeds City Council"
   },
@@ -17899,94 +17544,13 @@
    "org": "Lewes District Council"
   },
   {
-   "id": "local.lewes.east-saltdean-telscombe-cliffs.2027-05-06",
-   "title": "Lewes local election East Saltdean & Telscombe Cliffs",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Lewes District Council"
-  },
-  {
-   "id": "local.lewes.newhaven-north.2027-05-06",
-   "title": "Lewes local election Newhaven North",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Lewes District Council"
-  },
-  {
-   "id": "local.lewes.peacehaven-east.2027-05-06",
-   "title": "Lewes local election Peacehaven East",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Lewes District Council"
-  },
-  {
-   "id": "local.lewes.seaford-central.2027-05-06",
-   "title": "Lewes local election Seaford Central",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Lewes District Council"
-  },
-  {
-   "id": "local.lewes.seaford-east.2027-05-06",
-   "title": "Lewes local election Seaford East",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Lewes District Council"
-  },
-  {
-   "id": "local.lewes.seaford-north.2027-05-06",
-   "title": "Lewes local election Seaford North",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Lewes District Council"
-  },
-  {
-   "id": "local.lewes.seaford-south.2027-05-06",
-   "title": "Lewes local election Seaford South",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Lewes District Council"
-  },
-  {
-   "id": "local.lichfield.2027-05-06",
-   "title": "Lichfield local election",
+   "id": "local.lewes.2027-05-06",
+   "title": "Lewes local election",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "Lichfield District Council"
-  },
-  {
-   "id": "local.lichfield.2027-05-06",
-   "title": "Lichfield local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Lichfield District Council"
-  },
-  {
-   "id": "local.lichfield.colton-the-ridwares.2027-05-06",
-   "title": "Lichfield local election Colton & the Ridwares",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Lichfield District Council"
+   "org": "Lewes District Council"
   },
   {
    "id": "local.lisburn-and-castlereagh.2027-05-06",
@@ -18016,17 +17580,53 @@
    "org": "Liverpool City Council"
   },
   {
-   "id": "local.luton.2027-05-06",
-   "title": "Luton local election",
+   "id": "local.liverpool.princes-park.2027-05-06",
+   "title": "Liverpool City Council Princes Park",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "organisation",
+   "level": "ballot",
    "by": false,
-   "org": "Luton Borough Council"
+   "org": "Liverpool City Council"
   },
   {
-   "id": "local.luton.beech-hill.2027-05-06",
-   "title": "Luton local election Beech Hill",
+   "id": "local.liverpool.sandfield-park.2027-05-06",
+   "title": "Liverpool City Council Sandfield Park",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Liverpool City Council"
+  },
+  {
+   "id": "local.liverpool.waterfront-north.2027-05-06",
+   "title": "Liverpool City Council Waterfront North",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Liverpool City Council"
+  },
+  {
+   "id": "local.liverpool.wavertree-garden-suburb.2027-05-06",
+   "title": "Liverpool City Council Wavertree Garden Suburb",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Liverpool City Council"
+  },
+  {
+   "id": "local.liverpool.wavertree-village.2027-05-06",
+   "title": "Liverpool City Council Wavertree Village",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Liverpool City Council"
+  },
+  {
+   "id": "local.luton.high-town.2027-05-06",
+   "title": "Luton local election High Town",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -18034,67 +17634,49 @@
    "org": "Luton Borough Council"
   },
   {
-   "id": "local.luton.bramingham.2027-05-06",
-   "title": "Luton local election Bramingham",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Luton Borough Council"
-  },
-  {
-   "id": "local.luton.central.2027-05-06",
-   "title": "Luton local election Central",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Luton Borough Council"
-  },
-  {
-   "id": "local.luton.challney.2027-05-06",
-   "title": "Luton local election Challney",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Luton Borough Council"
-  },
-  {
-   "id": "local.luton.leagrave.2027-05-06",
-   "title": "Luton local election Leagrave",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Luton Borough Council"
-  },
-  {
-   "id": "local.maldon.2027-05-06",
-   "title": "Maldon local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Maldon District Council"
-  },
-  {
-   "id": "local.maldon.2027-05-06",
-   "title": "Maldon local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Maldon District Council"
-  },
-  {
-   "id": "local.maldon.purleigh.2027-05-06",
-   "title": "Maldon local election Purleigh",
+   "id": "local.maldon.tollesbury.2027-05-06",
+   "title": "Maldon local election Tollesbury",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
    "org": "Maldon District Council"
+  },
+  {
+   "id": "local.maldon.tolleshunt-darcy.2027-05-06",
+   "title": "Maldon local election Tolleshunt D'arcy",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Maldon District Council"
+  },
+  {
+   "id": "local.malvern-hills.2027-05-06",
+   "title": "Malvern Hills local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Malvern Hills District Council"
+  },
+  {
+   "id": "local.malvern-hills.pickersleigh.2027-05-06",
+   "title": "Malvern Hills local election Pickersleigh",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Malvern Hills District Council"
+  },
+  {
+   "id": "local.malvern-hills.tenbury.2027-05-06",
+   "title": "Malvern Hills local election Tenbury",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Malvern Hills District Council"
   },
   {
    "id": "local.manchester.2027-05-06",
@@ -18106,20 +17688,11 @@
    "org": "Manchester City Council"
   },
   {
-   "id": "local.manchester.2027-05-06",
-   "title": "Manchester local election",
+   "id": "local.manchester.cheetham.2027-05-06",
+   "title": "Manchester local election Cheetham",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Manchester City Council"
-  },
-  {
-   "id": "local.manchester.2027-05-06",
-   "title": "Manchester local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
+   "level": "ballot",
    "by": false,
    "org": "Manchester City Council"
   },
@@ -18133,31 +17706,13 @@
    "org": "Mansfield District Council"
   },
   {
-   "id": "local.medway.2027-05-06",
-   "title": "Medway local election",
+   "id": "local.mansfield.bancroft.2027-05-06",
+   "title": "Mansfield District Council Bancroft",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "organisation",
+   "level": "ballot",
    "by": false,
-   "org": "Medway Council"
-  },
-  {
-   "id": "local.medway.2027-05-06",
-   "title": "Medway local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Medway Council"
-  },
-  {
-   "id": "local.medway.2027-05-06",
-   "title": "Medway local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Medway Council"
+   "org": "Mansfield District Council"
   },
   {
    "id": "local.melton.2027-05-06",
@@ -18185,6 +17740,15 @@
    "level": "organisation",
    "by": false,
    "org": "Melton Borough Council"
+  },
+  {
+   "id": "local.merthyr-tydfil.2027-05-06",
+   "title": "Merthyr Tydfil local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Merthyr Tydfil County Borough Council"
   },
   {
    "id": "local.mid-and-east-antrim.2027-05-06",
@@ -18196,20 +17760,11 @@
    "org": "Mid and East Antrim Borough Council"
   },
   {
-   "id": "local.mid-and-east-antrim.braid.2027-05-06",
-   "title": "Mid and East Antrim local election Braid",
+   "id": "local.mid-and-east-antrim.2027-05-06",
+   "title": "Mid and East Antrim local election",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Mid and East Antrim Borough Council"
-  },
-  {
-   "id": "local.mid-and-east-antrim.carrick-castle.2027-05-06",
-   "title": "Mid and East Antrim local election Carrick Castle",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
+   "level": "organisation",
    "by": false,
    "org": "Mid and East Antrim Borough Council"
   },
@@ -18223,53 +17778,44 @@
    "org": "Mid Devon District Council"
   },
   {
-   "id": "local.mid-devon.upper-yeo-taw.2027-05-06",
-   "title": "Mid Devon local election Upper Yeo & Taw",
+   "id": "local.mid-suffolk.2027-05-06",
+   "title": "Mid Suffolk local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Mid Suffolk District Council"
+  },
+  {
+   "id": "local.mid-suffolk.2027-05-06",
+   "title": "Mid Suffolk local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Mid Suffolk District Council"
+  },
+  {
+   "id": "local.mid-sussex.2027-05-06",
+   "title": "Mid Sussex local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Mid Sussex District Council"
+  },
+  {
+   "id": "local.mid-sussex.copthorne-worth.2027-05-06",
+   "title": "Mid Sussex local election Copthorne & Worth",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
-   "org": "Mid Devon District Council"
-  },
-  {
-   "id": "local.mid-suffolk.2027-05-06",
-   "title": "Mid Suffolk local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Mid Suffolk District Council"
-  },
-  {
-   "id": "local.mid-suffolk.2027-05-06",
-   "title": "Mid Suffolk local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Mid Suffolk District Council"
-  },
-  {
-   "id": "local.mid-sussex.2027-05-06",
-   "title": "Mid Sussex local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
    "org": "Mid Sussex District Council"
   },
   {
-   "id": "local.mid-sussex.2027-05-06",
-   "title": "Mid Sussex local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Mid Sussex District Council"
-  },
-  {
-   "id": "local.mid-sussex.burgess-hill-dunstall.2027-05-06",
-   "title": "Mid Sussex local election Burgess Hill Dunstall",
+   "id": "local.mid-sussex.cuckfield-bolney-ansty.2027-05-06",
+   "title": "Mid Sussex local election Cuckfield, Bolney & Ansty",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -18286,13 +17832,40 @@
    "org": "Mid Ulster District Council"
   },
   {
-   "id": "local.midlothian.2027-05-06",
-   "title": "Midlothian local election",
+   "id": "local.middlesbrough.2027-05-06",
+   "title": "Middlesbrough Borough Council",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "The Midlothian Council"
+   "org": "Middlesbrough Borough Council"
+  },
+  {
+   "id": "local.middlesbrough.acklam-east-tollesby.2027-05-06",
+   "title": "Middlesbrough Borough Council Acklam East & Tollesby",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Middlesbrough Borough Council"
+  },
+  {
+   "id": "local.middlesbrough.hemlington.2027-05-06",
+   "title": "Middlesbrough Borough Council Hemlington",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Middlesbrough Borough Council"
+  },
+  {
+   "id": "local.middlesbrough.linthorpe-west.2027-05-06",
+   "title": "Middlesbrough Borough Council Linthorpe West",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Middlesbrough Borough Council"
   },
   {
    "id": "local.milton-keynes.2027-05-06",
@@ -18304,8 +17877,17 @@
    "org": "Milton Keynes Council"
   },
   {
-   "id": "local.milton-keynes.bletchley-park-fenny-stratford.2027-05-06",
-   "title": "Milton Keynes local election Bletchley Park & Fenny Stratford",
+   "id": "local.milton-keynes.2027-05-06",
+   "title": "Milton Keynes local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Milton Keynes Council"
+  },
+  {
+   "id": "local.milton-keynes.furzton.2027-05-06",
+   "title": "Milton Keynes local election Furzton",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -18313,67 +17895,22 @@
    "org": "Milton Keynes Council"
   },
   {
-   "id": "local.milton-keynes.bletchley-park-fenny-stratford.2027-05-06",
-   "title": "Milton Keynes local election Bletchley Park & Fenny Stratford",
+   "id": "local.monmouthshire.2027-05-06",
+   "title": "Monmouthshire local election",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "ballot",
+   "level": "organisation",
    "by": false,
-   "org": "Milton Keynes Council"
+   "org": "Monmouthshire County Council"
   },
   {
-   "id": "local.milton-keynes.bletchley-south.2027-05-06",
-   "title": "Milton Keynes local election Bletchley South",
+   "id": "local.moray.2027-05-06",
+   "title": "Moray local election",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "ballot",
+   "level": "organisation",
    "by": false,
-   "org": "Milton Keynes Council"
-  },
-  {
-   "id": "local.milton-keynes.bletchley-south.2027-05-06",
-   "title": "Milton Keynes local election Bletchley South",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Milton Keynes Council"
-  },
-  {
-   "id": "local.milton-keynes.bletchley-west.2027-05-06",
-   "title": "Milton Keynes local election Bletchley West",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Milton Keynes Council"
-  },
-  {
-   "id": "local.milton-keynes.bletchley-west.2027-05-06",
-   "title": "Milton Keynes local election Bletchley West",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Milton Keynes Council"
-  },
-  {
-   "id": "local.milton-keynes.wolverton.2027-05-06",
-   "title": "Milton Keynes local election Wolverton",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Milton Keynes Council"
-  },
-  {
-   "id": "local.milton-keynes.wolverton.2027-05-06",
-   "title": "Milton Keynes local election Wolverton",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "Milton Keynes Council"
+   "org": "The Moray Council"
   },
   {
    "id": "local.moray.2027-05-06",
@@ -18394,6 +17931,24 @@
    "org": "Comhairle nan Eilean Siar"
   },
   {
+   "id": "local.na-h-eileanan-an-iar.2027-05-06",
+   "title": "Na h-Eileanan an Iar local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Comhairle nan Eilean Siar"
+  },
+  {
+   "id": "local.na-h-eileanan-an-iar.sgir-uige-agus-carlabhagh.2027-05-06",
+   "title": "Na h-Eileanan an Iar local election Sgìr' Ùige agus Càrlabhagh",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Comhairle nan Eilean Siar"
+  },
+  {
    "id": "local.neath-port-talbot.2027-05-06",
    "title": "Neath Port Talbot local election",
    "date": "2027-05-06",
@@ -18403,8 +17958,35 @@
    "org": "Neath Port Talbot County Borough Council"
   },
   {
-   "id": "local.new-forest.bransgore-burley-sopley-ringwood-east.2027-05-06",
-   "title": "New Forest local election Bransgore, Burley, Sopley & Ringwood East",
+   "id": "local.neath-port-talbot.2027-05-06",
+   "title": "Neath Port Talbot local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Neath Port Talbot County Borough Council"
+  },
+  {
+   "id": "local.new-forest.2027-05-06",
+   "title": "New Forest local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "New Forest District Council"
+  },
+  {
+   "id": "local.new-forest.2027-05-06",
+   "title": "New Forest local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "New Forest District Council"
+  },
+  {
+   "id": "local.new-forest.brockenhurst-denny-lodge.2027-05-06",
+   "title": "New Forest local election Brockenhurst & Denny Lodge",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -18412,26 +17994,26 @@
    "org": "New Forest District Council"
   },
   {
-   "id": "local.new-forest.dibden-dibden-purlieu.2027-05-06",
-   "title": "New Forest local election Dibden & Dibden Purlieu",
+   "id": "local.newark-and-sherwood.2027-05-06",
+   "title": "Newark and Sherwood local election",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "ballot",
+   "level": "organisation",
    "by": false,
-   "org": "New Forest District Council"
+   "org": "Newark and Sherwood District Council"
   },
   {
-   "id": "local.new-forest.fawley-blackfield-calshot-langley.2027-05-06",
-   "title": "New Forest local election Fawley, Blackfield, Calshot & Langley",
+   "id": "local.newark-and-sherwood.2027-05-06",
+   "title": "Newark and Sherwood local election",
    "date": "2027-05-06",
    "type": "Local elections",
-   "level": "ballot",
+   "level": "organisation",
    "by": false,
-   "org": "New Forest District Council"
+   "org": "Newark and Sherwood District Council"
   },
   {
-   "id": "local.newark-and-sherwood.ollerton.2027-05-06",
-   "title": "Newark and Sherwood local election Ollerton",
+   "id": "local.newark-and-sherwood.castle.2027-05-06",
+   "title": "Newark and Sherwood local election Castle",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -18439,8 +18021,8 @@
    "org": "Newark and Sherwood District Council"
   },
   {
-   "id": "local.newark-and-sherwood.trent.2027-05-06",
-   "title": "Newark and Sherwood local election Trent",
+   "id": "local.newark-and-sherwood.devon.2027-05-06",
+   "title": "Newark and Sherwood local election Devon",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -18448,49 +18030,76 @@
    "org": "Newark and Sherwood District Council"
   },
   {
-   "id": "local.newcastle-upon-tyne.2027-05-06",
-   "title": "Newcastle upon Tyne local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Newcastle City Council"
-  },
-  {
-   "id": "local.newcastle-upon-tyne.2027-05-06",
-   "title": "Newcastle upon Tyne local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Newcastle City Council"
-  },
-  {
-   "id": "local.newry-mourne-and-down.2027-05-06",
-   "title": "Newry, Mourne and Down  local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Newry, Mourne and Down District Council"
-  },
-  {
-   "id": "local.newry-mourne-and-down.2027-05-06",
-   "title": "Newry, Mourne and Down  local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "Newry, Mourne and Down District Council"
-  },
-  {
-   "id": "local.newry-mourne-and-down.downpatrick.2027-05-06",
-   "title": "Newry, Mourne and Down  local election Downpatrick",
+   "id": "local.newark-and-sherwood.dover-beck.2027-05-06",
+   "title": "Newark and Sherwood local election Dover Beck",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
-   "org": "Newry, Mourne and Down District Council"
+   "org": "Newark and Sherwood District Council"
+  },
+  {
+   "id": "local.newark-and-sherwood.sutton-on-trent.2027-05-06",
+   "title": "Newark and Sherwood local election Sutton-on-Trent",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Newark and Sherwood District Council"
+  },
+  {
+   "id": "local.newcastle-upon-tyne.ouseburn.2027-05-06",
+   "title": "Newcastle upon Tyne local election Ouseburn",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Newcastle City Council"
+  },
+  {
+   "id": "local.newcastle-upon-tyne.parklands-north-gosforth.2027-05-06",
+   "title": "Newcastle upon Tyne local election Parklands & North Gosforth",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Newcastle City Council"
+  },
+  {
+   "id": "local.newcastle-upon-tyne.throckley-walbottle-newburn.2027-05-06",
+   "title": "Newcastle upon Tyne local election Throckley, Walbottle & Newburn",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Newcastle City Council"
+  },
+  {
+   "id": "local.newcastle-upon-tyne.walker.2027-05-06",
+   "title": "Newcastle upon Tyne local election Walker",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Newcastle City Council"
+  },
+  {
+   "id": "local.newcastle-upon-tyne.west-fenham.2027-05-06",
+   "title": "Newcastle upon Tyne local election West Fenham",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Newcastle City Council"
+  },
+  {
+   "id": "local.newport.2027-05-06",
+   "title": "Newport local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Newport City Council"
   },
   {
    "id": "local.north-ayrshire.2027-05-06",
@@ -18502,6 +18111,51 @@
    "org": "The North Ayrshire Council"
   },
   {
+   "id": "local.north-ayrshire.2027-05-06",
+   "title": "North Ayrshire local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "The North Ayrshire Council"
+  },
+  {
+   "id": "local.north-devon.2027-05-06",
+   "title": "North Devon local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "North Devon District Council"
+  },
+  {
+   "id": "local.north-devon.2027-05-06",
+   "title": "North Devon local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "North Devon District Council"
+  },
+  {
+   "id": "local.north-devon.bishops-nympton.2027-05-06",
+   "title": "North Devon local election Bishop's Nympton",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "North Devon District Council"
+  },
+  {
+   "id": "local.north-devon.combe-martin.2027-05-06",
+   "title": "North Devon local election Combe Martin",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "North Devon District Council"
+  },
+  {
    "id": "local.north-east-derbyshire.2027-05-06",
    "title": "North East Derbyshire local election",
    "date": "2027-05-06",
@@ -18511,8 +18165,17 @@
    "org": "North East Derbyshire District Council"
   },
   {
-   "id": "local.north-east-derbyshire.brampton-walton.2027-05-06",
-   "title": "North East Derbyshire local election Brampton & Walton",
+   "id": "local.north-east-derbyshire.2027-05-06",
+   "title": "North East Derbyshire local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "North East Derbyshire District Council"
+  },
+  {
+   "id": "local.north-east-derbyshire.ashover.2027-05-06",
+   "title": "North East Derbyshire local election Ashover",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
@@ -18520,238 +18183,13 @@
    "org": "North East Derbyshire District Council"
   },
   {
-   "id": "local.north-east-derbyshire.clay-cross-north.2027-05-06",
-   "title": "North East Derbyshire local election Clay Cross North",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North East Derbyshire District Council"
-  },
-  {
-   "id": "local.north-east-lincolnshire.croft-baker.2027-05-06",
-   "title": "North East Lincolnshire local election Croft Baker",
+   "id": "local.north-east-lincolnshire.south.2027-05-06",
+   "title": "North East Lincolnshire local election South",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
    "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.north-east-lincolnshire.croft-baker.2027-05-06",
-   "title": "North East Lincolnshire local election Croft Baker",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.north-east-lincolnshire.east-marsh.2027-05-06",
-   "title": "North East Lincolnshire local election East Marsh",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.north-east-lincolnshire.east-marsh.2027-05-06",
-   "title": "North East Lincolnshire local election East Marsh",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.north-east-lincolnshire.freshney.2027-05-06",
-   "title": "North East Lincolnshire local election Freshney",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.north-east-lincolnshire.freshney.2027-05-06",
-   "title": "North East Lincolnshire local election Freshney",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.north-east-lincolnshire.haverstoe.2027-05-06",
-   "title": "North East Lincolnshire local election Haverstoe",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.north-east-lincolnshire.haverstoe.2027-05-06",
-   "title": "North East Lincolnshire local election Haverstoe",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.north-east-lincolnshire.heneage.2027-05-06",
-   "title": "North East Lincolnshire local election Heneage",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.north-east-lincolnshire.heneage.2027-05-06",
-   "title": "North East Lincolnshire local election Heneage",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.north-east-lincolnshire.humberston-and-new-waltham.2027-05-06",
-   "title": "North East Lincolnshire local election Humberston and New Waltham",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.north-east-lincolnshire.humberston-and-new-waltham.2027-05-06",
-   "title": "North East Lincolnshire local election Humberston and New Waltham",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.north-east-lincolnshire.immingham.2027-05-06",
-   "title": "North East Lincolnshire local election Immingham",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.north-east-lincolnshire.immingham.2027-05-06",
-   "title": "North East Lincolnshire local election Immingham",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.north-east-lincolnshire.park.2027-05-06",
-   "title": "North East Lincolnshire local election Park",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.north-east-lincolnshire.park.2027-05-06",
-   "title": "North East Lincolnshire local election Park",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.north-east-lincolnshire.scartho.2027-05-06",
-   "title": "North East Lincolnshire local election Scartho",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.north-east-lincolnshire.scartho.2027-05-06",
-   "title": "North East Lincolnshire local election Scartho",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.north-east-lincolnshire.sidney-sussex.2027-05-06",
-   "title": "North East Lincolnshire local election Sidney Sussex",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.north-east-lincolnshire.sidney-sussex.2027-05-06",
-   "title": "North East Lincolnshire local election Sidney Sussex",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North East Lincolnshire Council"
-  },
-  {
-   "id": "local.north-kesteven.2027-05-06",
-   "title": "North Kesteven local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "North Kesteven District Council"
-  },
-  {
-   "id": "local.north-kesteven.bassingham-rural.2027-05-06",
-   "title": "North Kesteven local election Bassingham Rural",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North Kesteven District Council"
-  },
-  {
-   "id": "local.north-kesteven.sleaford-navigation.2027-05-06",
-   "title": "North Kesteven local election Sleaford Navigation",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North Kesteven District Council"
-  },
-  {
-   "id": "local.north-lanarkshire.2027-05-06",
-   "title": "North Lanarkshire local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "The North Lanarkshire Council"
-  },
-  {
-   "id": "local.north-lanarkshire.2027-05-06",
-   "title": "North Lanarkshire local election",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "organisation",
-   "by": false,
-   "org": "The North Lanarkshire Council"
   },
   {
    "id": "local.north-lincolnshire.2027-05-06",
@@ -18772,83 +18210,650 @@
    "org": "North Lincolnshire Council"
   },
   {
-   "id": "local.north-lincolnshire.ashby-lakeside.2027-05-06",
-   "title": "North Lincolnshire local election Ashby Lakeside",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North Lincolnshire Council"
-  },
-  {
-   "id": "local.north-lincolnshire.axholme-north.2027-05-06",
-   "title": "North Lincolnshire local election Axholme North",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North Lincolnshire Council"
-  },
-  {
-   "id": "local.north-lincolnshire.axholme-south.2027-05-06",
-   "title": "North Lincolnshire local election Axholme South",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North Lincolnshire Council"
-  },
-  {
-   "id": "local.north-lincolnshire.burringham-gunness.2027-05-06",
-   "title": "North Lincolnshire local election Burringham & Gunness",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North Lincolnshire Council"
-  },
-  {
-   "id": "local.north-lincolnshire.ridge.2027-05-06",
-   "title": "North Lincolnshire local election Ridge",
-   "date": "2027-05-06",
-   "type": "Local elections",
-   "level": "ballot",
-   "by": false,
-   "org": "North Lincolnshire Council"
-  },
-  {
-   "id": "local.north-norfolk.2027-05-06",
-   "title": "North Norfolk local election",
+   "id": "local.north-tyneside.2027-05-06",
+   "title": "North Tyneside Council",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "organisation",
    "by": false,
-   "org": "North Norfolk District Council"
+   "org": "North Tyneside Council"
   },
   {
-   "id": "local.north-norfolk.bacton.2027-05-06",
-   "title": "North Norfolk local election Bacton",
+   "id": "local.north-tyneside.backworth-holystone.2027-05-06",
+   "title": "North Tyneside Council Backworth & Holystone",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
-   "org": "North Norfolk District Council"
+   "org": "North Tyneside Council"
   },
   {
-   "id": "local.north-norfolk.briston.2027-05-06",
-   "title": "North Norfolk local election Briston",
+   "id": "local.north-tyneside.battle-hill.2027-05-06",
+   "title": "North Tyneside Council Battle Hill",
    "date": "2027-05-06",
    "type": "Local elections",
    "level": "ballot",
    "by": false,
-   "org": "North Norfolk District Council"
+   "org": "North Tyneside Council"
+  },
+  {
+   "id": "local.north-tyneside.camperdown.2027-05-06",
+   "title": "North Tyneside Council Camperdown",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "North Tyneside Council"
+  },
+  {
+   "id": "local.north-tyneside.chirton-percy-main.2027-05-06",
+   "title": "North Tyneside Council Chirton & Percy Main",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "North Tyneside Council"
+  },
+  {
+   "id": "local.north-tyneside.new-york-murton.2027-05-06",
+   "title": "North Tyneside Council New York & Murton",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "North Tyneside Council"
+  },
+  {
+   "id": "local.north-tyneside.whitley-bay-north.2027-05-06",
+   "title": "North Tyneside Council Whitley Bay North",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "North Tyneside Council"
+  },
+  {
+   "id": "local.north-west-leicestershire.ellistown-battleflat.2027-05-06",
+   "title": "North West Leicestershire local election Ellistown & Battleflat",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "North West Leicestershire District Council"
+  },
+  {
+   "id": "local.north-west-leicestershire.ibstock-west.2027-05-06",
+   "title": "North West Leicestershire local election Ibstock West",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "North West Leicestershire District Council"
+  },
+  {
+   "id": "local.north-west-leicestershire.snibston-south.2027-05-06",
+   "title": "North West Leicestershire local election Snibston South",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "North West Leicestershire District Council"
+  },
+  {
+   "id": "local.north-west-leicestershire.thornborough.2027-05-06",
+   "title": "North West Leicestershire local election Thornborough",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "North West Leicestershire District Council"
+  },
+  {
+   "id": "local.north-yorkshire.2027-05-06",
+   "title": "North Yorkshire local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "North Yorkshire Council"
+  },
+  {
+   "id": "local.north-yorkshire.northallerton-south.2027-05-06",
+   "title": "North Yorkshire local election Northallerton South",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "North Yorkshire Council"
+  },
+  {
+   "id": "local.north-yorkshire.richmond.2027-05-06",
+   "title": "North Yorkshire local election Richmond",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "North Yorkshire Council"
+  },
+  {
+   "id": "local.norwich.2027-05-06",
+   "title": "Norwich local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Norwich City Council"
+  },
+  {
+   "id": "local.nottingham.2027-05-06",
+   "title": "Nottingham local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Nottingham City Council"
+  },
+  {
+   "id": "local.oadby-and-wigston.2027-05-06",
+   "title": "Oadby and Wigston local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Oadby and Wigston Borough Council"
+  },
+  {
+   "id": "local.orkney-islands.2027-05-06",
+   "title": "Orkney Islands local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Orkney Islands Council"
+  },
+  {
+   "id": "local.pembrokeshire.2027-05-06",
+   "title": "Pembrokeshire local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Pembrokeshire County Council"
+  },
+  {
+   "id": "local.pembrokeshire.2027-05-06",
+   "title": "Pembrokeshire local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Pembrokeshire County Council"
+  },
+  {
+   "id": "local.pendle.2027-05-06",
+   "title": "Pendle local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Pendle Borough Council"
+  },
+  {
+   "id": "local.pendle.2027-05-06",
+   "title": "Pendle local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Pendle Borough Council"
+  },
+  {
+   "id": "local.pendle.2027-05-06",
+   "title": "Pendle local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Pendle Borough Council"
+  },
+  {
+   "id": "local.pendle.barrowford-pendleside.2027-05-06",
+   "title": "Pendle local election Barrowford & Pendleside",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Pendle Borough Council"
+  },
+  {
+   "id": "local.pendle.boulsworth-foulridge.2027-05-06",
+   "title": "Pendle local election Boulsworth & Foulridge",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Pendle Borough Council"
+  },
+  {
+   "id": "local.pendle.brierfield-west-reedley.2027-05-06",
+   "title": "Pendle local election Brierfield West & Reedley",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Pendle Borough Council"
+  },
+  {
+   "id": "local.pendle.earby-coates.2027-05-06",
+   "title": "Pendle local election Earby & Coates",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Pendle Borough Council"
+  },
+  {
+   "id": "local.pendle.marsden-southfield.2027-05-06",
+   "title": "Pendle local election Marsden & Southfield",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Pendle Borough Council"
+  },
+  {
+   "id": "local.pendle.vivary-bridge.2027-05-06",
+   "title": "Pendle local election Vivary Bridge",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Pendle Borough Council"
+  },
+  {
+   "id": "local.peterborough.2027-05-06",
+   "title": "Peterborough local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Peterborough City Council"
+  },
+  {
+   "id": "local.plymouth.2027-05-06",
+   "title": "Plymouth local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Plymouth City Council"
+  },
+  {
+   "id": "local.plymouth.drake.2027-05-06",
+   "title": "Plymouth local election Drake",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Plymouth City Council"
+  },
+  {
+   "id": "local.powys.2027-05-06",
+   "title": "Powys local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Powys County Council"
+  },
+  {
+   "id": "local.preston.2027-05-06",
+   "title": "Preston local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Preston City Council"
+  },
+  {
+   "id": "local.preston.2027-05-06",
+   "title": "Preston local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Preston City Council"
+  },
+  {
+   "id": "local.reading.2027-05-06",
+   "title": "Reading local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Reading Borough Council"
+  },
+  {
+   "id": "local.redcar-and-cleveland.2027-05-06",
+   "title": "Redcar and Cleveland local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Redcar and Cleveland Borough Council"
+  },
+  {
+   "id": "local.redcar-and-cleveland.belmont.2027-05-06",
+   "title": "Redcar and Cleveland local election Belmont",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Redcar and Cleveland Borough Council"
+  },
+  {
+   "id": "local.redditch.2027-05-06",
+   "title": "Redditch local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Redditch Borough Council"
+  },
+  {
+   "id": "local.redditch.2027-05-06",
+   "title": "Redditch local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Redditch Borough Council"
+  },
+  {
+   "id": "local.rhondda-cynon-taf.2027-05-06",
+   "title": "Rhondda Cynon Taf local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Rhondda Cynon Taf County Borough Council"
+  },
+  {
+   "id": "local.ribble-valley.2027-05-06",
+   "title": "Ribble Valley local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Ribble Valley Borough Council"
+  },
+  {
+   "id": "local.rochdale.2027-05-06",
+   "title": "Rochdale local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Rochdale Metropolitan Borough Council"
+  },
+  {
+   "id": "local.rochdale.north-middleton.2027-05-06",
+   "title": "Rochdale local election North Middleton",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Rochdale Metropolitan Borough Council"
+  },
+  {
+   "id": "local.rochdale.smallbridge-firgrove.2027-05-06",
+   "title": "Rochdale local election Smallbridge & Firgrove",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Rochdale Metropolitan Borough Council"
+  },
+  {
+   "id": "local.rochford.2027-05-06",
+   "title": "Rochford local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Rochford District Council"
+  },
+  {
+   "id": "local.rother.2027-05-06",
+   "title": "Rother local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Rother District Council"
+  },
+  {
+   "id": "local.rother.bexhill-st-marks.2027-05-06",
+   "title": "Rother local election Bexhill St Marks",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Rother District Council"
+  },
+  {
+   "id": "local.rother.brede-udimore.2027-05-06",
+   "title": "Rother local election Brede & Udimore",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Rother District Council"
+  },
+  {
+   "id": "local.rother.burwash-the-weald.2027-05-06",
+   "title": "Rother local election Burwash & the Weald",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Rother District Council"
+  },
+  {
+   "id": "local.rother.catsfield-crowhurst.2027-05-06",
+   "title": "Rother local election Catsfield & Crowhurst",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Rother District Council"
+  },
+  {
+   "id": "local.rother.eastern-rother.2027-05-06",
+   "title": "Rother local election Eastern Rother",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Rother District Council"
+  },
+  {
+   "id": "local.rugby.2027-05-06",
+   "title": "Rugby local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Rugby Borough Council"
+  },
+  {
+   "id": "local.rugby.coton-and-boughton.2027-05-06",
+   "title": "Rugby local election Coton and Boughton",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Rugby Borough Council"
+  },
+  {
+   "id": "local.rugby.leam-valley.2027-05-06",
+   "title": "Rugby local election Leam Valley",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Rugby Borough Council"
+  },
+  {
+   "id": "local.rugby.new-bilton.2027-05-06",
+   "title": "Rugby local election New Bilton",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Rugby Borough Council"
+  },
+  {
+   "id": "local.rugby.paddox.2027-05-06",
+   "title": "Rugby local election Paddox",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Rugby Borough Council"
+  },
+  {
+   "id": "local.rugby.revel-and-binley-woods.2027-05-06",
+   "title": "Rugby local election Revel and Binley Woods",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Rugby Borough Council"
+  },
+  {
+   "id": "local.rugby.rokeby-and-overslade.2027-05-06",
+   "title": "Rugby local election Rokeby and Overslade",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Rugby Borough Council"
+  },
+  {
+   "id": "local.rugby.wolston-and-the-lawfords.2027-05-06",
+   "title": "Rugby local election Wolston and the Lawfords",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Rugby Borough Council"
+  },
+  {
+   "id": "local.rushmoor.2027-05-06",
+   "title": "Rushmoor local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Rushmoor Borough Council"
+  },
+  {
+   "id": "local.rutland.2027-05-06",
+   "title": "Rutland local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Rutland County Council"
+  },
+  {
+   "id": "local.sandwell.2027-05-06",
+   "title": "Sandwell local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Sandwell Metropolitan Borough Council"
+  },
+  {
+   "id": "local.sandwell.st-pauls.2027-05-06",
+   "title": "Sandwell local election St Pauls",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Sandwell Metropolitan Borough Council"
+  },
+  {
+   "id": "local.sandwell.tipton-green.2027-05-06",
+   "title": "Sandwell local election Tipton Green",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Sandwell Metropolitan Borough Council"
+  },
+  {
+   "id": "local.scottish-borders.2027-05-06",
+   "title": "Scottish Borders local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "The Scottish Borders Council"
+  },
+  {
+   "id": "local.scottish-borders.2027-05-06",
+   "title": "Scottish Borders local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "The Scottish Borders Council"
+  },
+  {
+   "id": "local.sefton.ainsdale.2027-05-06",
+   "title": "Sefton local election Ainsdale",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Sefton Metropolitan Borough Council"
+  },
+  {
+   "id": "local.sevenoaks.2027-05-06",
+   "title": "Sevenoaks local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Sevenoaks District Council"
+  },
+  {
+   "id": "local.sevenoaks.2027-05-06",
+   "title": "Sevenoaks local election",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "organisation",
+   "by": false,
+   "org": "Sevenoaks District Council"
+  },
+  {
+   "id": "local.sevenoaks.sevenoaks-town-and-st-johns.2027-05-06",
+   "title": "Sevenoaks local election Sevenoaks Town and St John's",
+   "date": "2027-05-06",
+   "type": "Local elections",
+   "level": "ballot",
+   "by": false,
+   "org": "Sevenoaks District Council"
   }
  ],
  "petitions": [
   {
    "id": 769762,
    "title": "Do not extend the BBC licence fee to streaming services",
-   "signatures": 1197653,
+   "signatures": 1198355,
    "created": "2026-05-12T19:23:10.205Z",
    "responded": true,
    "debate": true,
@@ -18857,7 +18862,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 182259,
+   "signatures": 182269,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": false,
    "debate": true,
@@ -18866,7 +18871,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 128452,
+   "signatures": 128464,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -18875,7 +18880,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 117216,
+   "signatures": 117223,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -18884,7 +18889,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 108153,
+   "signatures": 108161,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -18893,7 +18898,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 98531,
+   "signatures": 98551,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": false,
@@ -18902,7 +18907,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 90212,
+   "signatures": 90230,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -18911,7 +18916,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 86092,
+   "signatures": 86166,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -18920,7 +18925,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 70140,
+   "signatures": 70297,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": false,
@@ -18929,7 +18934,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 65937,
+   "signatures": 65945,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -18938,7 +18943,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 58389,
+   "signatures": 58504,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
@@ -18947,7 +18952,7 @@
   {
    "id": 769616,
    "title": "Provide lifelong vet care and financial support for retired service animals",
-   "signatures": 56812,
+   "signatures": 56827,
    "created": "2026-05-11T16:52:32.448Z",
    "responded": true,
    "debate": false,
