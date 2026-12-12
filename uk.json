@@ -1,7 +1,79 @@
 {
- "updated": "2026-12-11T22:26:10.119895+00:00",
- "since": "2026-11-11",
+ "updated": "2026-12-12T21:03:44.578671+00:00",
+ "since": "2026-11-12",
  "whitehall": [
+  {
+   "title": "Georgia travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/georgia",
+   "published": "2026-12-12T17:18:00Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Veterans of the LGBT Ban: non-financial restorative measures",
+   "url": "https://www.gov.uk/government/publications/lgbt-veterans-apply-for-restorative-measures",
+   "published": "2026-12-12T11:59:01Z",
+   "kind": "guidance",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Pre-1967 LGBT veterans: restorative measures",
+   "url": "https://www.gov.uk/government/publications/pre-1967-lgbt-veterans-apply-for-restorative-measures",
+   "published": "2026-12-12T11:59:01Z",
+   "kind": "guidance",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Veterans of the LGBT Ban: Financial Recognition Scheme",
+   "url": "https://www.gov.uk/government/publications/veterans-of-the-lgbt-ban-financial-recognition-scheme",
+   "published": "2026-12-12T11:59:01Z",
+   "kind": "guidance",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Serbia travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/serbia",
+   "published": "2026-12-12T09:46:47Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Serbia"
+   ]
+  },
   {
    "title": "The United Kingdom will continue working with Syria and international partners to help secure a stable, prosperous and peaceful future for all Syrians: UK statement at the UN Security Council",
    "url": "https://www.gov.uk/government/speeches/the-united-kingdom-will-continue-working-with-syria-and-international-partners-to-help-secure-a-stable-prosperous-and-peaceful-future-for-all-syrians-",
@@ -2171,36 +2243,6 @@
    ]
   },
   {
-   "title": "Global Mine Action Programme 4 (GMAP4)",
-   "url": "https://www.gov.uk/international-development-funding/global-mine-action-programme-4-gmap4",
-   "published": "2026-12-09T07:54:18Z",
-   "kind": "international_development_fund",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Mental health support for British nationals in the Maldives",
-   "url": "https://www.gov.uk/guidance/mental-health-support-for-british-nationals-in-the-maldives",
-   "published": "2026-12-09T07:27:16Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
    "title": "UK's steel trade measure from 1 July 2026",
    "url": "https://www.gov.uk/government/publications/uks-steel-trade-measure-from-1-july-2026",
    "published": "2026-12-08T18:00:02Z",
@@ -2400,56 +2442,6 @@
     "global"
    ],
    "countries": []
-  },
-  {
-   "title": "Notice of proposed amendments (NPA) reference table",
-   "url": "https://www.gov.uk/government/publications/notice-of-proposed-amendments-npa-reference-table",
-   "published": "2026-12-08T15:24:38Z",
-   "kind": "regulation",
-   "orgs": [
-    "MOD",
-    "MAA"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Notice of proposed amendments (NPA) comment response sheets",
-   "url": "https://www.gov.uk/government/publications/notice-of-proposed-amendments-npa-comment-response-sheets",
-   "published": "2026-12-08T15:23:47Z",
-   "kind": "regulation",
-   "orgs": [
-    "MOD",
-    "MAA"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Reference Document for The Customs Tariff (Establishment) (EU Exit) Regulations 2020",
-   "url": "https://www.gov.uk/government/publications/reference-document-for-the-customs-tariff-establishment-eu-exit-regulations-2020",
-   "published": "2026-12-08T14:54:34Z",
-   "kind": "statutory_guidance",
-   "orgs": [
-    "HMRC",
-    "HMT"
-   ],
-   "themes": [
-    "trade"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom",
-    "European Union"
-   ]
   }
  ],
  "laws": [
@@ -2604,64 +2596,71 @@
  "attention": [
   {
    "country": "United States",
-   "news_7d": 466,
-   "contributions": 148,
+   "news_7d": 436,
+   "contributions": 143,
    "debates": 1,
    "statements": 2
   },
   {
    "country": "Israel",
-   "news_7d": 245,
-   "contributions": 73,
+   "news_7d": 255,
+   "contributions": 70,
    "debates": 0,
    "statements": 0
   },
   {
-   "country": "Russia",
-   "news_7d": 224,
-   "contributions": 120,
-   "debates": 1,
-   "statements": 0
-  },
-  {
    "country": "Ukraine",
-   "news_7d": 217,
-   "contributions": 190,
-   "debates": 3,
+   "news_7d": 228,
+   "contributions": 175,
+   "debates": 2,
    "statements": 2
   },
   {
+   "country": "Russia",
+   "news_7d": 224,
+   "contributions": 114,
+   "debates": 0,
+   "statements": 0
+  },
+  {
    "country": "Iran",
-   "news_7d": 174,
-   "contributions": 92,
+   "news_7d": 156,
+   "contributions": 87,
    "debates": 1,
+   "statements": 2
+  },
+  {
+   "country": "China",
+   "news_7d": 142,
+   "contributions": 132,
+   "debates": 4,
    "statements": 2
   },
   {
    "country": "France",
-   "news_7d": 148,
+   "news_7d": 139,
    "contributions": 94,
    "debates": 0,
    "statements": 2
   },
   {
-   "country": "China",
-   "news_7d": 141,
-   "contributions": 135,
-   "debates": 4,
-   "statements": 2
-  },
-  {
    "country": "Palestine",
-   "news_7d": 108,
-   "contributions": 90,
+   "news_7d": 112,
+   "contributions": 86,
    "debates": 2,
    "statements": 1
   },
   {
    "country": "Nigeria",
-   "news_7d": 81,
-   "contributions": 13,
+   "news_7d": 71,
+   "contributions": 11,
+   "debates": 0,
+   "statements": 0
+  },
+  {
+   "country": "India",
+   "news_7d": 64,
+   "contributions": 41,
    "debates": 0,
    "statements": 0
   },
@@ -2673,16 +2672,9 @@
    "statements": 1
   },
   {
-   "country": "India",
-   "news_7d": 57,
-   "contributions": 43,
-   "debates": 0,
-   "statements": 0
-  },
-  {
-   "country": "Saudi Arabia",
+   "country": "Germany",
    "news_7d": 56,
-   "contributions": 11,
+   "contributions": 67,
    "debates": 0,
    "statements": 1
   }
@@ -2697,13 +2689,13 @@
   {
    "term": "sanctions",
    "theme": "sanctions",
-   "contributions": 135,
+   "contributions": 133,
    "debates": 3
   },
   {
    "term": "energy security",
    "theme": "energy",
-   "contributions": 159,
+   "contributions": 131,
    "debates": 1
   },
   {
@@ -2715,7 +2707,7 @@
   {
    "term": "critical minerals",
    "theme": "trade",
-   "contributions": 28,
+   "contributions": 27,
    "debates": 1
   },
   {

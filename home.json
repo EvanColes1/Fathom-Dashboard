@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-12T18:29:30.564023+00:00",
+ "updated": "2026-12-12T21:03:44.578671+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "e360f22a5f8b0e7b",
+   "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
+   "summary": "Former director general Lord Hall backed proposals for a household levy to fund the corporation",
+   "url": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-12T18:40:53+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
   {
    "id": "34132703794c51f9",
    "title": "Burnham welcomes call by former Lord Speaker for parliamentary commission on AI",
@@ -18,21 +33,6 @@
    "topics": [
     "Party leadership"
    ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "e360f22a5f8b0e7b",
-   "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
-   "summary": "Former director general Lord Hall backed proposals for a household levy to fund the corporation",
-   "url": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-12T16:06:32+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
    "tax": [],
    "countries": []
   },
@@ -14808,23 +14808,6 @@
    "countries": []
   },
   {
-   "id": "a90587f2aca78b5d",
-   "title": "DWP confirms cyber attack forced pension and benefits systems offline",
-   "summary": "‘Alongside the National Cyber Security Centre... we are working to understand the cause of an attempt to gain unauthorised access to our systems,’ Department of Work and Pensions says",
-   "url": "https://www.independent.co.uk/news/uk/politics/dwp-hack-cyber-attack-offline-b3092591.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-28T19:10:05+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [
-    "Pensions"
-   ],
-   "countries": []
-  },
-  {
    "id": "a3bf6ff71ca3aff7",
    "title": "Economic update: ICT and AI keep GDP growth resilient",
    "summary": "The UK economy has grown by more than expected in 2026, despite higher energy prices, but inflation is forecast to rise further, weighing on growth in 2027.",
@@ -15107,6 +15090,23 @@
    "topics": [],
    "tax": [],
    "countries": []
+  },
+  {
+   "id": "5d960b4ae8d25b1b",
+   "title": "Worried about next week’s price cap? Here’s what it means for January",
+   "summary": "There’s a lot of (understandable) nervousness around about Ofgem’s upcoming Price Cap announcement next week, as memories of the winter of 2022-23 have yet to fade. So, we wanted to figure out what the new price cap will likely mean for a typical household’s bills; how far the support that…",
+   "url": "https://www.resolutionfoundation.org/comment/worried-about-next-weeks-price-cap-heres-what-it-means-for-january/",
+   "source": "Resolution Foundation",
+   "group": "Tax and fiscal",
+   "party_voice": "",
+   "published": "2026-11-24T10:39:45+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Energy bills"
+   ],
+   "tax": [],
+   "countries": []
   }
  ],
  "feeds": [
@@ -15114,7 +15114,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 3,
+   "new": 0,
    "note": ""
   },
   {
@@ -15135,21 +15135,21 @@
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 2,
+   "new": 0,
    "note": ""
   },
   {
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 2,
+   "new": 0,
    "note": ""
   },
   {
    "name": "Sky News Business",
    "group": "Economy news",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
@@ -15205,14 +15205,14 @@
    "name": "Resolution Foundation",
    "group": "Tax and fiscal",
    "ok": true,
-   "new": 5,
+   "new": 4,
    "note": ""
   },
   {
    "name": "Tax Policy Associates",
    "group": "Tax and fiscal",
    "ok": true,
-   "new": 2,
+   "new": 1,
    "note": ""
   },
   {
@@ -18940,7 +18940,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 182649,
+   "signatures": 182656,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": false,
    "debate": true,
@@ -18949,7 +18949,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 128795,
+   "signatures": 128814,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -18958,7 +18958,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 117465,
+   "signatures": 117472,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -18967,7 +18967,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 108335,
+   "signatures": 108341,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -18976,7 +18976,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 99421,
+   "signatures": 99464,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": false,
@@ -18985,7 +18985,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 90499,
+   "signatures": 90509,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -18994,7 +18994,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 87385,
+   "signatures": 87411,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -19003,7 +19003,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 83697,
+   "signatures": 84526,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": false,
@@ -19012,7 +19012,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 66882,
+   "signatures": 67272,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -19021,7 +19021,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 66100,
+   "signatures": 66105,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -19030,7 +19030,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 64377,
+   "signatures": 64865,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": false,
    "debate": false,
@@ -19039,7 +19039,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 61088,
+   "signatures": 61139,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
