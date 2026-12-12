@@ -1,7 +1,58 @@
 {
- "updated": "2026-12-11T22:26:10.119895+00:00",
+ "updated": "2026-12-12T02:34:21.321902+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "e8e0c96d4ee7a7d3",
+   "title": "Ryanair reports data breach, affecting half a million passengers",
+   "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-12T00:28:04+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "9eaae67fbc604776",
+   "title": "MP Sultana quits Your Party she founded with Corbyn",
+   "summary": "Coventry South MP Zarah Sultana says she was \"subjected to smears and character assassination\".",
+   "url": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-11T23:31:35+00:00",
+   "dateonly": false,
+   "parties": [
+    "Your Party"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "0d66c2c71208a332",
+   "title": "Burnham says Britain must ‘use the resources we’ve got’ amid Rosebank row",
+   "summary": "The prime minister said the UK must be ‘pragmatic’ on the environment, in comments that are likely to alarm climate-minded Labour MPs",
+   "url": "https://www.independent.co.uk/news/uk/politics/britain-burnham-rosebank-oil-resources-b3101452.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-11T22:34:41+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Party leadership"
+   ],
+   "tax": [],
+   "countries": []
+  },
   {
    "id": "346f4a5c31e94f68",
    "title": "Zarah Sultana leaves Your Party as she hits out at ‘vindictive and harassing treatment’",
@@ -10,7 +61,7 @@
    "source": "Independent Politics",
    "group": "News",
    "party_voice": "",
-   "published": "2026-12-11T22:08:51+00:00",
+   "published": "2026-12-11T22:10:10+00:00",
    "dateonly": false,
    "parties": [
     "Your Party"
@@ -54,7 +105,7 @@
   {
    "id": "49505ed163193744",
    "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-   "summary": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
+   "summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
    "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Politics",
    "group": "News",
@@ -64,22 +115,9 @@
    "parties": [
     "Labour"
    ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "e8e0c96d4ee7a7d3",
-   "title": "Ryanair reports data breach, affecting half a million passengers",
-   "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
-   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-11T21:22:27+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
+   "topics": [
+    "Party leadership"
+   ],
    "tax": [],
    "countries": []
   },
@@ -14807,21 +14845,6 @@
    ]
   },
   {
-   "id": "89439e6919aa561a",
-   "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
-   "summary": "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops.",
-   "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-11-28T01:12:28+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "a3bf6ff71ca3aff7",
    "title": "Economic update: ICT and AI keep GDP growth resilient",
    "summary": "The UK economy has grown by more than expected in 2026, despite higher energy prices, but inflation is forecast to rise further, weighing on growth in 2027.",
@@ -15089,23 +15112,6 @@
    ],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "9c6de3b6b0923834",
-   "title": "Help with PAYE Settlement Agreement calculations — GfC1",
-   "summary": "Find out the approaches you can take for PAYE Settlement Agreements (PSA) to lower the risk of tax non-compliance and reduce the likelihood of checks.",
-   "url": "https://www.gov.uk/government/publications/gfc1-2022-guidelines-for-compliance-help-with-paye-settlement-agreement-calculations",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "promotional",
-   "party_voice": "",
-   "published": "2026-11-27T11:22:40Z",
-   "parties": [],
-   "topics": [
-    "Tax and spending"
-   ],
-   "tax": [],
-   "countries": []
   }
  ],
  "feeds": [
@@ -15113,7 +15119,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 10,
+   "new": 1,
    "note": ""
   },
   {
@@ -15134,28 +15140,28 @@
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 10,
+   "new": 1,
    "note": ""
   },
   {
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 3,
+   "new": 0,
    "note": ""
   },
   {
    "name": "Sky News Business",
    "group": "Economy news",
    "ok": true,
-   "new": 4,
+   "new": 0,
    "note": ""
   },
   {
    "name": "ConservativeHome",
    "group": "Party voices",
    "ok": true,
-   "new": 3,
+   "new": 0,
    "note": ""
   },
   {
@@ -15183,7 +15189,7 @@
    "name": "House of Commons Library",
    "group": "Analysis",
    "ok": true,
-   "new": 9,
+   "new": 0,
    "note": ""
   },
   {
@@ -15197,14 +15203,14 @@
    "name": "Institute for Fiscal Studies",
    "group": "Tax and fiscal",
    "ok": true,
-   "new": 3,
+   "new": 1,
    "note": ""
   },
   {
    "name": "Resolution Foundation",
    "group": "Tax and fiscal",
    "ok": true,
-   "new": 6,
+   "new": 5,
    "note": ""
   },
   {
@@ -15229,110 +15235,7 @@
    "note": ""
   }
  ],
- "parties": [
-  {
-   "name": "Labour",
-   "abbr": "Lab",
-   "colour": "#d50000",
-   "seats": 405
-  },
-  {
-   "name": "Conservative",
-   "abbr": "Con",
-   "colour": "#0063ba",
-   "seats": 118
-  },
-  {
-   "name": "Liberal Democrat",
-   "abbr": "LD",
-   "colour": "#fc7d0b",
-   "seats": 71
-  },
-  {
-   "name": "Independent",
-   "abbr": "Ind",
-   "colour": "#909090",
-   "seats": 11
-  },
-  {
-   "name": "Reform UK",
-   "abbr": "RUK",
-   "colour": "#12b6cf",
-   "seats": 8
-  },
-  {
-   "name": "Scottish National Party",
-   "abbr": "SNP",
-   "colour": "#fff685",
-   "seats": 8
-  },
-  {
-   "name": "Sinn Féin",
-   "abbr": "SF",
-   "colour": "#02665f",
-   "seats": 7
-  },
-  {
-   "name": "Green Party",
-   "abbr": "Green",
-   "colour": "#78b82a",
-   "seats": 5
-  },
-  {
-   "name": "Democratic Unionist Party",
-   "abbr": "DUP",
-   "colour": "#d46a4c",
-   "seats": 4
-  },
-  {
-   "name": "Plaid Cymru",
-   "abbr": "PC",
-   "colour": "#348837",
-   "seats": 4
-  },
-  {
-   "name": "Social Democratic & Labour Party",
-   "abbr": "SDLP",
-   "colour": "#4ea268",
-   "seats": 2
-  },
-  {
-   "name": "Your Party",
-   "abbr": "YP",
-   "colour": "#ff3131",
-   "seats": 2
-  },
-  {
-   "name": "Alliance",
-   "abbr": "APNI",
-   "colour": "#cdaf2d",
-   "seats": 1
-  },
-  {
-   "name": "Restore Britain",
-   "abbr": "RB",
-   "colour": "#8a96a0",
-   "seats": 1
-  },
-  {
-   "name": "Speaker",
-   "abbr": "Spk",
-   "colour": "#8a96a0",
-   "seats": 1
-  },
-  {
-   "name": "Traditional Unionist Voice",
-   "abbr": "TUV",
-   "colour": "#0c3a6a",
-   "seats": 1
-  },
-  {
-   "name": "Ulster Unionist Party",
-   "abbr": "UUP",
-   "colour": "#a1cdf0",
-   "seats": 1
-  }
- ],
+ "parties": [],
  "elections": [
   {
    "id": "local.rhondda-cynon-taf.2026-12-15",
@@ -18937,18 +18840,9 @@
  ],
  "petitions": [
   {
-   "id": 769762,
-   "title": "Do not extend the BBC licence fee to streaming services",
-   "signatures": 1208940,
-   "created": "2026-05-12T19:23:10.205Z",
-   "responded": true,
-   "debate": true,
-   "url": "https://petition.parliament.uk/petitions/769762"
-  },
-  {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 182550,
+   "signatures": 182568,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": false,
    "debate": true,
@@ -18957,7 +18851,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 128727,
+   "signatures": 128744,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -18966,7 +18860,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 117402,
+   "signatures": 117411,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -18975,7 +18869,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 108309,
+   "signatures": 108313,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -18984,7 +18878,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 99207,
+   "signatures": 99227,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": false,
@@ -18993,7 +18887,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 90437,
+   "signatures": 90451,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -19002,7 +18896,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 87071,
+   "signatures": 87131,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -19011,7 +18905,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 80529,
+   "signatures": 81009,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": false,
@@ -19020,7 +18914,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 66035,
+   "signatures": 66042,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -19029,7 +18923,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 63414,
+   "signatures": 63897,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -19038,11 +18932,20 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 61687,
+   "signatures": 61920,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": false,
    "debate": false,
    "url": "https://petition.parliament.uk/petitions/782764"
+  },
+  {
+   "id": 778680,
+   "title": "Launch a public inquiry into the regulation of animal experimentation",
+   "signatures": 60486,
+   "created": "2026-08-01T14:22:42.430Z",
+   "responded": true,
+   "debate": false,
+   "url": "https://petition.parliament.uk/petitions/778680"
   }
  ],
  "indicators": [
@@ -19604,7 +19507,7 @@
    "source": "Bank of England",
    "series": [
     {
-     "d": "2024-11-11",
+     "d": "2024-11-12",
      "v": 4.75
     },
     {
@@ -19636,5 +19539,7 @@
   }
  ],
  "key_dates": [],
- "problems": []
+ "problems": [
+  "seats: HTTPSConnectionPool(host='members-api.parliament.uk', port=443): Read timed out. (read timeout=25)"
+ ]
 }
