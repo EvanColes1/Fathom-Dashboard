@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-12T21:03:44.578671+00:00",
- "since": "2026-11-12",
+ "updated": "2026-12-13T20:22:54.784167+00:00",
+ "since": "2026-11-13",
  "whitehall": [
+  {
+   "title": "LGBT veterans: support and next steps",
+   "url": "https://www.gov.uk/government/collections/lgbt-veterans-support-and-next-steps",
+   "published": "2026-12-12T23:59:04Z",
+   "kind": "document_collection",
+   "orgs": [
+    "MOD",
+    "LGBT Veterans Independent Review"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
   {
    "title": "Georgia travel advice",
    "url": "https://www.gov.uk/foreign-travel-advice/georgia",
@@ -2427,21 +2442,6 @@
     "global"
    ],
    "countries": []
-  },
-  {
-   "title": "MAA Regulatory Publications (MRP) amendment record sheet",
-   "url": "https://www.gov.uk/government/publications/maa-regulatory-publications-mrp-amendment-record-sheet",
-   "published": "2026-12-08T15:25:52Z",
-   "kind": "regulation",
-   "orgs": [
-    "MOD",
-    "MAA"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
   }
  ],
  "laws": [
@@ -2596,85 +2596,85 @@
  "attention": [
   {
    "country": "United States",
-   "news_7d": 436,
-   "contributions": 143,
+   "news_7d": 438,
+   "contributions": 127,
    "debates": 1,
    "statements": 2
   },
   {
    "country": "Israel",
-   "news_7d": 255,
-   "contributions": 70,
+   "news_7d": 263,
+   "contributions": 46,
    "debates": 0,
    "statements": 0
   },
   {
    "country": "Ukraine",
-   "news_7d": 228,
-   "contributions": 175,
+   "news_7d": 234,
+   "contributions": 166,
    "debates": 2,
    "statements": 2
   },
   {
    "country": "Russia",
-   "news_7d": 224,
-   "contributions": 114,
+   "news_7d": 229,
+   "contributions": 106,
    "debates": 0,
    "statements": 0
   },
   {
    "country": "Iran",
-   "news_7d": 156,
-   "contributions": 87,
-   "debates": 1,
+   "news_7d": 145,
+   "contributions": 66,
+   "debates": 0,
    "statements": 2
   },
   {
    "country": "China",
-   "news_7d": 142,
-   "contributions": 132,
-   "debates": 4,
+   "news_7d": 139,
+   "contributions": 111,
+   "debates": 1,
    "statements": 2
   },
   {
    "country": "France",
-   "news_7d": 139,
-   "contributions": 94,
+   "news_7d": 135,
+   "contributions": 79,
    "debates": 0,
    "statements": 2
   },
   {
    "country": "Palestine",
-   "news_7d": 112,
-   "contributions": 86,
-   "debates": 2,
+   "news_7d": 111,
+   "contributions": 51,
+   "debates": 1,
    "statements": 1
   },
   {
    "country": "Nigeria",
-   "news_7d": 71,
-   "contributions": 11,
+   "news_7d": 68,
+   "contributions": 9,
    "debates": 0,
    "statements": 0
   },
   {
    "country": "India",
-   "news_7d": 64,
-   "contributions": 41,
+   "news_7d": 65,
+   "contributions": 38,
    "debates": 0,
    "statements": 0
   },
   {
    "country": "Yemen",
-   "news_7d": 62,
-   "contributions": 10,
+   "news_7d": 61,
+   "contributions": 5,
    "debates": 0,
    "statements": 1
   },
   {
    "country": "Germany",
-   "news_7d": 56,
-   "contributions": 67,
+   "news_7d": 55,
+   "contributions": 62,
    "debates": 0,
    "statements": 1
   }
@@ -2689,13 +2689,13 @@
   {
    "term": "sanctions",
    "theme": "sanctions",
-   "contributions": 133,
+   "contributions": 112,
    "debates": 3
   },
   {
    "term": "energy security",
    "theme": "energy",
-   "contributions": 131,
+   "contributions": 129,
    "debates": 1
   },
   {
@@ -2707,7 +2707,7 @@
   {
    "term": "critical minerals",
    "theme": "trade",
-   "contributions": 27,
+   "contributions": 24,
    "debates": 1
   },
   {
@@ -2725,7 +2725,7 @@
   {
    "term": "nuclear deterrent",
    "theme": "nuclear",
-   "contributions": 20,
+   "contributions": 18,
    "debates": 0
   }
  ],
