@@ -1,16 +1,31 @@
 {
- "updated": "2026-12-14T19:34:21.977977+00:00",
+ "updated": "2026-12-14T23:28:17.584705+00:00",
  "government": "Labour",
  "articles": [
   {
+   "id": "a76cf46fcb90deab",
+   "title": "UK electric vehicle sales target to be cut by government",
+   "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+   "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-14T22:02:39+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
    "id": "95a35190598eb035",
-   "title": "Burnham condemns Putin’s illegal war in Ukraine as Russian president makes G20 appearance",
+   "title": "Burnham condemns Putin’s war in Ukraine: ‘End the killing now’",
    "summary": "Vladimir Putin denied his war was an ‘illegal invasion’ – as Burnham and other European leaders urge him to negotiate a peace deal",
    "url": "https://www.independent.co.uk/news/uk/politics/burnham-putin-trump-g20-ukraine-war-b3102532.html",
    "source": "Independent Politics",
    "group": "News",
    "party_voice": "",
-   "published": "2026-12-14T19:32:16+00:00",
+   "published": "2026-12-14T21:57:32+00:00",
    "dateonly": false,
    "parties": [
     "Labour"
@@ -18,6 +33,116 @@
    "topics": [
     "Europe"
    ],
+   "tax": [],
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "604ffa587bc6560f",
+   "title": "Dangerous AI incident could be ‘weeks away’, Burnham warns",
+   "summary": "The warning followed the Prime Minister’s meeting with technology bosses in Miami on Sunday, the eve of the G20 summit",
+   "url": "https://www.independent.co.uk/news/uk/politics/any-burnham-ai-sam-altman-tim-cook-miami-b3102656.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-14T21:55:38+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Party leadership"
+   ],
+   "tax": [],
+   "countries": [
+    "G7 / G20"
+   ]
+  },
+  {
+   "id": "766da44857c606ec",
+   "title": "Downing Street clarifies Britain’s stance on Ukraine after Boris Johnson criticism",
+   "summary": "Johnson claimed Burnham’s comments at the G20 summit had revealed a ‘catastrophic and unnecessary U-turn on a long-standing cross-party UK position’",
+   "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-boris-johnson-uk-ukraine-policy-b3102646.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-14T21:02:38+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": [
+    "Ukraine",
+    "G7 / G20"
+   ]
+  },
+  {
+   "id": "2e25e9fcf64709b8",
+   "title": "Household debt: Economic indicators",
+   "summary": "Debt levels affect how much households spend. Find the latest data on UK household debt, mortgage rates and insolvencies.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/sn02885/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-12-14T20:23:29+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Housing"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "02f71d73d9f0893a",
+   "title": "Ex-MP's face 'turned evil' before alleged groping",
+   "summary": "Conor McGinn, 42, is accused of grabbing a junior colleague's breasts, bottom and crotch in 2022.",
+   "url": "https://www.bbc.co.uk/news/articles/cq1mdvkr0ekdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-14T19:46:27+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "3ab69f70bd2d4a46",
+   "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
+   "summary": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed.",
+   "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-14T19:37:42+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Defence"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "a2e16073b4edce36",
+   "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+   "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
+   "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-14T19:35:45+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [],
    "tax": [],
    "countries": [
     "Russia",
@@ -174,21 +299,6 @@
    "group": "News",
    "party_voice": "",
    "published": "2026-12-14T16:37:46+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "02f71d73d9f0893a",
-   "title": "Ex-MP's face 'turned evil' before alleged groping, trial hears",
-   "summary": "Conor McGinn, 42, is accused of grabbing a junior colleague's breasts, bottom and crotch in 2022.",
-   "url": "https://www.bbc.co.uk/news/articles/cq1mdvkr0ekdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-14T16:23:46+00:00",
    "dateonly": false,
    "parties": [],
    "topics": [],
@@ -541,27 +651,6 @@
    "tax": [],
    "countries": [
     "United States"
-   ]
-  },
-  {
-   "id": "3ab69f70bd2d4a46",
-   "title": "Russia likely to step up hybrid warfare against Europe, UK armed forces chief warns",
-   "summary": "Sir Richard Knighton tells the BBC intelligence also suggests Russia is highly likely to intensify pressure on Ukraine next year.",
-   "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-14T12:36:25+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Europe",
-    "Defence"
-   ],
-   "tax": [],
-   "countries": [
-    "Russia",
-    "Ukraine"
    ]
   },
   {
@@ -15130,94 +15219,6 @@
    "topics": [],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "ee4aef21a4dc3430",
-   "title": "Come and debate me on Brexit, Farage tells Burnham",
-   "summary": "Mr Farage accused the Prime Minister of backtracking on his promise not to ‘rerun the arguments of the past decade’ on Brexit",
-   "url": "https://www.independent.co.uk/news/uk/politics/burnham-farage-brexit-debate-labour-reform-uk-b3094074.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-01T00:09:33+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour",
-    "Reform UK"
-   ],
-   "topics": [
-    "Party leadership",
-    "Europe"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "ef4a4e86504e6dc5",
-   "title": "Welsh Labour to join Plaid Cymru call for more devolution in Senedd vote",
-   "summary": "The parties will call on Westminster to hand Wales powers on justice, rail and the Crown Estate.",
-   "url": "https://www.bbc.co.uk/news/articles/cm9q81y0l7deo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-30T23:02:23+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour",
-    "Plaid Cymru"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "f7f378161bd4e834",
-   "title": "Thames Water creditors hike 'superfine' in bid for government backing",
-   "summary": "Thames Water's creditors are hiking a funding package aimed at addressing past failings to more than £1bn as part of a deal that they hope will finally win Andy Burnham's backing for a solvent rescue of the ailing utility.",
-   "url": "https://news.sky.com/story/thames-water-creditors-hike-superfine-in-bid-for-government-backing-13618555",
-   "source": "Sky News Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-11-30T20:23:00+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "6484bb49aca11bc9",
-   "title": "Declare goods that you're moving to or from Northern Ireland using the Trader Support Service (TSS)",
-   "summary": "Sign in to make and manage movements of goods to or from Northern Ireland and get support with your declarations and payments.",
-   "url": "https://www.gov.uk/guidance/declare-goods-that-youre-moving-to-or-from-northern-ireland-using-the-trader-support-service-tss",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "detailed_guide",
-   "party_voice": "",
-   "published": "2026-11-30T17:00:31Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "Ireland"
-   ]
-  },
-  {
-   "id": "f9064a42481231c7",
-   "title": "Economic indicators: Key statistics for the UK economy",
-   "summary": "Analysis of the latest UK and international economic indicators",
-   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-9040/",
-   "source": "House of Commons Library",
-   "group": "Analysis",
-   "party_voice": "",
-   "published": "2026-11-30T15:51:24+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
   }
  ],
  "feeds": [
@@ -15225,7 +15226,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 6,
+   "new": 2,
    "note": ""
   },
   {
@@ -15239,35 +15240,35 @@
    "name": "Sky News Politics",
    "group": "News",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 12,
+   "new": 2,
    "note": ""
   },
   {
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 6,
+   "new": 0,
    "note": ""
   },
   {
    "name": "Sky News Business",
    "group": "Economy news",
    "ok": true,
-   "new": 6,
+   "new": 0,
    "note": ""
   },
   {
    "name": "ConservativeHome",
    "group": "Party voices",
    "ok": true,
-   "new": 9,
+   "new": 0,
    "note": ""
   },
   {
@@ -15288,14 +15289,14 @@
    "name": "UK in a Changing Europe",
    "group": "Analysis",
    "ok": true,
-   "new": 3,
+   "new": 2,
    "note": ""
   },
   {
    "name": "House of Commons Library",
    "group": "Analysis",
    "ok": true,
-   "new": 8,
+   "new": 1,
    "note": ""
   },
   {
@@ -15309,7 +15310,7 @@
    "name": "Institute for Fiscal Studies",
    "group": "Tax and fiscal",
    "ok": true,
-   "new": 2,
+   "new": 1,
    "note": ""
   },
   {
@@ -15323,7 +15324,7 @@
    "name": "Tax Policy Associates",
    "group": "Tax and fiscal",
    "ok": true,
-   "new": 2,
+   "new": 1,
    "note": ""
   },
   {
@@ -19051,7 +19052,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 182866,
+   "signatures": 182941,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -19060,7 +19061,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 129004,
+   "signatures": 129022,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -19069,7 +19070,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 117651,
+   "signatures": 117675,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -19078,7 +19079,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 108409,
+   "signatures": 108415,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -19087,7 +19088,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 104786,
+   "signatures": 105730,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -19096,7 +19097,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 99876,
+   "signatures": 99921,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": false,
@@ -19105,7 +19106,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 91711,
+   "signatures": 92013,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -19114,7 +19115,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 88903,
+   "signatures": 89284,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -19123,7 +19124,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 70436,
+   "signatures": 70716,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -19132,7 +19133,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 69036,
+   "signatures": 69338,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": false,
    "debate": false,
@@ -19141,7 +19142,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 66144,
+   "signatures": 66147,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -19150,7 +19151,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 61948,
+   "signatures": 62040,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
