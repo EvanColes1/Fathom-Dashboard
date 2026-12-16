@@ -1,7 +1,1526 @@
 {
- "updated": "2026-12-16T01:34:24.290255+00:00",
+ "updated": "2026-12-16T16:19:19.272639+00:00",
  "since": "2026-11-16",
  "whitehall": [
+  {
+   "title": "Scotland firing times",
+   "url": "https://www.gov.uk/government/publications/scotland-firing-times",
+   "published": "2026-12-16T16:11:09Z",
+   "kind": "guidance",
+   "orgs": [
+    "MOD",
+    "DIO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Russia is escalating its war, not winding it down: UK statement to the FSC",
+   "url": "https://www.gov.uk/government/speeches/russia-is-escalating-its-war-not-winding-it-down-uk-statement-to-the-fsc",
+   "published": "2026-12-16T16:08:26Z",
+   "kind": "speech",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Russia",
+    "Ukraine",
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Withdrawal Agreement Joint Committee",
+   "url": "https://www.gov.uk/government/collections/withdrawal-agreement-joint-committee",
+   "published": "2026-12-16T16:00:01Z",
+   "kind": "document_collection",
+   "orgs": [
+    "FCDO",
+    "Cabinet Office"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Reforms to the Energy Performance of Buildings regime",
+   "url": "https://www.gov.uk/government/consultations/reforms-to-the-energy-performance-of-buildings-regime",
+   "published": "2026-12-16T16:00:01Z",
+   "kind": "consultation_outcome",
+   "orgs": [
+    "MHCLG",
+    "DESNZ"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Heat Network Technical Assurance Scheme (HNTAS): technical feedback process (closed)",
+   "url": "https://www.gov.uk/government/publications/heat-network-technical-assurance-scheme-hntas-technical-feedback-process",
+   "published": "2026-12-16T16:00:01Z",
+   "kind": "notice",
+   "orgs": [
+    "DESNZ"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Heat network technical standards",
+   "url": "https://www.gov.uk/government/consultations/heat-network-technical-standards",
+   "published": "2026-12-16T16:00:01Z",
+   "kind": "closed_consultation",
+   "orgs": [
+    "DESNZ"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Export client reported impact survey questionnaires",
+   "url": "https://www.gov.uk/government/publications/export-client-reported-impact-survey-questionnaires",
+   "published": "2026-12-16T15:59:39Z",
+   "kind": "research",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Export client reported impact survey technical reports",
+   "url": "https://www.gov.uk/government/publications/export-client-reported-impact-survey-technical-reports",
+   "published": "2026-12-16T15:59:36Z",
+   "kind": "research",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Export client reported impact survey",
+   "url": "https://www.gov.uk/government/publications/export-client-reported-impact-survey",
+   "published": "2026-12-16T15:59:34Z",
+   "kind": "research",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "UK Emissions Trading Scheme (UK ETS): reports and scheme reviews",
+   "url": "https://www.gov.uk/government/collections/uk-emissions-trading-scheme-uk-ets-reports-and-scheme-reviews",
+   "published": "2026-12-16T15:51:41Z",
+   "kind": "document_collection",
+   "orgs": [
+    "DESNZ"
+   ],
+   "themes": [
+    "climate"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Trade and Sustainable Development Domestic Advisory Group documents",
+   "url": "https://www.gov.uk/government/collections/trade-and-sustainable-development-domestic-advisory-group-documents",
+   "published": "2026-12-16T15:45:40Z",
+   "kind": "document_collection",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Information you must provide in response to a trade sanctions information request",
+   "url": "https://www.gov.uk/guidance/information-you-must-provide-in-response-to-a-trade-sanctions-information-request",
+   "published": "2026-12-16T15:43:54Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "BIST",
+    "DBT",
+    "OTSI"
+   ],
+   "themes": [
+    "sanctions"
+   ],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Aid funded business",
+   "url": "https://www.gov.uk/guidance/aid-funded-business",
+   "published": "2026-12-16T15:41:18Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Operation Ford: elected official adviser contacts",
+   "url": "https://www.gov.uk/government/publications/operation-ford-elected-official-adviser-contacts",
+   "published": "2026-12-16T15:33:54Z",
+   "kind": "guidance",
+   "orgs": [
+    "Home Office"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Crown exemption for controlled military list equipment and technology owned by the UK MOD",
+   "url": "https://www.gov.uk/guidance/crown-immunity-of-controlled-military-and-dual-use-items",
+   "published": "2026-12-16T15:33:25Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "MOD",
+    "BIST",
+    "DBT"
+   ],
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Trade sanctions: civil enforcement",
+   "url": "https://www.gov.uk/government/collections/trade-sanctions-civil-enforcement",
+   "published": "2026-12-16T15:32:12Z",
+   "kind": "document_collection",
+   "orgs": [
+    "BIST",
+    "OTSI",
+    "DBT"
+   ],
+   "themes": [
+    "sanctions"
+   ],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Grenfell Tower Inquiry Phase 2: Government progress reports",
+   "url": "https://www.gov.uk/government/collections/grenfell-tower-inquiry-phase-2-government-progress-reports",
+   "published": "2026-12-16T15:32:09Z",
+   "kind": "document_collection",
+   "orgs": [
+    "MHCLG",
+    "Cabinet Office",
+    "DWP"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Access international market export support",
+   "url": "https://www.gov.uk/guidance/access-international-market-export-support",
+   "published": "2026-12-16T15:31:07Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "BIST",
+    "DBT",
+    "DIT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "UK Emissions Trading Scheme and Carbon Price Support: apply for compensation",
+   "url": "https://www.gov.uk/government/publications/uk-emissions-trading-scheme-and-carbon-price-support-apply-for-compensation",
+   "published": "2026-12-16T15:27:46Z",
+   "kind": "form",
+   "orgs": [
+    "DESNZ",
+    "DBT",
+    "BIST"
+   ],
+   "themes": [
+    "climate"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "The Ministry of Defence cadet forces",
+   "url": "https://www.gov.uk/guidance/the-ministry-of-defence-cadet-forces",
+   "published": "2026-12-16T15:15:27Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "The UK Sanctions List",
+   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "published": "2026-12-16T15:14:20Z",
+   "kind": "guidance",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [
+    "sanctions"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Russia: list of designations and sanctions notices",
+   "url": "https://www.gov.uk/guidance/russia-list-of-designations-and-sanctions-notices",
+   "published": "2026-12-16T15:14:09Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [
+    "sanctions"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Russia",
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Fuel Poverty in England 2027",
+   "url": "https://www.gov.uk/government/statistics/announcements/fuel-poverty-in-england-2027",
+   "published": "2026-12-16T15:04:58Z",
+   "kind": "national_statistics_announcement",
+   "orgs": [
+    "DESNZ"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Department for Business and Trade: workforce management information",
+   "url": "https://www.gov.uk/government/collections/department-for-business-and-trade-workforce-management-information",
+   "published": "2026-12-16T15:00:59Z",
+   "kind": "document_collection",
+   "orgs": [
+    "DBT",
+    "BIST"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Millions urged to take steps to receive £100 Household Energy Payment from government they are entitled to this winter",
+   "url": "https://www.gov.uk/government/news/millions-urged-to-take-steps-to-receive-100-household-energy-payment-from-government-they-are-entitled-to-this-winter",
+   "published": "2026-12-16T14:43:09Z",
+   "kind": "news_story",
+   "orgs": [
+    "HMT",
+    "DESNZ"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Check an explosives detection dog team’s accreditation",
+   "url": "https://www.gov.uk/government/publications/find-an-accredited-explosives-detection-dog-team",
+   "published": "2026-12-16T14:28:29Z",
+   "kind": "guidance",
+   "orgs": [
+    "Home Office"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Energy prices: July to September 2026",
+   "url": "https://www.gov.uk/government/statistics/announcements/energy-prices-july-to-september-2026",
+   "published": "2026-12-16T14:00:50Z",
+   "kind": "national_statistics_announcement",
+   "orgs": [
+    "DESNZ"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Solar PV deployment: November 2026",
+   "url": "https://www.gov.uk/government/statistics/announcements/solar-pv-deployment-november-2026",
+   "published": "2026-12-16T13:46:12Z",
+   "kind": "national_statistics_announcement",
+   "orgs": [
+    "DESNZ"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Energy trends: July to September 2026",
+   "url": "https://www.gov.uk/government/statistics/announcements/energy-trends-july-to-september-2026",
+   "published": "2026-12-16T13:45:31Z",
+   "kind": "national_statistics_announcement",
+   "orgs": [
+    "DESNZ"
+   ],
+   "themes": [
+    "energy"
+   ],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Energy trends and prices: October - December 2026",
+   "url": "https://www.gov.uk/government/statistics/announcements/energy-trends-and-prices-october-2026",
+   "published": "2026-12-16T13:43:31Z",
+   "kind": "national_statistics_announcement",
+   "orgs": [
+    "DESNZ"
+   ],
+   "themes": [
+    "energy"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "European Union"
+   ]
+  },
+  {
+   "title": "UK-Faroe Islands Partnership Declaration of Bilateral Cooperation",
+   "url": "https://www.gov.uk/government/publications/uk-faroe-islands-partnership-declaration-of-bilateral-cooperation",
+   "published": "2026-12-16T13:35:22Z",
+   "kind": "policy_paper",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom",
+    "Ireland"
+   ]
+  },
+  {
+   "title": "The UK’s National Quality Infrastructure",
+   "url": "https://www.gov.uk/guidance/the-uks-national-quality-infrastructure",
+   "published": "2026-12-16T13:35:06Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "BIST",
+    "DBT",
+    "Office for Product Safety and Standards"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Oil and gas: OPRED communications, 2026",
+   "url": "https://www.gov.uk/government/publications/oil-and-gas-opred-communications-2026",
+   "published": "2026-12-16T13:34:07Z",
+   "kind": "correspondence",
+   "orgs": [
+    "OPRED",
+    "DESNZ"
+   ],
+   "themes": [
+    "energy"
+   ],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Office of Rail and Road (ORR): independent reviewer and terms of reference",
+   "url": "https://www.gov.uk/guidance/office-of-rail-and-road-orr-independent-reviewer-and-terms-of-reference",
+   "published": "2026-12-16T13:30:21Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Main differences between the Dispute Resolution Process (DRP) and HSS Appeals process",
+   "url": "https://www.gov.uk/guidance/main-differences-between-the-dispute-resolution-process-drp-and-hss-appeals-process",
+   "published": "2026-12-16T13:27:36Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Accessibility statement for BIST statistics",
+   "url": "https://www.gov.uk/government/publications/accessibility-statement-for-dbt-statistics",
+   "published": "2026-12-16T13:27:26Z",
+   "kind": "guidance",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "National accreditation logo and symbols: conditions for use",
+   "url": "https://www.gov.uk/government/publications/national-accreditation-logo-and-symbols-conditions-for-use",
+   "published": "2026-12-16T13:27:14Z",
+   "kind": "guidance",
+   "orgs": [
+    "BIST",
+    "Office for Product Safety and Standards",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Horizon Shortfall Scheme Appeals (HSSA): registration form",
+   "url": "https://www.gov.uk/government/publications/horizon-shortfall-scheme-appeals-hssa-registration-form",
+   "published": "2026-12-16T13:19:25Z",
+   "kind": "form",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Business Recovery Grant: irregular payments guidance for local authorities",
+   "url": "https://www.gov.uk/government/publications/business-recovery-grant-irregular-payments-guidance-for-local-authorities",
+   "published": "2026-12-16T13:13:38Z",
+   "kind": "guidance",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Trade barriers: what you need to know",
+   "url": "https://www.gov.uk/guidance/report-a-trade-barrier",
+   "published": "2026-12-16T13:00:48Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Make a freedom of information (FOI) request to BIST",
+   "url": "https://www.gov.uk/guidance/make-a-freedom-of-information-foi-request-to-bist",
+   "published": "2026-12-16T12:51:13Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "DBT",
+    "BIST"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "BIST Audit and Risk Assurance Committee: terms of reference",
+   "url": "https://www.gov.uk/government/publications/bist-audit-and-risk-assurance-committee-terms-of-reference",
+   "published": "2026-12-16T12:48:34Z",
+   "kind": "guidance",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Military low flying: RAF operational low flying training timetable",
+   "url": "https://www.gov.uk/government/publications/military-low-flying-raf-operational-low-flying-training-timetable",
+   "published": "2026-12-16T12:36:03Z",
+   "kind": "guidance",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Tanzania: information for victims of rape and sexual assault",
+   "url": "https://www.gov.uk/guidance/tanzania-information-for-victims-of-rape-and-sexual-assault",
+   "published": "2026-12-16T12:30:21Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia",
+    "africa"
+   ],
+   "countries": [
+    "United Kingdom",
+    "Tanzania"
+   ]
+  },
+  {
+   "title": "Virtual simulation training for UK Armed Forces extended to 2030",
+   "url": "https://www.gov.uk/government/news/virtual-simulation-training-for-uk-armed-forces-extended-to-2030",
+   "published": "2026-12-16T12:21:16Z",
+   "kind": "news_story",
+   "orgs": [
+    "NA",
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Lulworth firing times",
+   "url": "https://www.gov.uk/government/publications/lulworth-firing-notice",
+   "published": "2026-12-16T12:17:48Z",
+   "kind": "guidance",
+   "orgs": [
+    "MOD",
+    "DIO"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Dartmoor firing times",
+   "url": "https://www.gov.uk/government/publications/dartmoor-firing-times",
+   "published": "2026-12-16T12:04:55Z",
+   "kind": "guidance",
+   "orgs": [
+    "MOD",
+    "DIO"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Harmful international trade practices: guidance for business",
+   "url": "https://www.gov.uk/guidance/harmful-international-trade-practices-guidance-for-business",
+   "published": "2026-12-16T12:03:47Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Shipbuilding Credit Guarantee Scheme",
+   "url": "https://www.gov.uk/guidance/shipbuilding-credit-guarantee-scheme",
+   "published": "2026-12-16T11:45:09Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "UKEF",
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Notice of proposed amendments (NPA) reference table",
+   "url": "https://www.gov.uk/government/publications/notice-of-proposed-amendments-npa-reference-table",
+   "published": "2026-12-16T11:34:12Z",
+   "kind": "regulation",
+   "orgs": [
+    "MOD",
+    "MAA"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Notice of proposed amendments (NPA) documents",
+   "url": "https://www.gov.uk/government/publications/notice-of-proposed-amendments-npa-documents",
+   "published": "2026-12-16T11:33:12Z",
+   "kind": "regulation",
+   "orgs": [
+    "MOD",
+    "MAA"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Causes of deaths that occurred among the UK veterans of the 1990/91 Gulf conflict: 31 December 2016",
+   "url": "https://www.gov.uk/government/statistics/announcements/causes-of-deaths-that-occurred-among-the-uk-veterans-of-the-199091-gulf-conflict-31-december-2016",
+   "published": "2026-12-16T11:24:25Z",
+   "kind": "national_statistics_announcement",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Naming your business: using ‘accredited’ or related words",
+   "url": "https://www.gov.uk/guidance/naming-your-business-apply-to-use-accredited-or-related-words-in-your-companys-name",
+   "published": "2026-12-16T11:24:14Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "BIST",
+    "DBT",
+    "Office for Product Safety and Standards"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Causes of deaths among the UK armed forces veterans of the Falklands campaign: 1982 to 2019",
+   "url": "https://www.gov.uk/government/statistics/announcements/causes-of-deaths-among-the-uk-armed-forces-veterans-of-the-falklands-campaign-1982-to-2019",
+   "published": "2026-12-16T11:24:06Z",
+   "kind": "official_statistics_announcement",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Report fraud to the Department for Business, Innovation, Science and Trade (BIST)",
+   "url": "https://www.gov.uk/guidance/report-fraud-to-the-department-for-business-innovation-science-and-trade-bist",
+   "published": "2026-12-16T11:21:55Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Look up considerations for trade licences under the Russia sanctions",
+   "url": "https://www.gov.uk/guidance/look-up-considerations-for-trade-licences-under-the-russia-sanctions",
+   "published": "2026-12-16T11:17:48Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "BIST",
+    "DBT",
+    "FCDO"
+   ],
+   "themes": [
+    "sanctions"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Russia"
+   ]
+  },
+  {
+   "title": "Recruit trainee survey: financial year 2026/27",
+   "url": "https://www.gov.uk/government/statistics/announcements/recruit-trainee-survey-financial-year-202627",
+   "published": "2026-12-16T11:16:07Z",
+   "kind": "official_statistics_announcement",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Export client survey (ECS)",
+   "url": "https://www.gov.uk/government/collections/export-client-survey-ecs",
+   "published": "2026-12-16T11:14:22Z",
+   "kind": "document_collection",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Horizon Convictions Redress Scheme (HCRS): request a detailed assessment",
+   "url": "https://www.gov.uk/guidance/horizon-convictions-redress-scheme-hcrs-request-a-detailed-assessment",
+   "published": "2026-12-16T11:13:33Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Officer Cadet Survey: financial year 2026/27",
+   "url": "https://www.gov.uk/government/statistics/announcements/officer-cadet-survey-financial-year-202627",
+   "published": "2026-12-16T11:13:17Z",
+   "kind": "official_statistics_announcement",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Supply chain resilience",
+   "url": "https://www.gov.uk/government/publications/supply-chain-resilience",
+   "published": "2026-12-16T11:12:44Z",
+   "kind": "guidance",
+   "orgs": [
+    "BIST",
+    "DBT",
+    "DIT"
+   ],
+   "themes": [
+    "trade"
+   ],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Protection of Trading Interests",
+   "url": "https://www.gov.uk/guidance/protection-of-trading-interests",
+   "published": "2026-12-16T11:11:17Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Get support from the Information and Support Service",
+   "url": "https://www.gov.uk/guidance/get-support-from-the-information-and-support-service",
+   "published": "2026-12-16T11:10:21Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "South Africa travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/south-africa",
+   "published": "2026-12-16T11:10:00Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "africa"
+   ],
+   "countries": [
+    "South Africa"
+   ]
+  },
+  {
+   "title": "BIST annual statements on research integrity",
+   "url": "https://www.gov.uk/government/collections/bist-annual-statements-on-research-integrity",
+   "published": "2026-12-16T11:09:21Z",
+   "kind": "document_collection",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Quarterly service personnel statistics: 1 October 2027",
+   "url": "https://www.gov.uk/government/statistics/announcements/quarterly-service-personnel-statistics-1-october-2027",
+   "published": "2026-12-16T11:09:04Z",
+   "kind": "national_statistics_announcement",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Export controls: torture and capital punishment goods",
+   "url": "https://www.gov.uk/guidance/controls-on-torture-goods",
+   "published": "2026-12-16T11:08:37Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "ECJU",
+    "DIT",
+    "DBT"
+   ],
+   "themes": [
+    "sanctions"
+   ],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "UK armed forces biannual diversity statistics: October 2027",
+   "url": "https://www.gov.uk/government/statistics/announcements/uk-armed-forces-biannual-diversity-statistics-october-2027",
+   "published": "2026-12-16T11:04:55Z",
+   "kind": "national_statistics_announcement",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Trade remedies notices: linear low-density polyethylene from the USA",
+   "url": "https://www.gov.uk/government/publications/trade-remedies-notice-linear-low-density-polyethylene-from-the-usa",
+   "published": "2026-12-16T11:00:01Z",
+   "kind": "notice",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "americas"
+   ],
+   "countries": [
+    "United States"
+   ]
+  },
+  {
+   "title": "MOD common law compensation claims statistics 2025/26",
+   "url": "https://www.gov.uk/government/statistics/announcements/mod-common-law-compensation-claims-statistics-202526",
+   "published": "2026-12-16T10:57:51Z",
+   "kind": "official_statistics_announcement",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Military low flying: MOD sponsored air exercises",
+   "url": "https://www.gov.uk/government/publications/military-low-flying-mod-sponsored-air-exercises",
+   "published": "2026-12-16T10:53:38Z",
+   "kind": "guidance",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Training and Exercise deaths in the UK armed forces: Training and Exercise deaths in the UK armed forces: 1 January 2000 to 31 August 2027",
+   "url": "https://www.gov.uk/government/statistics/announcements/training-and-exercise-deaths-in-the-uk-armed-forces-training-and-exercise-deaths-in-the-uk-armed-forces-1-january-2000-to-31-august-2027",
+   "published": "2026-12-16T10:49:52Z",
+   "kind": "official_statistics_announcement",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Training and Exercise deaths in the UK armed forces: 1 January 2000 to 28 February 2027",
+   "url": "https://www.gov.uk/government/statistics/announcements/training-and-exercise-deaths-in-the-uk-armed-forces-2027",
+   "published": "2026-12-16T10:46:21Z",
+   "kind": "official_statistics_announcement",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Export goods from the UK: step by step",
+   "url": "https://www.gov.uk/export-goods",
+   "published": "2026-12-16T10:41:34Z",
+   "kind": "step_by_step_nav",
+   "orgs": [
+    "DBT",
+    "BIST",
+    "Defra"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Home Office: senior officials’ business expenses and meetings",
+   "url": "https://www.gov.uk/government/collections/home-office-senior-officials-business-expenses-and-meetings",
+   "published": "2026-12-16T10:28:09Z",
+   "kind": "document_collection",
+   "orgs": [
+    "Home Office"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "BIST worldwide offices",
+   "url": "https://www.gov.uk/government/publications/dbt-worldwide-offices",
+   "published": "2026-12-16T10:26:04Z",
+   "kind": "guidance",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Mefloquine (Larium) prescribing in the UK armed forces: 12 September 2016 to 30 September 2027",
+   "url": "https://www.gov.uk/government/statistics/announcements/mefloquine-larium-prescribing-in-the-uk-armed-forces-12-september-2016-to-30-september-2027",
+   "published": "2026-12-16T10:25:38Z",
+   "kind": "official_statistics_announcement",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Overseas business risk for China",
+   "url": "https://www.gov.uk/government/publications/overseas-business-risk-china",
+   "published": "2026-12-16T10:21:53Z",
+   "kind": "guidance",
+   "orgs": [
+    "FCDO",
+    "FCO",
+    "DIT"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia",
+    "asia_pacific"
+   ],
+   "countries": [
+    "United Kingdom",
+    "China"
+   ]
+  },
+  {
+   "title": "UK armed forces and UK civilian operational casualty and fatality statistics: data up to 30 September 2027",
+   "url": "https://www.gov.uk/government/statistics/announcements/uk-armed-forces-and-uk-civilian-operational-casualty-and-fatality-statistics-data-up-to-30-september-2027",
+   "published": "2026-12-16T10:18:21Z",
+   "kind": "official_statistics_announcement",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Military Safety Laser Policy (JSP 390)",
+   "url": "https://www.gov.uk/government/publications/military-safety-laser-policy-jsp-390",
+   "published": "2026-12-16T10:09:55Z",
+   "kind": "guidance",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "UK Defence Export Statistics 2026",
+   "url": "https://www.gov.uk/government/statistics/announcements/uk-defence-export-statistics-2026",
+   "published": "2026-12-16T10:07:09Z",
+   "kind": "official_statistics_announcement",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Defence departmental resources: 2027",
+   "url": "https://www.gov.uk/government/statistics/announcements/defence-departmental-resources-2027",
+   "published": "2026-12-16T10:03:40Z",
+   "kind": "national_statistics_announcement",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Database of forecasts for the UK economy",
+   "url": "https://www.gov.uk/government/statistics/database-of-forecasts-for-the-uk-economy",
+   "published": "2026-12-16T10:00:06Z",
+   "kind": "official_statistics",
+   "orgs": [
+    "HMT"
+   ],
+   "themes": [
+    "trade"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Forecasts for the UK economy",
+   "url": "https://www.gov.uk/government/collections/data-forecasts",
+   "published": "2026-12-16T10:00:06Z",
+   "kind": "document_collection",
+   "orgs": [
+    "HMT"
+   ],
+   "themes": [
+    "trade"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Forecasts for the UK economy: December 2026",
+   "url": "https://www.gov.uk/government/statistics/forecasts-for-the-uk-economy-december-2026",
+   "published": "2026-12-16T10:00:06Z",
+   "kind": "official_statistics",
+   "orgs": [
+    "HMT"
+   ],
+   "themes": [
+    "trade"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "MOD biannual civilian personnel report: October 2027",
+   "url": "https://www.gov.uk/government/statistics/announcements/mod-biannual-civilian-personnel-report-october-2027",
+   "published": "2026-12-16T09:52:14Z",
+   "kind": "national_statistics_announcement",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "MOD biannual civilian personnel report: October 2027",
+   "url": "https://www.gov.uk/government/statistics/announcements/mod-biannual-civilian-personnel-report-april-2026--3",
+   "published": "2026-12-16T09:47:57Z",
+   "kind": "national_statistics_announcement",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "MOD civil servant diversity statistics: October 2027",
+   "url": "https://www.gov.uk/government/statistics/announcements/mod-civil-servant-diversity-statistics-october-2027",
+   "published": "2026-12-16T09:45:02Z",
+   "kind": "official_statistics_announcement",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "The pattern of military low flying across the UK: 2026/2027",
+   "url": "https://www.gov.uk/government/statistics/announcements/the-pattern-of-military-low-flying-across-the-uk-20262027",
+   "published": "2026-12-16T09:34:48Z",
+   "kind": "official_statistics_announcement",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Migration statistics",
+   "url": "https://www.gov.uk/government/collections/migration-statistics",
+   "published": "2026-12-16T09:30:07Z",
+   "kind": "document_collection",
+   "orgs": [
+    "Home Office"
+   ],
+   "themes": [
+    "migration"
+   ],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "MOD statistics pre-release access list",
+   "url": "https://www.gov.uk/government/statistics/defence-statistics-pre-release-access-list",
+   "published": "2026-12-16T09:30:05Z",
+   "kind": "official_statistics",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Forces Help to Buy Scheme Statistics 2026 to 2027",
+   "url": "https://www.gov.uk/government/statistics/announcements/forces-help-to-buy-scheme-statistics-2026-to-2027",
+   "published": "2026-12-16T09:17:29Z",
+   "kind": "official_statistics_announcement",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Digitalisation coordination function",
+   "url": "https://www.gov.uk/government/consultations/digitalisation-coordination-function",
+   "published": "2026-12-16T09:02:38Z",
+   "kind": "open_consultation",
+   "orgs": [
+    "DESNZ"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "UK-China Intellectual Property newsletter",
+   "url": "https://www.gov.uk/government/publications/china-ip-newsletter",
+   "published": "2026-12-16T02:55:39Z",
+   "kind": "guidance",
+   "orgs": [
+    "FCDO",
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "asia_pacific"
+   ],
+   "countries": [
+    "China"
+   ]
+  },
   {
    "title": "The challenge before us is not simply to recognise young people's contribution to peace, but to support it: UK statement at the UN Security Council",
    "url": "https://www.gov.uk/government/speeches/the-challenge-before-us-is-not-simply-to-recognise-young-peoples-contribution-to-peace-but-to-support-it-uk-statement-at-the-un-security-council",
@@ -248,7 +1767,7 @@
   {
    "title": "The Libyan people seek a democratic choice, stability and economic opportunity: UK statement at the UN Security Council",
    "url": "https://www.gov.uk/government/speeches/the-libyan-people-seek-a-democratic-choice-stability-and-economic-opportunity-uk-statement-at-the-un-security-council",
-   "published": "2026-12-15T16:32:13Z",
+   "published": "2026-12-15T16:32:00Z",
    "kind": "speech",
    "orgs": [
     "FCDO"
@@ -631,20 +2150,6 @@
    "countries": []
   },
   {
-   "title": "DBT: gender pay gap information",
-   "url": "https://www.gov.uk/government/collections/dbt-gender-pay-gap-information",
-   "published": "2026-12-15T16:00:08Z",
-   "kind": "document_collection",
-   "orgs": [
-    "DBT"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
    "title": "Research with inbound Youth Mobility Scheme (YMS) visa holders",
    "url": "https://www.gov.uk/government/publications/research-with-inbound-youth-mobility-scheme-yms-visa-holders",
    "published": "2026-12-15T16:00:07Z",
@@ -725,23 +2230,6 @@
    "themes": [
     "sanctions"
    ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "UK trade in numbers",
-   "url": "https://www.gov.uk/government/statistics/announcements/uk-trade-in-numbers--63",
-   "published": "2026-12-15T14:40:47Z",
-   "kind": "official_statistics_announcement",
-   "orgs": [
-    "DBT",
-    "BIST"
-   ],
-   "themes": [],
    "regions": [
     "europe_eurasia"
    ],
@@ -833,21 +2321,6 @@
    "countries": []
   },
   {
-   "title": "Horizon Convictions Redress Scheme (HCRS): applying for financial redress",
-   "url": "https://www.gov.uk/guidance/horizon-convictions-redress-scheme-hcrs-applying-for-financial-redress",
-   "published": "2026-12-15T13:30:32Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "BIST",
-    "DBT"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
    "title": "Ecuador travel advice",
    "url": "https://www.gov.uk/foreign-travel-advice/ecuador",
    "published": "2026-12-15T13:29:16Z",
@@ -861,23 +2334,6 @@
    ],
    "countries": [
     "Ecuador"
-   ]
-  },
-  {
-   "title": "Trade and investment core statistics book",
-   "url": "https://www.gov.uk/government/statistics/announcements/trade-and-investment-core-statistics-book--115",
-   "published": "2026-12-15T13:18:12Z",
-   "kind": "official_statistics_announcement",
-   "orgs": [
-    "DBT",
-    "BIST"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
    ]
   },
   {
@@ -915,1437 +2371,6 @@
    "kind": "decision",
    "orgs": [
     "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Saudi Arabia travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-   "published": "2026-12-15T12:36:19Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "mena"
-   ],
-   "countries": [
-    "Saudi Arabia"
-   ]
-  },
-  {
-   "title": "Windrush Compensation Scheme data: October 2026",
-   "url": "https://www.gov.uk/government/statistics/announcements/windrush-compensation-scheme-data-october-2026",
-   "published": "2026-12-15T12:10:36Z",
-   "kind": "official_statistics_announcement",
-   "orgs": [
-    "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "M365 Copilot evaluation report",
-   "url": "https://www.gov.uk/government/publications/m365-copilot-evaluation-report",
-   "published": "2026-12-15T11:20:05Z",
-   "kind": "research",
-   "orgs": [
-    "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Government sets out new clear vision for UK's hydrogen industry",
-   "url": "https://www.gov.uk/government/news/government-sets-out-new-clear-vision-for-uks-hydrogen-industry",
-   "published": "2026-12-15T11:14:48Z",
-   "kind": "press_release",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Detainee custody officer training in IRCs and PDAs",
-   "url": "https://www.gov.uk/government/publications/detainee-custody-officer-training-in-ircs-and-pdas",
-   "published": "2026-12-15T11:10:33Z",
-   "kind": "guidance",
-   "orgs": [
-    "Home Office",
-    "Immigration Enforcement"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Armed Forces Covenant: annual reports",
-   "url": "https://www.gov.uk/government/collections/armed-forces-covenant-annual-reports",
-   "published": "2026-12-15T11:07:09Z",
-   "kind": "document_collection",
-   "orgs": [
-    "MOD"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Armed Forces Covenant annual report 2026",
-   "url": "https://www.gov.uk/government/publications/armed-forces-covenant-annual-report-2026",
-   "published": "2026-12-15T11:06:00Z",
-   "kind": "corporate_report",
-   "orgs": [
-    "MOD"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "UK hydrogen strategy",
-   "url": "https://www.gov.uk/government/collections/uk-hydrogen-strategy",
-   "published": "2026-12-15T10:53:54Z",
-   "kind": "document_collection",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Hydrogen policy update: December 2026",
-   "url": "https://www.gov.uk/government/publications/hydrogen-policy-update-december-2026",
-   "published": "2026-12-15T10:32:47Z",
-   "kind": "policy_paper",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Hydrogen Allocation Round 3: market engagement",
-   "url": "https://www.gov.uk/government/consultations/hydrogen-allocation-round-3-market-engagement",
-   "published": "2026-12-15T10:25:00Z",
-   "kind": "open_consultation",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "UK sanctions individuals driving violence and instability in South Sudan as millions face risk of humanitarian catastrophe",
-   "url": "https://www.gov.uk/government/news/uk-sanctions-individuals-driving-violence-and-instability-in-south-sudan-as-millions-face-risk-of-humanitarian-catastrophe",
-   "published": "2026-12-15T10:08:07Z",
-   "kind": "press_release",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [
-    "sanctions"
-   ],
-   "regions": [
-    "europe_eurasia",
-    "africa"
-   ],
-   "countries": [
-    "United Kingdom",
-    "Sudan",
-    "South Sudan"
-   ]
-  },
-  {
-   "title": "Sign the Armed Forces Covenant and make your pledge",
-   "url": "https://www.gov.uk/government/publications/sign-the-armed-forces-covenant-and-make-your-pledge",
-   "published": "2026-12-15T10:06:17Z",
-   "kind": "form",
-   "orgs": [
-    "MOD"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "BIST standards for official statistics",
-   "url": "https://www.gov.uk/government/publications/dbt-standards-for-official-statistics",
-   "published": "2026-12-15T10:03:46Z",
-   "kind": "guidance",
-   "orgs": [
-    "BIST",
-    "DBT"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "The UK Sanctions List",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "published": "2026-12-15T10:03:33Z",
-   "kind": "guidance",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [
-    "sanctions"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "South Sudan: list of designations and sanctions notices",
-   "url": "https://www.gov.uk/guidance/south-sudan-list-of-designations-and-sanctions-notices",
-   "published": "2026-12-15T10:03:06Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [
-    "sanctions"
-   ],
-   "regions": [
-    "europe_eurasia",
-    "africa"
-   ],
-   "countries": [
-    "United Kingdom",
-    "Sudan",
-    "South Sudan"
-   ]
-  },
-  {
-   "title": "Report a vulnerability on a BIST system",
-   "url": "https://www.gov.uk/guidance/report-a-vulnerability-on-a-dbt-system",
-   "published": "2026-12-15T10:02:00Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "BIST",
-    "DBT",
-    "DIT"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Weekly road fuel prices",
-   "url": "https://www.gov.uk/government/statistics/weekly-road-fuel-prices",
-   "published": "2026-12-15T09:30:06Z",
-   "kind": "national_statistics",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Artificial intelligence: research, evaluation, and impact",
-   "url": "https://www.gov.uk/government/collections/artificial-intelligence-research-evaluation-and-impact",
-   "published": "2026-12-15T09:30:06Z",
-   "kind": "document_collection",
-   "orgs": [
-    "Home Office"
-   ],
-   "themes": [
-    "cyber"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "DESNZ Public Attitudes Tracker",
-   "url": "https://www.gov.uk/government/collections/public-attitudes-tracking-survey",
-   "published": "2026-12-15T09:30:05Z",
-   "kind": "document_collection",
-   "orgs": [
-    "DESNZ",
-    "BEIS",
-    "DBT"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "DESNZ Public Attitudes Tracker: technical report, Winter 2025 to Summer 2026",
-   "url": "https://www.gov.uk/government/publications/desnz-public-attitudes-tracker-technical-report-winter-2025-to-summer-2026",
-   "published": "2026-12-15T09:30:04Z",
-   "kind": "guidance",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Help to Grow: Management",
-   "url": "https://www.gov.uk/government/collections/help-to-grow-management",
-   "published": "2026-12-15T09:30:04Z",
-   "kind": "document_collection",
-   "orgs": [
-    "DBT"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Martyn's Law: draft section 12 statutory guidance",
-   "url": "https://www.gov.uk/government/consultations/martyns-law-draft-section-12-statutory-guidance",
-   "published": "2026-12-15T09:05:10Z",
-   "kind": "consultation_outcome",
-   "orgs": [
-    "SIA",
-    "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Carbon Border Adjustment Mechanism: force of law notices and reference document",
-   "url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-force-of-law-notice-and-reference-document",
-   "published": "2026-12-15T08:41:30Z",
-   "kind": "regulation",
-   "orgs": [
-    "HMRC",
-    "HMT"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "National protocol to safeguard care-experienced children and young people from criminalisation",
-   "url": "https://www.gov.uk/government/publications/national-protocol-to-safeguard-care-experienced-children-and-young-people-from-criminalisation",
-   "published": "2026-12-15T08:00:01Z",
-   "kind": "statutory_guidance",
-   "orgs": [
-    "MOJ",
-    "DfE",
-    "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "CDS RUSI Lecture: Establishing reality and offering hope",
-   "url": "https://www.gov.uk/government/speeches/cds-rusi-lecture-establishing-reality-and-offering-hope",
-   "published": "2026-12-14T19:45:43Z",
-   "kind": "speech",
-   "orgs": [
-    "MOD"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Chad travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/chad",
-   "published": "2026-12-14T16:38:42Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "africa"
-   ],
-   "countries": [
-    "Chad"
-   ]
-  },
-  {
-   "title": "We urge Russia to demonstrate genuine commitment to peace by accepting a full ceasefire and engaging meaningfully in negotiations: UK statement at the UN Security Council",
-   "url": "https://www.gov.uk/government/speeches/we-urge-russia-to-demonstrate-genuine-commitment-to-peace-by-accepting-a-full-ceasefire-and-engaging-meaningfully-in-negotiations-uk-statement-at-the-",
-   "published": "2026-12-14T16:33:57Z",
-   "kind": "speech",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "europe_eurasia",
-    "global"
-   ],
-   "countries": [
-    "Russia",
-    "Ukraine",
-    "United Kingdom",
-    "United Nations"
-   ]
-  },
-  {
-   "title": "Backing your business: Small Business Plan one year on",
-   "url": "https://www.gov.uk/government/publications/backing-your-business-small-business-plan-one-year-on",
-   "published": "2026-12-14T16:23:04Z",
-   "kind": "policy_paper",
-   "orgs": [
-    "DBT"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "New powers to detect, deter and defeat hostile drones",
-   "url": "https://www.gov.uk/government/news/new-powers-to-detect-deter-and-defeat-hostile-drones",
-   "published": "2026-12-14T16:11:59Z",
-   "kind": "press_release",
-   "orgs": [
-    "MOD"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "‘Made in Derby’ nuclear reactors get £600 million boost",
-   "url": "https://www.gov.uk/government/news/made-in-derby-nuclear-reactors-get-600-million-boost--2",
-   "published": "2026-12-14T16:11:00Z",
-   "kind": "press_release",
-   "orgs": [
-    "MOD",
-    "DNE"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Terrorism (Protection of Premises) Act 2025: non-compliance penalties",
-   "url": "https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-2025-non-compliance-penalties",
-   "published": "2026-12-14T15:59:48Z",
-   "kind": "guidance",
-   "orgs": [
-    "Home Office",
-    "SIA"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Maldives travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/maldives",
-   "published": "2026-12-14T15:49:14Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Bangladesh travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/bangladesh",
-   "published": "2026-12-14T15:42:13Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "asia_pacific"
-   ],
-   "countries": [
-    "Bangladesh"
-   ]
-  },
-  {
-   "title": "Treasury minutes progress report",
-   "url": "https://www.gov.uk/government/collections/treasury-minutes-progress-report",
-   "published": "2026-12-14T15:28:37Z",
-   "kind": "document_collection",
-   "orgs": [
-    "HMT"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Treasury Minutes progress report – December 2026",
-   "url": "https://www.gov.uk/government/publications/treasury-minutes-progress-report-december-2026",
-   "published": "2026-12-14T15:28:31Z",
-   "kind": "policy_paper",
-   "orgs": [
-    "HMT"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "UK Statement for the Interactive Dialogue on the High Commissioner’s Oral Update on Ukraine",
-   "url": "https://www.gov.uk/government/speeches/uk-statement-for-the-interactive-dialogue-on-the-high-commissioners-oral-update-on-ukraine",
-   "published": "2026-12-14T15:25:28Z",
-   "kind": "speech",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Ukraine",
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Naoero travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/naoero",
-   "published": "2026-12-14T15:18:22Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "New UK Special Representative for Syria appointed: Rosy Cave",
-   "url": "https://www.gov.uk/government/news/new-uk-special-representative-for-syria-appointed-rosy-cave",
-   "published": "2026-12-14T12:46:00Z",
-   "kind": "press_release",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia",
-    "mena"
-   ],
-   "countries": [
-    "United Kingdom",
-    "Syria"
-   ]
-  },
-  {
-   "title": "Memorial to be built to honour victims and survivors of terrorism",
-   "url": "https://www.gov.uk/government/news/memorial-to-be-built-to-honour-victims-and-survivors-of-terrorism",
-   "published": "2026-12-14T12:45:39Z",
-   "kind": "press_release",
-   "orgs": [
-    "Home Office"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Thousands to receive confirmation of £150 Warm Home Discount",
-   "url": "https://www.gov.uk/government/news/thousands-to-receive-confirmation-of-150-warm-home-discount",
-   "published": "2026-12-14T12:17:53Z",
-   "kind": "press_release",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Our governance - Foreign, Commonwealth & Development Office",
-   "url": "https://www.gov.uk/government/organisations/foreign-commonwealth-development-office/about/our-governance",
-   "published": "2026-12-14T12:09:23Z",
-   "kind": "our_governance",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "National DNA Database documents",
-   "url": "https://www.gov.uk/government/collections/dna-database-documents",
-   "published": "2026-12-14T11:30:11Z",
-   "kind": "document_collection",
-   "orgs": [
-    "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Forensic Information Databases Strategy Board annual report 2025 to 2026",
-   "url": "https://www.gov.uk/government/publications/forensic-information-databases-strategy-board-annual-report-2025-to-2026",
-   "published": "2026-12-14T11:29:00Z",
-   "kind": "corporate_report",
-   "orgs": [
-    "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "PACE Code B 2026",
-   "url": "https://www.gov.uk/government/publications/pace-code-b-2026",
-   "published": "2026-12-14T11:12:42Z",
-   "kind": "policy_paper",
-   "orgs": [
-    "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "UK armed forces biannual diversity statistics: October 2026",
-   "url": "https://www.gov.uk/government/statistics/announcements/uk-armed-forces-biannual-diversity-statistics-october-2026",
-   "published": "2026-12-14T11:10:14Z",
-   "kind": "national_statistics_announcement",
-   "orgs": [
-    "MOD"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Progress report on freedom of religion or belief",
-   "url": "https://www.gov.uk/government/publications/progress-report-on-freedom-of-religion-or-belief",
-   "published": "2026-12-14T11:00:01Z",
-   "kind": "corporate_report",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Denmark: funeral directors",
-   "url": "https://www.gov.uk/government/publications/denmark-list-of-funeral-directors",
-   "published": "2026-12-14T10:35:02Z",
-   "kind": "guidance",
-   "orgs": [
-    "FCO",
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom",
-    "Denmark"
-   ]
-  },
-  {
-   "title": "Withdrawn MAA regulatory instructions (RI)",
-   "url": "https://www.gov.uk/government/publications/withdrawn-maa-regulatory-instructions-ri",
-   "published": "2026-12-14T10:13:19Z",
-   "kind": "regulation",
-   "orgs": [
-    "MOD",
-    "MAA"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "MAA regulatory instructions (RI)",
-   "url": "https://www.gov.uk/government/publications/maa-regulatory-instructions-ri",
-   "published": "2026-12-14T10:13:09Z",
-   "kind": "regulation",
-   "orgs": [
-    "MOD",
-    "MAA"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "The Fair Work Agency licensing standards for gangmasters",
-   "url": "https://www.gov.uk/guidance/the-fair-work-agency-licensing-standards-for-gangmasters",
-   "published": "2026-12-14T09:57:11Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "FWA",
-    "BIST",
-    "DBT"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "EU Settlement Scheme: caseworker guidance",
-   "url": "https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance",
-   "published": "2026-12-14T09:42:46Z",
-   "kind": "guidance",
-   "orgs": [
-    "Home Office",
-    "UKVI"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "European Union"
-   ]
-  },
-  {
-   "title": "Cyber: list of designations and sanctions notices",
-   "url": "https://www.gov.uk/guidance/cyber-list-of-designations-and-sanctions-notices",
-   "published": "2026-12-14T06:57:34Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [
-    "sanctions",
-    "cyber"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Cambodia: medical and dental services",
-   "url": "https://www.gov.uk/government/publications/cambodia-list-of-medical-and-dental-services--2",
-   "published": "2026-12-14T06:03:41Z",
-   "kind": "guidance",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia",
-    "asia_pacific"
-   ],
-   "countries": [
-    "United Kingdom",
-    "Cambodia"
-   ]
-  },
-  {
-   "title": "List of Charitable Organisations and Counsellors in Lebanon",
-   "url": "https://www.gov.uk/government/publications/shelters-for-women-in-lebanon",
-   "published": "2026-12-14T00:00:00Z",
-   "kind": "guidance",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "mena"
-   ],
-   "countries": [
-    "Lebanon"
-   ]
-  },
-  {
-   "title": "LGBT veterans: support and next steps",
-   "url": "https://www.gov.uk/government/collections/lgbt-veterans-support-and-next-steps",
-   "published": "2026-12-12T23:59:04Z",
-   "kind": "document_collection",
-   "orgs": [
-    "MOD",
-    "LGBT Veterans Independent Review"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Georgia travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/georgia",
-   "published": "2026-12-12T17:18:00Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Veterans of the LGBT Ban: non-financial restorative measures",
-   "url": "https://www.gov.uk/government/publications/lgbt-veterans-apply-for-restorative-measures",
-   "published": "2026-12-12T11:59:01Z",
-   "kind": "guidance",
-   "orgs": [
-    "MOD"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Pre-1967 LGBT veterans: restorative measures",
-   "url": "https://www.gov.uk/government/publications/pre-1967-lgbt-veterans-apply-for-restorative-measures",
-   "published": "2026-12-12T11:59:01Z",
-   "kind": "guidance",
-   "orgs": [
-    "MOD"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Veterans of the LGBT Ban: Financial Recognition Scheme",
-   "url": "https://www.gov.uk/government/publications/veterans-of-the-lgbt-ban-financial-recognition-scheme",
-   "published": "2026-12-12T11:59:01Z",
-   "kind": "guidance",
-   "orgs": [
-    "MOD"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Serbia travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/serbia",
-   "published": "2026-12-12T09:46:47Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Serbia"
-   ]
-  },
-  {
-   "title": "The United Kingdom will continue working with Syria and international partners to help secure a stable, prosperous and peaceful future for all Syrians: UK statement at the UN Security Council",
-   "url": "https://www.gov.uk/government/speeches/the-united-kingdom-will-continue-working-with-syria-and-international-partners-to-help-secure-a-stable-prosperous-and-peaceful-future-for-all-syrians-",
-   "published": "2026-12-11T22:00:00Z",
-   "kind": "speech",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia",
-    "mena",
-    "global"
-   ],
-   "countries": [
-    "United Kingdom",
-    "Syria",
-    "United Nations"
-   ]
-  },
-  {
-   "title": "Change of British High Commissioner to Pakistan: Dr Richard Montgomery CMG",
-   "url": "https://www.gov.uk/government/news/change-of-british-high-commissioner-to-pakistan-dr-richard-montgomery-cmg",
-   "published": "2026-12-11T21:02:00Z",
-   "kind": "press_release",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia",
-    "asia_pacific"
-   ],
-   "countries": [
-    "United Kingdom",
-    "Pakistan"
-   ]
-  },
-  {
-   "title": "We welcome the UN Office for Central Africa's efforts to support credible and inclusive elections: UK statement at the UN Security Council",
-   "url": "https://www.gov.uk/government/speeches/we-welcome-the-un-office-for-central-africas-efforts-to-support-credible-and-inclusive-elections-uk-statement-at-the-un-security-council",
-   "published": "2026-12-11T17:56:46Z",
-   "kind": "speech",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [
-    "politics"
-   ],
-   "regions": [
-    "europe_eurasia",
-    "global"
-   ],
-   "countries": [
-    "United Kingdom",
-    "United Nations"
-   ]
-  },
-  {
-   "title": "14th India - UK Economic and Financial Dialogue",
-   "url": "https://www.gov.uk/government/publications/14th-india-uk-economic-and-financial-dialogue",
-   "published": "2026-12-11T17:15:00Z",
-   "kind": "policy_paper",
-   "orgs": [
-    "HMT"
-   ],
-   "themes": [
-    "trade"
-   ],
-   "regions": [
-    "europe_eurasia",
-    "asia_pacific"
-   ],
-   "countries": [
-    "United Kingdom",
-    "India"
-   ]
-  },
-  {
-   "title": "UK joins nine other nations in Norway to discuss space security",
-   "url": "https://www.gov.uk/government/news/uk-joins-nine-other-nations-in-norway-to-discuss-space-security",
-   "published": "2026-12-11T14:57:11Z",
-   "kind": "news_story",
-   "orgs": [
-    "MOD"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom",
-    "Norway"
-   ]
-  },
-  {
-   "title": "Individuals referred to Prevent: to March 2026",
-   "url": "https://www.gov.uk/government/statistics/announcements/individuals-referred-to-prevent-to-march-2026",
-   "published": "2026-12-11T14:45:30Z",
-   "kind": "official_statistics_announcement",
-   "orgs": [
-    "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Open general export licences (OGELs)",
-   "url": "https://www.gov.uk/government/collections/open-general-export-licences-ogels",
-   "published": "2026-12-11T14:28:55Z",
-   "kind": "document_collection",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Data sharing agreement between the IOPC and MILLWEC",
-   "url": "https://www.gov.uk/government/publications/data-sharing-agreement-between-the-iopc-and-millwec",
-   "published": "2026-12-11T13:09:48Z",
-   "kind": "guidance",
-   "orgs": [
-    "Home Office",
-    "IOPC"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "VAT Treatment of Taxi and Private Hire Vehicle Operators",
-   "url": "https://www.gov.uk/government/consultations/vat-treatment-of-taxi-and-private-hire-vehicle-operators",
-   "published": "2026-12-11T13:09:08Z",
-   "kind": "open_consultation",
-   "orgs": [
-    "HMT"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Immigration Rules archive: 9 December 2026 to 9 December 2026",
-   "url": "https://www.gov.uk/government/publications/immigration-rules-archive-9-december-2026-to-9-december-2026",
-   "published": "2026-12-11T13:03:42Z",
-   "kind": "guidance",
-   "orgs": [
-    "Home Office",
-    "UKVI"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "DAO policies",
-   "url": "https://www.gov.uk/government/publications/dao-policies",
-   "published": "2026-12-11T13:01:27Z",
-   "kind": "guidance",
-   "orgs": [
-    "MOD"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Appealing a civil monetary penalty for a breach of trade sanctions",
-   "url": "https://www.gov.uk/guidance/appealing-a-civil-monetary-penalty-for-a-breach-of-trade-sanctions",
-   "published": "2026-12-11T12:27:29Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "BIST",
-    "DBT",
-    "OTSI"
-   ],
-   "themes": [
-    "sanctions"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "UK strategic export controls",
-   "url": "https://www.gov.uk/guidance/uk-strategic-export-controls",
-   "published": "2026-12-11T11:28:30Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "ECJU",
-    "DBT",
-    "BIST"
-   ],
-   "themes": [
-    "sanctions"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Independent Review of Disclosure and Fraud Offences",
-   "url": "https://www.gov.uk/government/collections/independent-review-of-disclosure-and-fraud-offences",
-   "published": "2026-12-11T10:13:39Z",
-   "kind": "document_collection",
-   "orgs": [
-    "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Tackling Fraud in the Digital Age: interim response",
-   "url": "https://www.gov.uk/government/publications/tackling-fraud-in-the-digital-age",
-   "published": "2026-12-11T10:04:00Z",
-   "kind": "policy_paper",
-   "orgs": [
-    "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "PFI Centre of Excellence",
-   "url": "https://www.gov.uk/government/collections/public-private-partnerships",
-   "published": "2026-12-11T09:15:07Z",
-   "kind": "document_collection",
-   "orgs": [
-    "NISTA",
-    "HMT"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Energy codes: Retail Energy Code final designation",
-   "url": "https://www.gov.uk/government/publications/energy-codes-retail-energy-code-final-designation",
-   "published": "2026-12-11T09:00:07Z",
-   "kind": "notice",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [
-    "sanctions"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "£3.85 billion deal to back 1,200 jobs and keep RAF Typhoons ready to fly, fight and defend the UK",
-   "url": "https://www.gov.uk/government/news/385-billion-deal-to-back-1200-jobs-and-keep-raf-typhoons-ready-to-fly-fight-and-defend-the-uk",
-   "published": "2026-12-11T00:01:00Z",
-   "kind": "press_release",
-   "orgs": [
-    "MOD",
-    "NA"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "First phase of the Earned Settlement framework impact assessment",
-   "url": "https://www.gov.uk/government/publications/first-phase-of-the-earned-settlement-framework-impact-assessment",
-   "published": "2026-12-10T17:35:00Z",
-   "kind": "research",
-   "orgs": [
-    "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Taking part in the UK Emissions Trading Scheme markets",
-   "url": "https://www.gov.uk/government/publications/taking-part-in-the-uk-emissions-trading-scheme-markets",
-   "published": "2026-12-10T17:15:00Z",
-   "kind": "guidance",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [
-    "climate"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "New UK-India mayoral partnership for West Midlands to bring investment and growth",
-   "url": "https://www.gov.uk/government/news/new-uk-india-mayoral-partnership-for-west-midlands-to-bring-investment-and-growth",
-   "published": "2026-12-10T16:14:58Z",
-   "kind": "news_story",
-   "orgs": [
-    "HMT"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Non-human primates supply: post-transition arrangements",
-   "url": "https://www.gov.uk/government/publications/non-human-primates-supply-post-transition-arrangements",
-   "published": "2026-12-10T15:42:31Z",
-   "kind": "correspondence",
-   "orgs": [
-    "Home Office",
-    "ASC"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Ukrainian nationals in the UK: visa support",
-   "url": "https://www.gov.uk/guidance/ukrainian-nationals-in-the-uk-visa-support",
-   "published": "2026-12-10T15:40:27Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "UKVI",
-    "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Ukraine",
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "UK visa support for Ukrainian nationals",
-   "url": "https://www.gov.uk/guidance/support-for-family-members-of-british-nationals-in-ukraine-and-ukrainian-nationals-in-ukraine-and-the-uk",
-   "published": "2026-12-10T15:40:16Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "UKVI",
-    "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Ukraine",
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Trade and investment factsheets: latest update",
-   "url": "https://www.gov.uk/government/statistics/announcements/trade-and-investment-factsheets-latest-update--5",
-   "published": "2026-12-10T14:44:26Z",
-   "kind": "official_statistics_announcement",
-   "orgs": [
-    "DBT",
-    "BIST"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "MAA course dates information",
-   "url": "https://www.gov.uk/government/publications/maa-course-date-information",
-   "published": "2026-12-10T14:22:18Z",
-   "kind": "guidance",
-   "orgs": [
-    "MOD",
-    "MAA"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Apache drone 'loyal wingmen' to be delivered by Anduril UK as Defence signs latest uncrewed contract",
-   "url": "https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract",
-   "published": "2026-12-10T14:15:00Z",
-   "kind": "press_release",
-   "orgs": [
-    "MOD"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "The education of service children overseas (JSP 342)",
-   "url": "https://www.gov.uk/government/publications/the-education-of-service-children-jsp-342",
-   "published": "2026-12-10T13:25:27Z",
-   "kind": "guidance",
-   "orgs": [
-    "MOD"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "UK support to Ukraine: factsheet",
-   "url": "https://www.gov.uk/government/publications/uk-support-to-ukraine-factsheet",
-   "published": "2026-12-10T13:01:00Z",
-   "kind": "guidance",
-   "orgs": [
-    "FCDO",
-    "MOD",
-    "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Russia",
-    "Ukraine",
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Mutual ownership: a guide for businesses",
-   "url": "https://www.gov.uk/guidance/mutual-ownership-a-guide-for-businesses",
-   "published": "2026-12-10T12:13:00Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "BIST",
-    "HMT"
    ],
    "themes": [],
    "regions": [
@@ -2506,84 +2531,84 @@
  "attention": [
   {
    "country": "United States",
-   "news_7d": 453,
-   "contributions": 138,
+   "news_7d": 458,
+   "contributions": 140,
    "debates": 1,
    "statements": 2
   },
   {
    "country": "Ukraine",
-   "news_7d": 260,
-   "contributions": 188,
+   "news_7d": 267,
+   "contributions": 193,
    "debates": 3,
    "statements": 4
   },
   {
-   "country": "Russia",
-   "news_7d": 256,
-   "contributions": 138,
-   "debates": 0,
-   "statements": 2
-  },
-  {
    "country": "Israel",
-   "news_7d": 252,
-   "contributions": 73,
+   "news_7d": 265,
+   "contributions": 74,
    "debates": 1,
    "statements": 0
   },
   {
-   "country": "China",
-   "news_7d": 143,
-   "contributions": 128,
-   "debates": 1,
-   "statements": 2
-  },
-  {
-   "country": "Iran",
-   "news_7d": 136,
-   "contributions": 82,
+   "country": "Russia",
+   "news_7d": 263,
+   "contributions": 141,
    "debates": 0,
    "statements": 2
   },
   {
+   "country": "China",
+   "news_7d": 139,
+   "contributions": 129,
+   "debates": 1,
+   "statements": 2
+  },
+  {
    "country": "Palestine",
-   "news_7d": 125,
+   "news_7d": 132,
    "contributions": 75,
    "debates": 1,
    "statements": 1
   },
   {
+   "country": "Iran",
+   "news_7d": 125,
+   "contributions": 83,
+   "debates": 0,
+   "statements": 2
+  },
+  {
    "country": "France",
-   "news_7d": 107,
+   "news_7d": 117,
    "contributions": 84,
    "debates": 0,
    "statements": 2
   },
   {
    "country": "G7 / G20",
-   "news_7d": 92,
+   "news_7d": 109,
    "contributions": 0,
    "debates": 0,
    "statements": 0
   },
   {
    "country": "India",
-   "news_7d": 82,
+   "news_7d": 93,
    "contributions": 40,
    "debates": 0,
    "statements": 0
   },
   {
    "country": "Yemen",
-   "news_7d": 70,
+   "news_7d": 62,
    "contributions": 5,
    "debates": 0,
    "statements": 1
   },
   {
    "country": "Nigeria",
-   "news_7d": 63,
+   "news_7d": 59,
    "contributions": 16,
    "debates": 0,
    "statements": 0
@@ -2605,7 +2630,7 @@
   {
    "term": "energy security",
    "theme": "energy",
-   "contributions": 140,
+   "contributions": 142,
    "debates": 1
   },
   {
@@ -2635,11 +2660,41 @@
   {
    "term": "nuclear deterrent",
    "theme": "nuclear",
-   "contributions": 18,
+   "contributions": 19,
    "debates": 0
   }
  ],
  "speeches": [
+  {
+   "issue": "energy security",
+   "member": "Louise Haigh",
+   "party": "",
+   "house": "Commons",
+   "date": "2026-12-16",
+   "debate": "Engagements",
+   "text": "I thank my hon. Friend for the work that he does on this important issue, especially in his capacity as Chair of the Energy Security and Net Zero Committee. As he has said, greater public control over the essentials on which we all rely, particularly energy,…",
+   "url": "https://hansard.parliament.uk/Commons/2026-12-16/debates/A248E49E-7FD7-4327-8362-22C1A86DC291"
+  },
+  {
+   "issue": "energy security",
+   "member": "Bill Esterson",
+   "party": "Lab",
+   "house": "Commons",
+   "date": "2026-12-16",
+   "debate": "Engagements",
+   "text": "Q2. Merry Christmas, Mr Speaker. Privatisation of the public utilities has failed to deliver the improvements in infrastructure that were promised by the Conservatives when they privatised them, and that is especially true of the electricity grid. Will my…",
+   "url": "https://hansard.parliament.uk/Commons/2026-12-16/debates/A248E49E-7FD7-4327-8362-22C1A86DC291"
+  },
+  {
+   "issue": "nuclear deterrent",
+   "member": "Melanie Ward",
+   "party": "Melanie Ward",
+   "house": "Commons",
+   "date": "2026-12-16",
+   "debate": "Scotland’s Economy",
+   "text": "It is a pleasure to serve under your chairship, Mr Dowd. I thank the hon. Member for Aberdeen South (Douglas Lumsden) for securing this important debate; I welcome the opportunity to respond for the Government. We have heard a range of views from Opposition…",
+   "url": "https://hansard.parliament.uk/Commons/2026-12-16/debates/41ED9476-4657-4CB6-A2EC-549ED596C24E"
+  },
   {
    "issue": "cyber attack",
    "member": "Kanishka Narayan",
@@ -2909,36 +2964,6 @@
    "debate": "Critical Energy Infrastructure Security",
    "text": "This cyber-attack by Russia is hugely concerning and will rightly concern my residents in my constituency of Harlow. Does the Minister agree that this cyber-attack shows the evolving threat that Russia poses to our national security, and will he join me in…",
    "url": "https://hansard.parliament.uk/Commons/2026-12-14/debates/07EE920B-6A71-4946-930E-46285D30FB61"
-  },
-  {
-   "issue": "cyber attack",
-   "member": "Lord Pitt-Watson",
-   "party": "Lab",
-   "house": "Lords",
-   "date": "2026-12-14",
-   "debate": "National Savings and Investments",
-   "text": "To be clear, all the money in NS&I is guaranteed by the Government, and it has a programme of resistance to cyber attack. On the transformation programme, which has to do with the information system, a new sponsorship and oversight board has been put in…",
-   "url": "https://hansard.parliament.uk/Lords/2026-12-14/debates/4D36DA70-DAA2-4F99-A1E5-49EAA40FDE06"
-  },
-  {
-   "issue": "cyber attack",
-   "member": "Baroness Kramer",
-   "party": "LD",
-   "house": "Lords",
-   "date": "2026-12-14",
-   "debate": "National Savings and Investments",
-   "text": "My Lords, I am also a customer of NS&I. This chain of events is an example of the havoc that has been wrought by inadequacies in a past generation of technology. With NS&I now shifting very much into digital and online, what assurances do we have that there…",
-   "url": "https://hansard.parliament.uk/Lords/2026-12-14/debates/4D36DA70-DAA2-4F99-A1E5-49EAA40FDE06"
-  },
-  {
-   "issue": "cyber attack",
-   "member": "Anna Sabine",
-   "party": "LD",
-   "house": "Commons",
-   "date": "2026-12-14",
-   "debate": "Cyber Security and Resilience  (Network and Information Systems) Bill",
-   "text": "Last month, public-facing DWP services were taken offline after an AI-enabled attack, and today we have heard that Russia was almost certainly behind the cyber-attack on our energy sector in June. It is increasingly clear that cyber-attacks are putting our…",
-   "url": "https://hansard.parliament.uk/Commons/2026-12-14/debates/19EAF151-9B3D-4D88-8D63-CE480831E680"
   }
  ]
 }
