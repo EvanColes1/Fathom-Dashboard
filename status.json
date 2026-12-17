@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-17T10:01:19.719413+00:00",
+ "updated": "2026-12-17T11:55:25.760367+00:00",
  "feeds": [
   {
    "name": "BBC World",
    "group": "World news",
    "ok": true,
-   "new": 10,
+   "new": 5,
    "note": ""
   },
   {
    "name": "Al Jazeera",
    "group": "World news",
    "ok": true,
-   "new": 25,
+   "new": 9,
    "note": ""
   },
   {
@@ -26,42 +26,42 @@
    "name": "France 24",
    "group": "World news",
    "ok": true,
-   "new": 6,
+   "new": 10,
    "note": ""
   },
   {
    "name": "DW",
    "group": "World news",
    "ok": true,
-   "new": 3,
+   "new": 1,
    "note": ""
   },
   {
    "name": "Euronews",
    "group": "World news",
    "ok": true,
-   "new": 8,
+   "new": 3,
    "note": ""
   },
   {
    "name": "NPR World",
    "group": "World news",
    "ok": true,
-   "new": 2,
+   "new": 1,
    "note": ""
   },
   {
    "name": "RFE/RL",
    "group": "Regional",
    "ok": true,
-   "new": 0,
+   "new": 2,
    "note": ""
   },
   {
    "name": "Kyiv Independent",
    "group": "Regional",
    "ok": true,
-   "new": 4,
+   "new": 0,
    "note": "via backup feed"
   },
   {
@@ -75,42 +75,42 @@
    "name": "Middle East Eye",
    "group": "Regional",
    "ok": true,
-   "new": 4,
+   "new": 7,
    "note": ""
   },
   {
    "name": "AllAfrica",
    "group": "Regional",
    "ok": true,
-   "new": 20,
+   "new": 10,
    "note": ""
   },
   {
    "name": "Americas Quarterly",
    "group": "Regional",
-   "ok": false,
+   "ok": true,
    "new": 0,
-   "note": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aamericasquarterly.org%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en"
+   "note": "via backup feed"
   },
   {
    "name": "Crisis Group",
    "group": "Think tank",
    "ok": true,
-   "new": 2,
+   "new": 3,
    "note": ""
   },
   {
    "name": "Chatham House",
    "group": "Think tank",
    "ok": true,
-   "new": 7,
+   "new": 8,
    "note": "via backup feed"
   },
   {
    "name": "RUSI",
    "group": "Think tank",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
@@ -124,7 +124,7 @@
    "name": "Carnegie",
    "group": "Think tank",
    "ok": true,
-   "new": 4,
+   "new": 3,
    "note": "via backup feed"
   },
   {
@@ -138,22 +138,22 @@
    "name": "Atlantic Council",
    "group": "Think tank",
    "ok": true,
-   "new": 7,
+   "new": 9,
    "note": ""
   },
   {
    "name": "War on the Rocks",
    "group": "Think tank",
    "ok": true,
-   "new": 5,
+   "new": 3,
    "note": ""
   },
   {
    "name": "OFAC and US Treasury sanctions",
    "group": "Sanctions",
-   "ok": false,
+   "ok": true,
    "new": 0,
-   "note": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=OFAC%20sanctions%20designates%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en"
+   "note": ""
   },
   {
    "name": "UK Financial Sanctions (OFSI)",
@@ -166,7 +166,7 @@
    "name": "OilPrice.com",
    "group": "Energy",
    "ok": true,
-   "new": 4,
+   "new": 1,
    "note": ""
   },
   {
@@ -194,28 +194,28 @@
    "name": "Splash247",
    "group": "Maritime",
    "ok": true,
-   "new": 10,
+   "new": 4,
    "note": ""
   },
   {
    "name": "The Maritime Executive",
    "group": "Maritime",
    "ok": true,
-   "new": 7,
+   "new": 0,
    "note": ""
   },
   {
    "name": "The Record",
    "group": "Cyber",
    "ok": true,
-   "new": 0,
+   "new": 2,
    "note": ""
   },
   {
    "name": "UNHCR News",
    "group": "Migration",
    "ok": true,
-   "new": 11,
+   "new": 6,
    "note": "via backup feed"
   },
   {
@@ -235,9 +235,9 @@
   {
    "name": "Bulletin of the Atomic Scientists",
    "group": "Nuclear",
-   "ok": false,
-   "new": 0,
-   "note": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Athebulletin.org%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "new": 4,
+   "note": "via backup feed"
   },
   {
    "name": "IAEA News",
@@ -260,8 +260,8 @@
   },
   {
    "name": "uk",
-   "ok": true,
-   "note": ""
+   "ok": false,
+   "note": "502 Server Error: Bad Gateway for url: https://www.legislation.gov.uk/uksi/2026/data.feed?title=sanctions"
   },
   {
    "name": "home",
