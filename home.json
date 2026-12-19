@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:38:41.615619+00:00",
+ "updated": "2026-12-19T09:23:32.721282+00:00",
  "government": "Labour",
  "articles": [
   {
@@ -10,12 +10,95 @@
    "source": "BBC Business",
    "group": "Economy news",
    "party_voice": "",
-   "published": "2026-12-18T23:01:42+00:00",
+   "published": "2026-12-19T09:01:46+00:00",
    "dateonly": false,
    "parties": [],
    "topics": [
     "Economy"
    ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "558a867e1203d30d",
+   "title": "Channel 4 in talks to offload stable of start-up stakes",
+   "summary": "Channel 4 is in talks to sell a portfolio of dozens of stakes in leading start-up companies as part of a cash-raising shake-up at the state-owned broadcaster.",
+   "url": "https://news.sky.com/story/channel-4-in-talks-to-offload-stable-of-start-up-stakes-13625552",
+   "source": "Sky News Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-19T08:13:00+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "5362c2de5d33ae7a",
+   "title": "Is it still affordable to study in Bristol?",
+   "summary": "Students explain how they cope with life one of the UK's least affordable places to rent.",
+   "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-19T07:20:07+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Housing"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "3d0677e5a9280abf",
+   "title": "Flat owners complain about 'unfair' service charges",
+   "summary": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
+   "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-19T07:12:39+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "597c14397aabf732",
+   "title": "The council chief, the consultant and the £5k 'culture-change' chat",
+   "summary": "Norfolk County Council is facing questions after Stephen Becsi flew from Australia to address staff.",
+   "url": "https://www.bbc.co.uk/news/articles/c9ly44y785nro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-19T06:40:47+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Elections"
+   ],
+   "tax": [],
+   "countries": [
+    "Australia"
+   ]
+  },
+  {
+   "id": "9d53c98144d09806",
+   "title": "Burnham vows extra police and new powers in anti-social behaviour clampdown",
+   "summary": "Andy Burnham has announced that extra police will be deployed to areas with high levels of anti-social behaviour.",
+   "url": "https://news.sky.com/story/andy-burnham-announces-extra-police-and-new-powers-to-clamp-down-on-anti-social-behaviour-13625529",
+   "source": "Sky News Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-19T02:29:00+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [],
    "tax": [],
    "countries": []
   },
@@ -15140,86 +15223,6 @@
    "topics": [],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "5068ff670598eb3c",
-   "title": "About 200 online platforms expected to be banned for under-16s",
-   "summary": "The ban is not expected to include messaging services such as WhatsApp or gaming sites like Roblox.",
-   "url": "https://www.independent.co.uk/news/uk/politics/government-ofcom-andy-burnham-reddit-b3098410.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-07T22:30:00+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "9b6061cc7899a539",
-   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-   "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-   "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-07T21:16:30+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "70af7a764fe21ffe",
-   "title": "Burnham: Russia will not break us apart",
-   "summary": "Burnham’s defiant message comes after Zelensky warned that Putin would try to crash Britain’s financial markets",
-   "url": "https://www.independent.co.uk/news/uk/politics/burnham-russia-ukraine-uk-disinformation-putin-b3098030.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-07T20:24:28+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "28d18f266d1918ac",
-   "title": "Debate on the impact of energy policy on the UK economy",
-   "summary": "A debate has been scheduled for 10 December 2026 on the impact of energy policy on the UK economy. The debate will be opened by Henry Tufnell MP.",
-   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12339/",
-   "source": "House of Commons Library",
-   "group": "Analysis",
-   "party_voice": "",
-   "published": "2026-12-07T18:46:56+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "0e8852cc6677f33b",
-   "title": "Peers reject call for Hillsborough Law duty of candour to cover MPs and Lords",
-   "summary": "The Public Office (Accountability) Bill aims to prevent cover-ups after the Hillsborough disaster.",
-   "url": "https://www.bbc.co.uk/news/articles/cwe854ze5pgmo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-07T17:57:57+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
   }
  ],
  "feeds": [
@@ -15241,14 +15244,14 @@
    "name": "Sky News Politics",
    "group": "News",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
@@ -15262,7 +15265,7 @@
    "name": "Sky News Business",
    "group": "Economy news",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
@@ -19053,7 +19056,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 195786,
+   "signatures": 197880,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -19062,7 +19065,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 184238,
+   "signatures": 184266,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -19071,7 +19074,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 133588,
+   "signatures": 133911,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -19080,7 +19083,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 118122,
+   "signatures": 118137,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -19089,7 +19092,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 117697,
+   "signatures": 117984,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -19098,7 +19101,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 108842,
+   "signatures": 108856,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -19107,7 +19110,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 100856,
+   "signatures": 100889,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": true,
@@ -19116,7 +19119,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 94564,
+   "signatures": 94622,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -19125,7 +19128,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 91449,
+   "signatures": 91580,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -19134,7 +19137,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 74063,
+   "signatures": 74145,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -19143,7 +19146,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 68099,
+   "signatures": 68110,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -19152,7 +19155,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 63300,
+   "signatures": 63367,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
