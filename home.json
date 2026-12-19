@@ -1,7 +1,100 @@
 {
- "updated": "2026-12-19T11:00:08.348800+00:00",
+ "updated": "2026-12-19T17:10:46.495995+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "67c47e74465f04f5",
+   "title": "Revealed: The 6 million hours wasted over Brexit red tape",
+   "summary": "Exclusive: Analysis of HMRC data by the Lib Dems comes as the government admits Brexit has ‘done more harm than good’ ahead of Andy Burnham’s plan to launch a national conversation on Britain’s relationship with the EU",
+   "url": "https://www.independent.co.uk/news/uk/politics/brexit-eu-uk-burnham-hmrc-trade-b3105665.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-19T16:14:39+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour",
+    "Liberal Democrat"
+   ],
+   "topics": [
+    "Europe"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "13d8e60719e60970",
+   "title": "Burnham reopens speculation about early general election as Labour MPs ‘circle date’",
+   "summary": "A number of Labour MPs told The Independent they still expect Andy Burnham to go to the country next year – and have already identified which day",
+   "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-general-election-date-labour-b3105671.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-19T15:48:14+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Elections"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "5cee670e303b96d9",
+   "title": "Less than half of voters back Burnham bid to abolish House of Lords",
+   "summary": "YouGov polling shows House of Lords reform is the second most unpopular proposal in the prime minister’s 10-year plan – but he is standing firm",
+   "url": "https://www.independent.co.uk/news/uk/politics/house-lords-burnham-palace-king-10-year-plan-b3105656.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-19T13:59:11+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Elections",
+    "Party leadership"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "bed10244243a4e45",
+   "title": "Burnham defends plans to abolish House of Lords - as 'rift' with palace denied",
+   "summary": "Prime Minister Andy Burnham has defended his plans to abolish the House of Lords insisting it is \"not a fully representative chamber\".",
+   "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580",
+   "source": "Sky News Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-19T12:06:00+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Party leadership"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "2ff4eb2a86af4380",
+   "title": "Nandy's business class flights to World Cup cost £25,000, BBC learns",
+   "summary": "The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.",
+   "url": "https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-19T11:30:36+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
   {
    "id": "016037987418bce7",
    "title": "Late Christmas shopping surge 'essential' says retail association",
@@ -15133,96 +15226,6 @@
    "topics": [],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "dae701a9a4862fb2",
-   "title": "Families face £300 higher bills if government does not act faster on gas heating, experts warn",
-   "summary": "The government has been told it ‘risks sleepwalking into a high-cost nightmare for households’ if it does not act faster",
-   "url": "https://www.independent.co.uk/news/uk/politics/heating-bills-gas-electric-renewable-b3097931.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-08T00:01:00+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Energy bills"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "f8048433fe993401",
-   "title": "Postponing Wales’s council tax revaluation would mean over 300,000 households continue to pay ‘too much’ tax",
-   "summary": "",
-   "url": "https://ifs.org.uk/articles/postponing-waless-council-tax-revaluation-would-mean-over-300000-households-continue-pay",
-   "source": "Institute for Fiscal Studies",
-   "group": "Tax and fiscal",
-   "party_voice": "",
-   "published": "2026-12-08T00:00:00+00:00",
-   "dateonly": true,
-   "parties": [],
-   "topics": [
-    "Tax and spending",
-    "Economy",
-    "Elections"
-   ],
-   "tax": [
-    "Council tax"
-   ],
-   "countries": []
-  },
-  {
-   "id": "c77e75cf2117bb49",
-   "title": "On declining fertility and its fiscal challenges: insights drawn from a fertility based four-epoch overlapping generations model",
-   "summary": "",
-   "url": "https://ifs.org.uk/publications/declining-fertility-and-its-fiscal-challenges-insights-drawn-fertility-based-four",
-   "source": "Institute for Fiscal Studies",
-   "group": "Tax and fiscal",
-   "party_voice": "",
-   "published": "2026-12-08T00:00:00+00:00",
-   "dateonly": true,
-   "parties": [],
-   "topics": [
-    "Tax and spending"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "6029136a6f70f8b7",
-   "title": "MPs back Burnham's EU reset bill as Brexit divisions return",
-   "summary": "MPs give the green light to a draft law to deliver deals unveiled by the prime minister last month.",
-   "url": "https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-07T23:15:11+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Party leadership",
-    "Europe"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "6727dcd882d80235",
-   "title": "Social media to be banned for under-16s from May",
-   "summary": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
-   "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-07T22:30:03+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
   }
  ],
  "feeds": [
@@ -15230,7 +15233,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
@@ -15244,14 +15247,14 @@
    "name": "Sky News Politics",
    "group": "News",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 0,
+   "new": 3,
    "note": ""
   },
   {
@@ -19056,7 +19059,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 198922,
+   "signatures": 203747,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -19065,7 +19068,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 184276,
+   "signatures": 184324,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -19074,7 +19077,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 134089,
+   "signatures": 134582,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -19083,7 +19086,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 118150,
+   "signatures": 118864,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -19092,7 +19095,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 118150,
+   "signatures": 118172,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -19101,7 +19104,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 108864,
+   "signatures": 108872,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -19110,7 +19113,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 100900,
+   "signatures": 100955,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": true,
@@ -19119,7 +19122,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 94646,
+   "signatures": 95124,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -19128,7 +19131,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 91606,
+   "signatures": 91732,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -19137,7 +19140,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 74189,
+   "signatures": 74306,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -19146,7 +19149,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 68116,
+   "signatures": 68148,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -19155,7 +19158,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 63393,
+   "signatures": 63529,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
