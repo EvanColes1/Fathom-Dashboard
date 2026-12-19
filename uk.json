@@ -1,7 +1,864 @@
 {
- "updated": "2026-12-18T11:37:59.617070+00:00",
- "since": "2026-11-18",
+ "updated": "2026-12-19T11:00:08.348800+00:00",
+ "since": "2026-11-19",
  "whitehall": [
+  {
+   "title": "Japan travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/japan",
+   "published": "2026-12-19T08:06:07Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "asia_pacific"
+   ],
+   "countries": [
+    "Japan"
+   ]
+  },
+  {
+   "title": "This resolution provides clarity on the timeline for UNIFIL’s withdrawal: UK Explanation of Vote at the UN Security Council",
+   "url": "https://www.gov.uk/government/speeches/this-resolution-provides-clarity-on-the-timeline-for-unifils-withdrawal-uk-explanation-of-vote-at-the-un-security-council",
+   "published": "2026-12-18T18:12:35Z",
+   "kind": "speech",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [
+    "politics"
+   ],
+   "regions": [
+    "europe_eurasia",
+    "global"
+   ],
+   "countries": [
+    "United Kingdom",
+    "United Nations"
+   ]
+  },
+  {
+   "title": "New crackdown on criminal gangs exploiting ports to smuggle drugs",
+   "url": "https://www.gov.uk/government/news/new-crackdown-on-criminal-gangs-exploiting-ports-to-smuggle-drugs",
+   "published": "2026-12-18T17:30:40Z",
+   "kind": "news_story",
+   "orgs": [
+    "Home Office"
+   ],
+   "themes": [
+    "maritime",
+    "politics"
+   ],
+   "regions": [
+    "global"
+   ],
+   "countries": [
+    "G7 / G20"
+   ]
+  },
+  {
+   "title": "Colombia travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/colombia",
+   "published": "2026-12-18T16:59:31Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "americas"
+   ],
+   "countries": [
+    "Colombia"
+   ]
+  },
+  {
+   "title": "France travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/france",
+   "published": "2026-12-18T16:35:32Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "France"
+   ]
+  },
+  {
+   "title": "Estonia travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/estonia",
+   "published": "2026-12-18T16:33:20Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Estonia"
+   ]
+  },
+  {
+   "title": "Switzerland travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/switzerland",
+   "published": "2026-12-18T16:33:16Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Switzerland"
+   ]
+  },
+  {
+   "title": "Denmark travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/denmark",
+   "published": "2026-12-18T16:33:01Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Denmark"
+   ]
+  },
+  {
+   "title": "Sweden travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/sweden",
+   "published": "2026-12-18T16:32:54Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Sweden"
+   ]
+  },
+  {
+   "title": "Czechia travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/czechia",
+   "published": "2026-12-18T16:32:40Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Czechia"
+   ]
+  },
+  {
+   "title": "Spain travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/spain",
+   "published": "2026-12-18T16:32:31Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Spain"
+   ]
+  },
+  {
+   "title": "Croatia travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/croatia",
+   "published": "2026-12-18T16:32:14Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Croatia"
+   ]
+  },
+  {
+   "title": "Bulgaria travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/bulgaria",
+   "published": "2026-12-18T16:31:55Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Bulgaria"
+   ]
+  },
+  {
+   "title": "Belgium travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/belgium",
+   "published": "2026-12-18T16:31:32Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Belgium"
+   ]
+  },
+  {
+   "title": "Slovenia travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/slovenia",
+   "published": "2026-12-18T16:31:09Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Slovenia"
+   ]
+  },
+  {
+   "title": "Austria travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/austria",
+   "published": "2026-12-18T16:31:04Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Austria"
+   ]
+  },
+  {
+   "title": "Slovakia travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/slovakia",
+   "published": "2026-12-18T16:30:28Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Slovakia"
+   ]
+  },
+  {
+   "title": "Romania travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/romania",
+   "published": "2026-12-18T16:29:52Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Romania"
+   ]
+  },
+  {
+   "title": "Italy travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/italy",
+   "published": "2026-12-18T16:29:45Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Italy"
+   ]
+  },
+  {
+   "title": "Iceland travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/iceland",
+   "published": "2026-12-18T16:29:34Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Iceland"
+   ]
+  },
+  {
+   "title": "Hungary travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/hungary",
+   "published": "2026-12-18T16:29:26Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Hungary"
+   ]
+  },
+  {
+   "title": "Greece travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/greece",
+   "published": "2026-12-18T16:29:08Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Greece"
+   ]
+  },
+  {
+   "title": "Germany travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/germany",
+   "published": "2026-12-18T16:28:56Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Germany"
+   ]
+  },
+  {
+   "title": "Portugal travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/portugal",
+   "published": "2026-12-18T16:28:30Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Portugal"
+   ]
+  },
+  {
+   "title": "Norway travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/norway",
+   "published": "2026-12-18T16:27:22Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Norway"
+   ]
+  },
+  {
+   "title": "Netherlands travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/netherlands",
+   "published": "2026-12-18T16:27:19Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Netherlands"
+   ]
+  },
+  {
+   "title": "Malta travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/malta",
+   "published": "2026-12-18T16:27:15Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Malta"
+   ]
+  },
+  {
+   "title": "Luxembourg travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/luxembourg",
+   "published": "2026-12-18T16:27:13Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Luxembourg"
+   ]
+  },
+  {
+   "title": "Lithuania travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/lithuania",
+   "published": "2026-12-18T16:27:10Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Lithuania"
+   ]
+  },
+  {
+   "title": "Liechtenstein travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/liechtenstein",
+   "published": "2026-12-18T16:27:07Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Poland travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/poland",
+   "published": "2026-12-18T16:26:16Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Poland"
+   ]
+  },
+  {
+   "title": "Latvia travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/latvia",
+   "published": "2026-12-18T16:26:15Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Latvia"
+   ]
+  },
+  {
+   "title": "Finland travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/finland",
+   "published": "2026-12-18T16:25:20Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Finland"
+   ]
+  },
+  {
+   "title": "Armed forces pensions",
+   "url": "https://www.gov.uk/guidance/pensions-and-compensation-for-veterans",
+   "published": "2026-12-18T16:23:35Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "MOD",
+    "VAPC",
+    "Veterans UK"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "EU Entry/Exit System",
+   "url": "https://www.gov.uk/guidance/eu-entryexit-system",
+   "published": "2026-12-18T16:22:49Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "FCDO",
+    "Cabinet Office"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom",
+    "European Union"
+   ]
+  },
+  {
+   "title": "Guatemala travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/guatemala",
+   "published": "2026-12-18T16:22:27Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "americas"
+   ],
+   "countries": [
+    "Guatemala"
+   ]
+  },
+  {
+   "title": "Defence support: bullying, harassment or discrimination",
+   "url": "https://www.gov.uk/guidance/defence-support-bullying-harassment-or-discrimination",
+   "published": "2026-12-18T16:07:49Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "FCDO workforce management information",
+   "url": "https://www.gov.uk/government/collections/fcdo-workforce-management-information",
+   "published": "2026-12-18T16:00:00Z",
+   "kind": "document_collection",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Modern Slavery: NRM cases awaiting a conclusive grounds decision: Dec 2026",
+   "url": "https://www.gov.uk/government/statistics/announcements/modern-slavery-nrm-cases-awaiting-a-conclusive-grounds-decision-dec-2026",
+   "published": "2026-12-18T15:05:00Z",
+   "kind": "official_statistics_announcement",
+   "orgs": [
+    "Home Office"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Specialised Committee on Citizens’ Rights",
+   "url": "https://www.gov.uk/government/collections/specialised-committee-on-citizens-rights",
+   "published": "2026-12-18T15:00:06Z",
+   "kind": "document_collection",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom",
+    "European Union"
+   ]
+  },
+  {
+   "title": "Domestic abuse protection orders and protection notices",
+   "url": "https://www.gov.uk/government/publications/domestic-abuse-protection-orders-and-protection-notices",
+   "published": "2026-12-18T14:57:21Z",
+   "kind": "statutory_guidance",
+   "orgs": [
+    "Home Office"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Women in Finance Charter",
+   "url": "https://www.gov.uk/government/publications/women-in-finance-charter",
+   "published": "2026-12-18T14:19:04Z",
+   "kind": "guidance",
+   "orgs": [
+    "HMT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Business case publications: collection",
+   "url": "https://www.gov.uk/government/collections/business-case-publications-collection",
+   "published": "2026-12-18T14:13:16Z",
+   "kind": "document_collection",
+   "orgs": [
+    "HMT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Registering under special circumstances: caseworker guidance",
+   "url": "https://www.gov.uk/government/publications/registration-as-a-british-citizen-in-special-circumstances",
+   "published": "2026-12-18T14:12:28Z",
+   "kind": "guidance",
+   "orgs": [
+    "Home Office",
+    "UKVI"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Energy reforms to restore public control to bring down bills",
+   "url": "https://www.gov.uk/government/news/energy-reforms-to-restore-public-control-to-bring-down-bills",
+   "published": "2026-12-18T14:00:41Z",
+   "kind": "press_release",
+   "orgs": [
+    "DESNZ"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Implementing the Plan to Make Work Pay and Employment Rights Act",
+   "url": "https://www.gov.uk/government/publications/implementing-the-plan-to-make-work-pay-and-employment-rights-act",
+   "published": "2026-12-18T14:00:00Z",
+   "kind": "policy_paper",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "DSA 03.OME Part 4: Major Accident Control Regulations (MACR) Guidance Material",
+   "url": "https://www.gov.uk/government/publications/dsa03ome-part-4-major-accident-control-regulations-macr",
+   "published": "2026-12-18T13:56:55Z",
+   "kind": "guidance",
+   "orgs": [
+    "MOD",
+    "DSA"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "DSA 03.OME Part 2: In-Service and Operational Safety Management of OME",
+   "url": "https://www.gov.uk/government/publications/dsa03-ome-part-2-in-service-and-operational-safety-management-of-ome",
+   "published": "2026-12-18T13:38:34Z",
+   "kind": "guidance",
+   "orgs": [
+    "MOD",
+    "DSA"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "DSA 03.OME Part 1: OME Acquisition",
+   "url": "https://www.gov.uk/government/publications/dsa03-ome-part-1-ome-acquisition",
+   "published": "2026-12-18T13:31:45Z",
+   "kind": "guidance",
+   "orgs": [
+    "MOD",
+    "DSA"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Service leavers' guide",
+   "url": "https://www.gov.uk/government/publications/service-leavers-pack",
+   "published": "2026-12-18T13:05:25Z",
+   "kind": "guidance",
+   "orgs": [
+    "MOD",
+    "Veterans UK"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Border Force seizes endangered species in wildlife crime crackdown",
+   "url": "https://www.gov.uk/government/news/border-force-seizes-endangered-species-in-wildlife-crime-crackdown",
+   "published": "2026-12-18T13:02:00Z",
+   "kind": "news_story",
+   "orgs": [
+    "Home Office",
+    "Border Force"
+   ],
+   "themes": [
+    "politics"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Treaties and memoranda of understandings: guidance on practice and procedures",
+   "url": "https://www.gov.uk/government/publications/treaties-and-mous-guidance-on-practice-and-procedures",
+   "published": "2026-12-18T12:11:53Z",
+   "kind": "guidance",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Veterans of the LGBT Ban: Financial Recognition Scheme",
+   "url": "https://www.gov.uk/government/publications/veterans-of-the-lgbt-ban-financial-recognition-scheme",
+   "published": "2026-12-18T12:11:44Z",
+   "kind": "guidance",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Open letter on Connections Reform Gate 2 Phase 2 reset",
+   "url": "https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset",
+   "published": "2026-12-18T12:00:03Z",
+   "kind": "correspondence",
+   "orgs": [
+    "DESNZ"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
   {
    "title": "Management of health and safety in defence – chapter 5: First aid (JSP 375, volume 1)",
    "url": "https://www.gov.uk/government/publications/management-of-health-and-safety-in-defence-chapter-5-first-aid-jsp-375-volume-1",
@@ -987,24 +1844,6 @@
    ]
   },
   {
-   "title": "Open general export licence (military goods, software and technology)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-military-goods--7",
-   "published": "2026-12-18T10:00:10Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
    "title": "Smart Secure Electricity Systems (SSES) Programme: first phase energy smart appliances regulations",
    "url": "https://www.gov.uk/government/consultations/smart-secure-electricity-systems-sses-programme-first-phase-energy-smart-appliances-regulations",
    "published": "2026-12-18T09:59:37Z",
@@ -1112,43 +1951,6 @@
    "countries": []
   },
   {
-   "title": "Lebanon: funeral directors",
-   "url": "https://www.gov.uk/government/publications/lebanon-funeral-directors",
-   "published": "2026-12-18T08:26:19Z",
-   "kind": "guidance",
-   "orgs": [
-    "FCO",
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia",
-    "mena"
-   ],
-   "countries": [
-    "United Kingdom",
-    "Lebanon"
-   ]
-  },
-  {
-   "title": "When someone dies in Lebanon",
-   "url": "https://www.gov.uk/government/publications/lebanon-bereavement-support",
-   "published": "2026-12-18T08:21:12Z",
-   "kind": "guidance",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia",
-    "mena"
-   ],
-   "countries": [
-    "United Kingdom",
-    "Lebanon"
-   ]
-  },
-  {
    "title": "Home Guard service questionnaire",
    "url": "https://www.gov.uk/government/publications/home-guard-service-questionnaire",
    "published": "2026-12-18T08:00:04Z",
@@ -1194,109 +1996,6 @@
    "countries": []
   },
   {
-   "title": "The United Kingdom remains committed to ensuring that UN peacekeeping is an effective tool for maintaining international peace and security: UK statement at the UN Security Council",
-   "url": "https://www.gov.uk/government/speeches/the-united-kingdom-remains-committed-to-ensuring-that-un-peacekeeping-is-an-effective-tool-for-maintaining-international-peace-and-security-uk-stateme",
-   "published": "2026-12-17T21:12:56Z",
-   "kind": "speech",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia",
-    "global"
-   ],
-   "countries": [
-    "United Kingdom",
-    "United Nations"
-   ]
-  },
-  {
-   "title": "Kyrgyzstan: information for victims of rape and sexual assault",
-   "url": "https://www.gov.uk/guidance/kyrgyzstan-information-for-victims-of-rape-and-sexual-assault",
-   "published": "2026-12-17T18:07:44Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Kyrgyzstan",
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Change of His Majesty’s Ambassador to Slovenia",
-   "url": "https://www.gov.uk/government/news/change-of-his-majestys-ambassador-to-slovenia",
-   "published": "2026-12-17T17:37:31Z",
-   "kind": "press_release",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Slovenia"
-   ]
-  },
-  {
-   "title": "Special Envoy speech on the UK Freedom of Religion or Belief (FoRB) Strategy progress report, December 2026",
-   "url": "https://www.gov.uk/government/speeches/special-envoy-speech-on-the-uk-freedom-of-religion-or-belief-forb-strategy-progress-report-december-2026",
-   "published": "2026-12-17T17:36:44Z",
-   "kind": "speech",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "We hope this can be a moment to reinvigorate the two-state solution and end the humanitarian crisis in Gaza: UK statement at the UN Security Council",
-   "url": "https://www.gov.uk/government/speeches/we-hope-this-can-be-a-moment-to-reinvigorate-the-two-state-solution-and-end-the-humanitarian-crisis-in-gaza-uk-statement-at-the-un-security-council",
-   "published": "2026-12-17T17:21:06Z",
-   "kind": "speech",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia",
-    "mena",
-    "global"
-   ],
-   "countries": [
-    "United Kingdom",
-    "Palestine",
-    "United Nations"
-   ]
-  },
-  {
-   "title": "Japan travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/japan",
-   "published": "2026-12-17T16:49:38Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "asia_pacific"
-   ],
-   "countries": [
-    "Japan"
-   ]
-  },
-  {
    "title": "Regional and local authority data on immigration groups",
    "url": "https://www.gov.uk/government/statistical-data-sets/immigration-system-statistics-regional-and-local-authority-data",
    "published": "2026-12-17T16:32:01Z",
@@ -1330,22 +2029,6 @@
    "countries": []
   },
   {
-   "title": "Paraguay travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/paraguay",
-   "published": "2026-12-17T16:07:34Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "americas"
-   ],
-   "countries": [
-    "Paraguay"
-   ]
-  },
-  {
    "title": "Temporary permission to stay for victims of human trafficking and slavery: caseworker guidance",
    "url": "https://www.gov.uk/government/publications/temporary-permission-to-stay-for-victims-of-human-trafficking-and-slavery-caseworker-guidance",
    "published": "2026-12-17T15:59:42Z",
@@ -1360,42 +2043,6 @@
    "countries": []
   },
   {
-   "title": "UK Freedom of Religion or Belief Strategy progress report: Minister Elmore's speech, December 2026",
-   "url": "https://www.gov.uk/government/speeches/uk-freedom-of-religion-or-belief-strategy-progress-report-minister-elmores-speech-december-2026",
-   "published": "2026-12-17T15:53:28Z",
-   "kind": "speech",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "The United Kingdom supports UNDOF's important work and welcomes the renewal of the mandate for another six months: UK Explanation of Vote at the UN Security Council",
-   "url": "https://www.gov.uk/government/speeches/the-united-kingdom-supports-undofs-important-work-and-welcomes-the-renewal-of-the-mandate-for-another-six-months-uk-explanation-of-vote-at-the-un-secu",
-   "published": "2026-12-17T15:41:12Z",
-   "kind": "speech",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [
-    "politics"
-   ],
-   "regions": [
-    "europe_eurasia",
-    "global"
-   ],
-   "countries": [
-    "United Kingdom",
-    "United Nations"
-   ]
-  },
-  {
    "title": "How we protected the UK and space in November 2026",
    "url": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-november-2026",
    "published": "2026-12-17T15:25:14Z",
@@ -1406,61 +2053,6 @@
     "MOD"
    ],
    "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Russia: list of designations and sanctions notices",
-   "url": "https://www.gov.uk/guidance/russia-list-of-designations-and-sanctions-notices",
-   "published": "2026-12-17T14:16:07Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [
-    "sanctions"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Russia",
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "ISIL (Da’esh) and Al-Qaida: list of designations and sanctions notices",
-   "url": "https://www.gov.uk/guidance/isil-daesh-and-al-qaida-list-of-designations-and-sanctions-notices",
-   "published": "2026-12-17T14:15:59Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [
-    "sanctions"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "The UK Sanctions List",
-   "url": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "published": "2026-12-17T14:15:47Z",
-   "kind": "guidance",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [
-    "sanctions"
-   ],
    "regions": [
     "europe_eurasia"
    ],
@@ -1581,10 +2173,10 @@
    "countries": []
   },
   {
-   "title": "Circular 014/2026: legislative controls on new drugs",
-   "url": "https://www.gov.uk/government/publications/circular-0142026-legislative-controls-on-new-drugs",
-   "published": "2026-12-17T13:41:59Z",
-   "kind": "correspondence",
+   "title": "Home Office circulars 2026",
+   "url": "https://www.gov.uk/government/collections/home-office-circulars-2026",
+   "published": "2026-12-17T13:41:38Z",
+   "kind": "document_collection",
    "orgs": [
     "Home Office"
    ],
@@ -1595,10 +2187,10 @@
    "countries": []
   },
   {
-   "title": "Home Office circulars 2026",
-   "url": "https://www.gov.uk/government/collections/home-office-circulars-2026",
-   "published": "2026-12-17T13:41:38Z",
-   "kind": "document_collection",
+   "title": "Circular 014/2026: legislative controls on new drugs",
+   "url": "https://www.gov.uk/government/publications/circular-0142026-legislative-controls-on-new-drugs",
+   "published": "2026-12-17T13:41:00Z",
+   "kind": "correspondence",
    "orgs": [
     "Home Office"
    ],
@@ -1774,20 +2366,6 @@
    "countries": []
   },
   {
-   "title": "FCDO annual report and accounts 2025 to 2026",
-   "url": "https://www.gov.uk/government/publications/fcdo-annual-report-and-accounts-2025-to-2026",
-   "published": "2026-12-17T11:29:04Z",
-   "kind": "corporate_report",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
    "title": "Energy Trends: UK total energy",
    "url": "https://www.gov.uk/government/statistics/total-energy-section-1-energy-trends",
    "published": "2026-12-17T11:22:31Z",
@@ -1836,22 +2414,6 @@
    ]
   },
   {
-   "title": "Nigeria travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/nigeria",
-   "published": "2026-12-17T10:43:21Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "africa"
-   ],
-   "countries": [
-    "Nigeria"
-   ]
-  },
-  {
    "title": "Keeping dialogue alive in a more dangerous Europe: UK statement to the OSCE",
    "url": "https://www.gov.uk/government/speeches/keeping-dialogue-alive-in-a-more-dangerous-europe-uk-statement-to-the-osce",
    "published": "2026-12-17T10:07:15Z",
@@ -1867,42 +2429,6 @@
    "countries": [
     "Ukraine",
     "United Kingdom"
-   ]
-  },
-  {
-   "title": "Russia continues to kill Ukrainian civilians and distort the reality of its aggression: UK statement to the OSCE",
-   "url": "https://www.gov.uk/government/speeches/russia-continues-to-kill-ukrainian-civilians-and-distort-the-reality-of-its-aggression-uk-statement-to-the-osce",
-   "published": "2026-12-17T10:05:26Z",
-   "kind": "speech",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Russia",
-    "Ukraine",
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Healthcare for UK nationals living in Portugal",
-   "url": "https://www.gov.uk/guidance/healthcare-in-portugal-including-madeira",
-   "published": "2026-12-17T10:02:08Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "DHSC",
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom",
-    "Portugal"
    ]
   },
   {
@@ -1934,552 +2460,6 @@
     "global"
    ],
    "countries": []
-  },
-  {
-   "title": "Annual domestic energy bills",
-   "url": "https://www.gov.uk/government/statistical-data-sets/annual-domestic-energy-price-statistics",
-   "published": "2026-12-17T09:30:17Z",
-   "kind": "statistical_data_set",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [
-    "energy"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Quarterly domestic energy switching statistics",
-   "url": "https://www.gov.uk/government/statistical-data-sets/quarterly-domestic-energy-switching-statistics",
-   "published": "2026-12-17T09:30:17Z",
-   "kind": "statistical_data_set",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [
-    "energy"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Prices of fuels purchased by major power producers",
-   "url": "https://www.gov.uk/government/statistical-data-sets/prices-of-fuels-purchased-by-major-power-producers",
-   "published": "2026-12-17T09:30:17Z",
-   "kind": "statistical_data_set",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Industrial energy price indices",
-   "url": "https://www.gov.uk/government/statistical-data-sets/industrial-energy-price-indices",
-   "published": "2026-12-17T09:30:17Z",
-   "kind": "statistical_data_set",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Gas and electricity prices in the non-domestic sector",
-   "url": "https://www.gov.uk/government/statistical-data-sets/gas-and-electricity-prices-in-the-non-domestic-sector",
-   "published": "2026-12-17T09:30:17Z",
-   "kind": "statistical_data_set",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [
-    "energy"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Quarterly domestic energy customer numbers",
-   "url": "https://www.gov.uk/government/statistical-data-sets/quarterly-domestic-energy-price-statistics",
-   "published": "2026-12-17T09:30:17Z",
-   "kind": "statistical_data_set",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [
-    "energy"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Comparisons of international road fuel prices",
-   "url": "https://www.gov.uk/government/statistical-data-sets/comparisons-of-international-road-fuel-prices",
-   "published": "2026-12-17T09:30:17Z",
-   "kind": "statistical_data_set",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "European Union"
-   ]
-  },
-  {
-   "title": "Monthly and annual prices of road fuels and petroleum products",
-   "url": "https://www.gov.uk/government/statistical-data-sets/oil-and-petroleum-products-monthly-statistics",
-   "published": "2026-12-17T09:30:16Z",
-   "kind": "statistical_data_set",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [
-    "energy"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Prices of fuels purchased by manufacturing industry",
-   "url": "https://www.gov.uk/government/statistical-data-sets/prices-of-fuels-purchased-by-manufacturing-industry",
-   "published": "2026-12-17T09:30:16Z",
-   "kind": "statistical_data_set",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Quarterly Energy Prices",
-   "url": "https://www.gov.uk/government/collections/quarterly-energy-prices",
-   "published": "2026-12-17T09:30:16Z",
-   "kind": "document_collection",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "International energy price comparison statistics",
-   "url": "https://www.gov.uk/government/collections/international-energy-price-comparisons",
-   "published": "2026-12-17T09:30:16Z",
-   "kind": "document_collection",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Road fuel and other petroleum product price statistics",
-   "url": "https://www.gov.uk/government/collections/road-fuel-and-other-petroleum-product-prices",
-   "published": "2026-12-17T09:30:16Z",
-   "kind": "document_collection",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Industrial energy price statistics",
-   "url": "https://www.gov.uk/government/collections/industrial-energy-prices",
-   "published": "2026-12-17T09:30:16Z",
-   "kind": "document_collection",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Domestic energy price statistics",
-   "url": "https://www.gov.uk/government/collections/domestic-energy-prices",
-   "published": "2026-12-17T09:30:16Z",
-   "kind": "document_collection",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Quarterly Energy Prices: December 2026",
-   "url": "https://www.gov.uk/government/statistics/quarterly-energy-prices-december-2026",
-   "published": "2026-12-17T09:30:16Z",
-   "kind": "national_statistics",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "UK armed forces biannual diversity statistics: index",
-   "url": "https://www.gov.uk/government/collections/uk-armed-forces-biannual-diversity-statistics-index",
-   "published": "2026-12-17T09:30:14Z",
-   "kind": "document_collection",
-   "orgs": [
-    "MOD"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Standards for official statistics published by DESNZ",
-   "url": "https://www.gov.uk/government/publications/standards-for-official-statistics-published-by-desnz",
-   "published": "2026-12-17T09:30:14Z",
-   "kind": "guidance",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Electricity statistics",
-   "url": "https://www.gov.uk/government/collections/electricity-statistics",
-   "published": "2026-12-17T09:30:14Z",
-   "kind": "document_collection",
-   "orgs": [
-    "DESNZ",
-    "BEIS"
-   ],
-   "themes": [
-    "energy"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Quarterly and annual load factors",
-   "url": "https://www.gov.uk/government/publications/quarterly-and-annual-load-factors",
-   "published": "2026-12-17T09:30:14Z",
-   "kind": "research",
-   "orgs": [
-    "DESNZ",
-    "BEIS"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "UK armed forces biannual diversity statistics: October 2026",
-   "url": "https://www.gov.uk/government/statistics/uk-armed-forces-biannual-diversity-statistics-october-2026",
-   "published": "2026-12-17T09:30:10Z",
-   "kind": "national_statistics",
-   "orgs": [
-    "MOD"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "User guide to: Individuals referred to Prevent",
-   "url": "https://www.gov.uk/government/publications/user-guide-to-individuals-referred-to-and-supported-through-the-prevent-programme-england-and-wales",
-   "published": "2026-12-17T09:30:10Z",
-   "kind": "guidance",
-   "orgs": [
-    "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Counter-terrorism statistics",
-   "url": "https://www.gov.uk/government/collections/counter-terrorism-statistics",
-   "published": "2026-12-17T09:30:10Z",
-   "kind": "document_collection",
-   "orgs": [
-    "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Individuals referred to and supported through the Prevent Programme statistics",
-   "url": "https://www.gov.uk/government/collections/individuals-referred-to-and-supported-through-the-prevent-programme-statistics",
-   "published": "2026-12-17T09:30:10Z",
-   "kind": "document_collection",
-   "orgs": [
-    "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Individuals referred to Prevent: to March 2026",
-   "url": "https://www.gov.uk/government/statistics/individuals-referred-to-prevent-to-march-2026",
-   "published": "2026-12-17T09:30:10Z",
-   "kind": "official_statistics",
-   "orgs": [
-    "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Energy Trends: UK renewables",
-   "url": "https://www.gov.uk/government/statistics/energy-trends-section-6-renewables",
-   "published": "2026-12-17T09:30:09Z",
-   "kind": "national_statistics",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "List of special feature articles by subject published in Energy Trends",
-   "url": "https://www.gov.uk/government/publications/list-of-special-feature-articles-by-subject-published-in-energy-trends",
-   "published": "2026-12-17T09:30:06Z",
-   "kind": "guidance",
-   "orgs": [
-    "DESNZ",
-    "BEIS"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Quarterly total energy data revisions",
-   "url": "https://www.gov.uk/government/publications/quarterly-total-energy-data-revisions",
-   "published": "2026-12-17T09:30:06Z",
-   "kind": "guidance",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Oil statistics",
-   "url": "https://www.gov.uk/government/collections/oil-statistics",
-   "published": "2026-12-17T09:30:06Z",
-   "kind": "document_collection",
-   "orgs": [
-    "DESNZ",
-    "BEIS"
-   ],
-   "themes": [
-    "energy"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Renewables statistics",
-   "url": "https://www.gov.uk/government/collections/renewables-statistics",
-   "published": "2026-12-17T09:30:06Z",
-   "kind": "document_collection",
-   "orgs": [
-    "DESNZ",
-    "BEIS"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Energy Trends articles",
-   "url": "https://www.gov.uk/government/collections/energy-trends-articles",
-   "published": "2026-12-17T09:30:06Z",
-   "kind": "document_collection",
-   "orgs": [
-    "DESNZ",
-    "BEIS"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Women in Defence Charter",
-   "url": "https://www.gov.uk/government/publications/women-in-defence-charter",
-   "published": "2026-12-17T09:28:34Z",
-   "kind": "policy_paper",
-   "orgs": [
-    "MOD"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "When someone dies in Tanzania",
-   "url": "https://www.gov.uk/guidance/when-someone-dies-in-tanzania",
-   "published": "2026-12-17T09:26:53Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia",
-    "africa"
-   ],
-   "countries": [
-    "United Kingdom",
-    "Tanzania"
-   ]
-  },
-  {
-   "title": "Crackdown on ‘honour’-based abuse accelerated",
-   "url": "https://www.gov.uk/government/news/crackdown-on-honour-based-abuse-accelerated",
-   "published": "2026-12-17T09:19:02Z",
-   "kind": "news_story",
-   "orgs": [
-    "Home Office"
-   ],
-   "themes": [
-    "politics"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Burkina Faso: information for victims of rape and sexual assault",
-   "url": "https://www.gov.uk/guidance/burkina-faso-information-for-victims-of-rape-and-sexual-assault",
-   "published": "2026-12-17T08:31:06Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia",
-    "africa"
-   ],
-   "countries": [
-    "United Kingdom",
-    "Burkina Faso"
-   ]
-  },
-  {
-   "title": "Benin: information for victims of rape and sexual assault",
-   "url": "https://www.gov.uk/guidance/benin-information-for-victims-of-rape-and-sexual-assault",
-   "published": "2026-12-17T08:28:54Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
   }
  ],
  "laws": [
@@ -2647,84 +2627,84 @@
  "attention": [
   {
    "country": "United States",
-   "news_7d": 485,
-   "contributions": 140,
+   "news_7d": 515,
+   "contributions": 133,
    "debates": 1,
    "statements": 1
   },
   {
    "country": "Ukraine",
-   "news_7d": 272,
-   "contributions": 214,
+   "news_7d": 284,
+   "contributions": 198,
    "debates": 3,
    "statements": 5
   },
   {
-   "country": "Russia",
-   "news_7d": 249,
-   "contributions": 166,
-   "debates": 0,
-   "statements": 2
-  },
-  {
    "country": "Israel",
-   "news_7d": 247,
+   "news_7d": 263,
    "contributions": 68,
    "debates": 1,
    "statements": 0
   },
   {
+   "country": "Russia",
+   "news_7d": 256,
+   "contributions": 159,
+   "debates": 0,
+   "statements": 2
+  },
+  {
    "country": "Palestine",
-   "news_7d": 147,
+   "news_7d": 166,
    "contributions": 73,
    "debates": 1,
    "statements": 1
   },
   {
    "country": "China",
-   "news_7d": 145,
-   "contributions": 128,
+   "news_7d": 160,
+   "contributions": 120,
    "debates": 1,
    "statements": 4
   },
   {
    "country": "Iran",
-   "news_7d": 134,
+   "news_7d": 147,
    "contributions": 85,
    "debates": 0,
    "statements": 3
   },
   {
-   "country": "France",
-   "news_7d": 122,
-   "contributions": 74,
-   "debates": 0,
-   "statements": 3
-  },
-  {
    "country": "G7 / G20",
-   "news_7d": 112,
+   "news_7d": 132,
    "contributions": 0,
    "debates": 0,
    "statements": 0
   },
   {
+   "country": "France",
+   "news_7d": 126,
+   "contributions": 65,
+   "debates": 0,
+   "statements": 3
+  },
+  {
    "country": "India",
-   "news_7d": 97,
-   "contributions": 43,
+   "news_7d": 92,
+   "contributions": 38,
    "debates": 0,
    "statements": 1
   },
   {
    "country": "Yemen",
-   "news_7d": 64,
+   "news_7d": 70,
    "contributions": 4,
    "debates": 0,
    "statements": 2
   },
   {
    "country": "Nigeria",
-   "news_7d": 63,
+   "news_7d": 69,
    "contributions": 15,
    "debates": 0,
    "statements": 1
@@ -2740,13 +2720,13 @@
   {
    "term": "sanctions",
    "theme": "sanctions",
-   "contributions": 116,
+   "contributions": 115,
    "debates": 4
   },
   {
    "term": "energy security",
    "theme": "energy",
-   "contributions": 137,
+   "contributions": 114,
    "debates": 0
   },
   {
@@ -2758,13 +2738,13 @@
   {
    "term": "critical minerals",
    "theme": "trade",
-   "contributions": 20,
+   "contributions": 14,
    "debates": 1
   },
   {
    "term": "cyber attack",
    "theme": "cyber",
-   "contributions": 59,
+   "contributions": 58,
    "debates": 1
   },
   {

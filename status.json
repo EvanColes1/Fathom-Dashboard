@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-19T09:23:32.721282+00:00",
+ "updated": "2026-12-19T11:00:08.348800+00:00",
  "feeds": [
   {
    "name": "BBC World",
    "group": "World news",
    "ok": true,
-   "new": 6,
+   "new": 0,
    "note": ""
   },
   {
    "name": "Al Jazeera",
    "group": "World news",
    "ok": true,
-   "new": 25,
+   "new": 4,
    "note": ""
   },
   {
@@ -33,14 +33,14 @@
    "name": "DW",
    "group": "World news",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
    "name": "Euronews",
    "group": "World news",
    "ok": true,
-   "new": 3,
+   "new": 1,
    "note": ""
   },
   {
@@ -54,35 +54,35 @@
    "name": "RFE/RL",
    "group": "Regional",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
    "name": "Kyiv Independent",
    "group": "Regional",
    "ok": true,
-   "new": 6,
+   "new": 2,
    "note": "via backup feed"
   },
   {
    "name": "The Diplomat",
    "group": "Regional",
    "ok": true,
-   "new": 6,
+   "new": 0,
    "note": ""
   },
   {
    "name": "Middle East Eye",
    "group": "Regional",
    "ok": true,
-   "new": 16,
+   "new": 3,
    "note": ""
   },
   {
    "name": "AllAfrica",
    "group": "Regional",
    "ok": true,
-   "new": 7,
+   "new": 9,
    "note": ""
   },
   {
@@ -96,14 +96,14 @@
    "name": "Crisis Group",
    "group": "Think tank",
    "ok": true,
-   "new": 2,
+   "new": 3,
    "note": ""
   },
   {
    "name": "Chatham House",
    "group": "Think tank",
    "ok": true,
-   "new": 3,
+   "new": 2,
    "note": "via backup feed"
   },
   {
@@ -124,7 +124,7 @@
    "name": "Carnegie",
    "group": "Think tank",
    "ok": true,
-   "new": 6,
+   "new": 5,
    "note": "via backup feed"
   },
   {
@@ -173,14 +173,14 @@
    "name": "IEA News",
    "group": "Energy",
    "ok": true,
-   "new": 3,
+   "new": 2,
    "note": ""
   },
   {
    "name": "Carbon Brief",
    "group": "Energy",
    "ok": true,
-   "new": 2,
+   "new": 3,
    "note": ""
   },
   {
@@ -193,9 +193,9 @@
   {
    "name": "Splash247",
    "group": "Maritime",
-   "ok": true,
+   "ok": false,
    "new": 0,
-   "note": ""
+   "note": "415 Client Error: Unsupported Media Type for url: https://splash247.com/feed/"
   },
   {
    "name": "The Maritime Executive",
@@ -215,7 +215,7 @@
    "name": "UNHCR News",
    "group": "Migration",
    "ok": true,
-   "new": 11,
+   "new": 8,
    "note": "via backup feed"
   },
   {
@@ -236,7 +236,7 @@
    "name": "Bulletin of the Atomic Scientists",
    "group": "Nuclear",
    "ok": true,
-   "new": 1,
+   "new": 2,
    "note": "via backup feed"
   },
   {
@@ -255,8 +255,8 @@
   },
   {
    "name": "energy",
-   "ok": true,
-   "note": ""
+   "ok": false,
+   "note": "403 Client Error: Forbidden for url: https://api.eia.gov/v2/seriesid/PET.RBRTE.D?api_key=4vdgcmQVdoLfbBvjmqfxmgmofJ1KPaAyhV9e0cbO"
   },
   {
    "name": "uk",
