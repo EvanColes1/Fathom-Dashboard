@@ -1,7 +1,79 @@
 {
- "updated": "2026-12-20T12:33:46.874898+00:00",
+ "updated": "2026-12-20T19:23:24.132720+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "54a84042517e3997",
+   "title": "Briefings against King over Lords plan must stop, says No 10",
+   "summary": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+   "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-20T19:08:49+00:00",
+   "dateonly": false,
+   "parties": [
+    "Conservative"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "0770bc9b6a4d9c5c",
+   "title": "NHS hospitals braced for 35,000 alcohol-related Christmas admissions",
+   "summary": "Former Labour frontbencher Jon Ashworth has teamed up with the Centre for Social Justice to launch an inquiry into alcohol misuse",
+   "url": "https://www.independent.co.uk/news/uk/politics/alcohol-admissions-nhs-csj-addiction-inquiry-b3105903.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-20T17:12:23+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "NHS and care"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "a57a5d66ab61df1a",
+   "title": "Voices: Andy Burnham has impaled himself on his concession to royal patronage",
+   "summary": "Editorial: Palace and politicians have suffered a collective rush of blood to the head",
+   "url": "https://www.independent.co.uk/voices/editorials/andy-burnham-palace-house-of-lords-editorial-b3105915.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-20T16:59:51+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "8fc53b24d4c39644",
+   "title": "Burnham handed plan to create 1m jobs and £150bn in new exports",
+   "summary": "Exclusive: Report by Independent Commission on Neighbourhoods (ICON), chaired by former Labour chief whip Baroness Hilary Armstrong, warns former industrial heartlands are being ignored",
+   "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-reindustrialisation-labour-10-year-plan-b3105845.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-20T14:44:50+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Economy"
+   ],
+   "tax": [],
+   "countries": []
+  },
   {
    "id": "71a49b8c4e43ff4c",
    "title": "Why MPs believe Christmas leftovers could reveal a solution for UK energy security",
@@ -16,23 +88,6 @@
    "topics": [
     "Housing"
    ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "54a84042517e3997",
-   "title": "Briefings against King over Lords plan must stop, says No 10",
-   "summary": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
-   "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-20T11:56:22+00:00",
-   "dateonly": false,
-   "parties": [
-    "Conservative"
-   ],
-   "topics": [],
    "tax": [],
    "countries": []
   },
@@ -15175,55 +15230,6 @@
    "topics": [],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "813c88c0133d4806",
-   "title": "CIL Appeal 1896917 — 07 October 26 — conversion to 4 flats",
-   "summary": "Conversion of dwellinghouse into 4 self-contained flats, alterations to front and rear fenestration, alteration to roof of first-floor side extension.",
-   "url": "https://www.gov.uk/government/publications/cil-appeal-1896917-07-october-26-conversion-to-4-flats",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "decision",
-   "party_voice": "",
-   "published": "2026-12-08T09:30:06Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "afd250cac53117bc",
-   "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
-   "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
-   "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-08T08:53:27+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "2810f3efa03a3691",
-   "title": "UK to send more Storm Shadow missiles to Ukraine",
-   "summary": "Andy Burnham announced that the latest tranche of UK-made Storm Shadow missiles would be delivered from January",
-   "url": "https://www.independent.co.uk/news/uk/politics/uk-ukraine-russia-storm-shadow-missile-b3098543.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-08T08:50:45+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "Ukraine"
-   ]
   }
  ],
  "feeds": [
@@ -15252,7 +15258,7 @@
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 1,
+   "new": 3,
    "note": ""
   },
   {
@@ -19057,7 +19063,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 214673,
+   "signatures": 217766,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -19066,7 +19072,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 184381,
+   "signatures": 184401,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -19075,7 +19081,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 135448,
+   "signatures": 135704,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -19084,7 +19090,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 120046,
+   "signatures": 120788,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -19093,7 +19099,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 118260,
+   "signatures": 118283,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -19102,7 +19108,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 108913,
+   "signatures": 108948,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -19111,7 +19117,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 101050,
+   "signatures": 101103,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": true,
@@ -19120,7 +19126,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 96427,
+   "signatures": 96614,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -19129,7 +19135,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 92087,
+   "signatures": 92229,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -19138,7 +19144,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 74608,
+   "signatures": 74716,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -19147,7 +19153,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 68880,
+   "signatures": 69132,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -19156,7 +19162,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 63964,
+   "signatures": 64300,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
