@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-20T11:10:32.247534+00:00",
+ "updated": "2026-12-20T12:33:46.874898+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "71a49b8c4e43ff4c",
+   "title": "Why MPs believe Christmas leftovers could reveal a solution for UK energy security",
+   "summary": "With Brits set to waste up to 270,000 tonnes of food over the festive period, MPs across political parties are backing plans to fuel millions of homes with so-called ‘green gas’ created from food and farm waste",
+   "url": "https://www.independent.co.uk/news/uk/politics/energy-security-green-gas-burnham-b3105884.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-20T12:15:15+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Housing"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "54a84042517e3997",
+   "title": "Briefings against King over Lords plan must stop, says No 10",
+   "summary": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
+   "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-20T11:56:22+00:00",
+   "dateonly": false,
+   "parties": [
+    "Conservative"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
   {
    "id": "93612c214075361d",
    "title": "Former BT boss Jansen lined up to chair British and Irish Lions",
@@ -153,23 +187,6 @@
    "published": "2026-12-20T00:40:33+00:00",
    "dateonly": false,
    "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "54a84042517e3997",
-   "title": "Briefings against King over Lords plan must stop, says No 10",
-   "summary": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch.",
-   "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-19T23:21:26+00:00",
-   "dateonly": false,
-   "parties": [
-    "Conservative"
-   ],
    "topics": [],
    "tax": [],
    "countries": []
@@ -15207,25 +15224,6 @@
    "countries": [
     "Ukraine"
    ]
-  },
-  {
-   "id": "7e6a3d94b5bac46b",
-   "title": "MPs back Burnham’s new Brexit EU deal as ministers hail £9bn boost to UK economy",
-   "summary": "Burnham’s Brexit reset bill passes its first hurdle in the Commons",
-   "url": "https://www.independent.co.uk/news/uk/politics/brexit-reset-vote-today-andy-burnham-b3098340.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-08T07:47:31+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Europe"
-   ],
-   "tax": [],
-   "countries": []
   }
  ],
  "feeds": [
@@ -15233,7 +15231,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 2,
+   "new": 0,
    "note": ""
   },
   {
@@ -15261,21 +15259,21 @@
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 4,
+   "new": 0,
    "note": ""
   },
   {
    "name": "Sky News Business",
    "group": "Economy news",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
    "name": "ConservativeHome",
    "group": "Party voices",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
@@ -19059,7 +19057,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 213833,
+   "signatures": 214673,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -19068,7 +19066,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 184374,
+   "signatures": 184381,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -19077,7 +19075,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 135380,
+   "signatures": 135448,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -19086,7 +19084,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 119885,
+   "signatures": 120046,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -19095,7 +19093,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 118253,
+   "signatures": 118260,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -19104,7 +19102,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 108908,
+   "signatures": 108913,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -19113,7 +19111,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 101033,
+   "signatures": 101050,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": true,
@@ -19122,7 +19120,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 96375,
+   "signatures": 96427,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -19131,7 +19129,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 92060,
+   "signatures": 92087,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -19140,7 +19138,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 74578,
+   "signatures": 74608,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -19149,7 +19147,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 68745,
+   "signatures": 68880,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -19158,7 +19156,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 63908,
+   "signatures": 63964,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
