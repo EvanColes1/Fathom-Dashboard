@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-19T21:27:46.408734+00:00",
+ "updated": "2026-12-20T05:15:17.055525+00:00",
  "feeds": [
   {
    "name": "BBC World",
    "group": "World news",
    "ok": true,
-   "new": 3,
+   "new": 5,
    "note": ""
   },
   {
    "name": "Al Jazeera",
    "group": "World news",
    "ok": true,
-   "new": 15,
+   "new": 22,
    "note": ""
   },
   {
@@ -26,14 +26,14 @@
    "name": "France 24",
    "group": "World news",
    "ok": true,
-   "new": 4,
+   "new": 2,
    "note": ""
   },
   {
    "name": "DW",
    "group": "World news",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
@@ -47,14 +47,14 @@
    "name": "NPR World",
    "group": "World news",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
    "name": "RFE/RL",
    "group": "Regional",
    "ok": true,
-   "new": 1,
+   "new": 2,
    "note": ""
   },
   {
@@ -75,15 +75,15 @@
    "name": "Middle East Eye",
    "group": "Regional",
    "ok": true,
-   "new": 2,
+   "new": 13,
    "note": ""
   },
   {
    "name": "AllAfrica",
    "group": "Regional",
-   "ok": false,
+   "ok": true,
    "new": 0,
-   "note": "HTTPSConnectionPool(host='allafrica.com', port=443): Max retries exceeded with url: /tools/headlines/rdf/latest/headlines.rdf (Caused by NewConnectionError(\"HTT"
+   "note": ""
   },
   {
    "name": "Americas Quarterly",
@@ -103,7 +103,7 @@
    "name": "Chatham House",
    "group": "Think tank",
    "ok": true,
-   "new": 4,
+   "new": 8,
    "note": "via backup feed"
   },
   {
@@ -124,7 +124,7 @@
    "name": "Carnegie",
    "group": "Think tank",
    "ok": true,
-   "new": 6,
+   "new": 8,
    "note": "via backup feed"
   },
   {
@@ -145,7 +145,7 @@
    "name": "War on the Rocks",
    "group": "Think tank",
    "ok": true,
-   "new": 4,
+   "new": 5,
    "note": ""
   },
   {
@@ -193,15 +193,15 @@
   {
    "name": "Splash247",
    "group": "Maritime",
-   "ok": false,
+   "ok": true,
    "new": 0,
-   "note": "415 Client Error: Unsupported Media Type for url: https://splash247.com/feed/"
+   "note": ""
   },
   {
    "name": "The Maritime Executive",
    "group": "Maritime",
    "ok": true,
-   "new": 3,
+   "new": 0,
    "note": ""
   },
   {
@@ -214,9 +214,9 @@
   {
    "name": "UNHCR News",
    "group": "Migration",
-   "ok": true,
-   "new": 8,
-   "note": "via backup feed"
+   "ok": false,
+   "new": 0,
+   "note": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aunhcr.org%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en"
   },
   {
    "name": "Migration Policy Institute",
