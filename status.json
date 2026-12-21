@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-21T00:29:06.695871+00:00",
+ "updated": "2026-12-21T10:49:54.528984+00:00",
  "feeds": [
   {
    "name": "BBC World",
    "group": "World news",
    "ok": true,
-   "new": 0,
+   "new": 16,
    "note": ""
   },
   {
    "name": "Al Jazeera",
    "group": "World news",
    "ok": true,
-   "new": 11,
+   "new": 25,
    "note": ""
   },
   {
@@ -26,7 +26,7 @@
    "name": "France 24",
    "group": "World news",
    "ok": true,
-   "new": 2,
+   "new": 14,
    "note": ""
   },
   {
@@ -40,7 +40,7 @@
    "name": "Euronews",
    "group": "World news",
    "ok": true,
-   "new": 2,
+   "new": 9,
    "note": ""
   },
   {
@@ -54,14 +54,14 @@
    "name": "RFE/RL",
    "group": "Regional",
    "ok": true,
-   "new": 2,
+   "new": 0,
    "note": ""
   },
   {
    "name": "Kyiv Independent",
    "group": "Regional",
    "ok": true,
-   "new": 4,
+   "new": 6,
    "note": "via backup feed"
   },
   {
@@ -75,21 +75,21 @@
    "name": "Middle East Eye",
    "group": "Regional",
    "ok": true,
-   "new": 2,
+   "new": 0,
    "note": ""
   },
   {
    "name": "AllAfrica",
    "group": "Regional",
    "ok": true,
-   "new": 0,
+   "new": 28,
    "note": ""
   },
   {
    "name": "Americas Quarterly",
    "group": "Regional",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": "via backup feed"
   },
   {
@@ -102,9 +102,9 @@
   {
    "name": "Chatham House",
    "group": "Think tank",
-   "ok": true,
-   "new": 8,
-   "note": "via backup feed"
+   "ok": false,
+   "new": 0,
+   "note": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Achathamhouse.org%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en"
   },
   {
    "name": "RUSI",
@@ -131,7 +131,7 @@
    "name": "ECFR",
    "group": "Think tank",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
@@ -152,7 +152,7 @@
    "name": "OFAC and US Treasury sanctions",
    "group": "Sanctions",
    "ok": true,
-   "new": 14,
+   "new": 12,
    "note": ""
   },
   {
@@ -166,14 +166,14 @@
    "name": "OilPrice.com",
    "group": "Energy",
    "ok": true,
-   "new": 2,
+   "new": 5,
    "note": ""
   },
   {
    "name": "IEA News",
    "group": "Energy",
    "ok": true,
-   "new": 0,
+   "new": 2,
    "note": ""
   },
   {
@@ -187,21 +187,21 @@
    "name": "gCaptain",
    "group": "Maritime",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
    "name": "Splash247",
    "group": "Maritime",
-   "ok": true,
-   "new": 9,
-   "note": ""
+   "ok": false,
+   "new": 0,
+   "note": "415 Client Error: Unsupported Media Type for url: https://splash247.com/feed/"
   },
   {
    "name": "The Maritime Executive",
    "group": "Maritime",
    "ok": true,
-   "new": 3,
+   "new": 5,
    "note": ""
   },
   {
@@ -214,15 +214,15 @@
   {
    "name": "UNHCR News",
    "group": "Migration",
-   "ok": true,
-   "new": 10,
-   "note": "via backup feed"
+   "ok": false,
+   "new": 0,
+   "note": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aunhcr.org%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en"
   },
   {
    "name": "Migration Policy Institute",
    "group": "Migration",
    "ok": true,
-   "new": 4,
+   "new": 3,
    "note": ""
   },
   {
@@ -243,7 +243,7 @@
    "name": "IAEA News",
    "group": "Nuclear",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   }
  ],
