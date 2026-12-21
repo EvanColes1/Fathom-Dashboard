@@ -1,16 +1,101 @@
 {
- "updated": "2026-12-21T13:33:23.279878+00:00",
+ "updated": "2026-12-21T21:08:42.645427+00:00",
  "government": "Labour",
  "articles": [
   {
+   "id": "4883d47e4b736e28",
+   "title": "Ed Miliband and Lisa Nandy split up in cabinet seating plan for ‘chatting’",
+   "summary": "Lucy Powell said Wes Streeting would be a ‘teacher’s pet’ if the cabinet were a classroom",
+   "url": "https://www.independent.co.uk/news/uk/politics/ed-miliband-lisa-nandy-cabinet-podcast-b3106675.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-21T21:03:51+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Party leadership"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "424ce04dec098077",
+   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-21T20:46:23+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "f6b3d6b55e3da75c",
+   "title": "'Nothing is agreed' on budget following 'successful' talks",
+   "summary": "Deputy First Minster Emma Little-Pengelly has said it would be \"premature\" to suggest negotiations have concluded.",
+   "url": "https://www.bbc.co.uk/news/articles/c6lyynj3l5z7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-21T19:34:36+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "083cfa7d993844b5",
+   "title": "Disarming Lebanese Hezbollah: Challenges and protests 2026",
+   "summary": "The Lebanese Government wants to disarm Hezbollah, a major military and political force in Lebanon. How is it approaching this, and what are the challenges?",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10347/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-12-21T16:47:37+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Defence"
+   ],
+   "tax": [],
+   "countries": [
+    "Lebanon"
+   ]
+  },
+  {
+   "id": "31eb3e87f2b9fbe6",
+   "title": "Regional accountability",
+   "summary": "A briefing about the Regional Select Committees established by the House of Commons in 2008-10.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12423/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-12-21T16:04:52+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
    "id": "28a1b3b04d77c4a9",
-   "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+   "title": "China vows measures against US laws to restrict AI chip exports",
    "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
    "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
    "group": "Economy news",
    "party_voice": "",
-   "published": "2026-12-21T13:12:53+00:00",
+   "published": "2026-12-21T15:54:41+00:00",
    "dateonly": false,
    "parties": [],
    "topics": [],
@@ -18,6 +103,173 @@
    "countries": [
     "China",
     "United States"
+   ]
+  },
+  {
+   "id": "6a33d122e0610a93",
+   "title": "Taxation of state pension",
+   "summary": "The state pension is liable to income tax, though pensioners are unlikely to pay tax in practice if their only income is the state pension.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10250/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-12-21T15:31:03+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Tax and spending",
+    "Economy"
+   ],
+   "tax": [
+    "Income tax",
+    "Pensions"
+   ],
+   "countries": []
+  },
+  {
+   "id": "5cee670e303b96d9",
+   "title": "Less than half of voters back Burnham bid to abolish House of Lords",
+   "summary": "YouGov polling shows House of Lords reform is the second most unpopular proposal in the prime minister’s 10-year plan – but he is standing firm",
+   "url": "https://www.independent.co.uk/news/uk/politics/house-lords-burnham-palace-king-10-year-plan-b3105656.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-21T15:01:12+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Elections",
+    "Party leadership"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "8187751c364311ef",
+   "title": "Natacha Tannous: Christmas is meant to be merry, not taxing",
+   "summary": "It is time to roll up our sleeves, make meaningful savings and deliver structural reform. Welfare and the BBC would be a good place to start. The British taxpayer cannot forever be the Treasury’s answer to its spending problems. The post Natacha Tannous: Christmas is meant to be merry, not taxing…",
+   "url": "https://conservativehome.com/2026/12/21/natacha-tannous-christmas-is-meant-to-be-merry-not-taxing/",
+   "source": "ConservativeHome",
+   "group": "Party voices",
+   "party_voice": "Conservative",
+   "published": "2026-12-21T15:00:52+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "1d5a3701ea470a4d",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-21T14:53:39+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "e78bcd860f8a672c",
+   "title": "Northern Ireland: border polls",
+   "summary": "The UK Secretary of State has the power to hold a border poll. They must hold one if they think a majority of those voting would vote for a united Ireland.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10101/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-12-21T14:41:10+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Elections"
+   ],
+   "tax": [],
+   "countries": [
+    "Ireland"
+   ]
+  },
+  {
+   "id": "24bfc81d1c267e62",
+   "title": "HMRC videos and webinars for Making Tax Digital for Income Tax",
+   "summary": "Learn more about Making Tax Digital for Income Tax if you're an agent, sole trader or landlord.",
+   "url": "https://www.gov.uk/guidance/help-and-support-for-making-tax-digital",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "detailed_guide",
+   "party_voice": "",
+   "published": "2026-12-21T13:50:52Z",
+   "parties": [],
+   "topics": [
+    "Tax and spending",
+    "Housing"
+   ],
+   "tax": [
+    "Income tax"
+   ],
+   "countries": []
+  },
+  {
+   "id": "ffd2a4929d43e7fd",
+   "title": "Government says councils confident they can offer rough sleepers route off street by Christmas",
+   "summary": "The data does not show how many people accepted offers or what they were offered.",
+   "url": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-21T13:49:54+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "2a5cf23b6859d134",
+   "title": "Pakistan in 2026",
+   "summary": "Pakistan in 2026 faces domestic political tensions including ongoing protests by Imran Khan's supporters, and rising attacks by terror groups. It also confronts an ongoing military confrontation with Afghanistan and fraught relations with India.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12422/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-12-21T13:25:28+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Defence"
+   ],
+   "tax": [],
+   "countries": [
+    "India",
+    "Pakistan",
+    "Afghanistan"
+   ]
+  },
+  {
+   "id": "aa5d83d4cac9df36",
+   "title": "Russia’s hybrid warfare campaign in Europe",
+   "summary": "Russia is alleged to be conducting a campaign of hybrid warfare across Europe.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12272/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-12-21T13:09:42+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Europe"
+   ],
+   "tax": [],
+   "countries": [
+    "Russia"
    ]
   },
   {
@@ -32,6 +284,25 @@
    "dateonly": false,
    "parties": [],
    "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "0ba5c5f0cb5925a8",
+   "title": "Brandon Lewis: Maybe he will, maybe he won’t – either way, the Conservatives must be ready",
+   "summary": "A fair, fast process for choosing candidates is the foundation of every campaign. Whenever the election comes, we should be ready for it. The post Brandon Lewis: Maybe he will, maybe he won’t – either way, the Conservatives must be ready appeared first on Conservative Home .",
+   "url": "https://conservativehome.com/2026/12/21/brandon-lewis-maybe-he-will-maybe-he-wont-either-way-the-conservatives-must-be-ready/",
+   "source": "ConservativeHome",
+   "group": "Party voices",
+   "party_voice": "Conservative",
+   "published": "2026-12-21T13:00:57+00:00",
+   "dateonly": false,
+   "parties": [
+    "Conservative"
+   ],
+   "topics": [
+    "Elections"
+   ],
    "tax": [],
    "countries": []
   },
@@ -152,17 +423,21 @@
    "countries": []
   },
   {
-   "id": "ffd2a4929d43e7fd",
-   "title": "Government says councils confident they can offer rough sleepers route off street by Christmas",
-   "summary": "The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent some people from coming in.",
-   "url": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-21T11:16:21+00:00",
+   "id": "2be406bc7eac3fd9",
+   "title": "Thomas Heald: Andy Burnham’s answer to political patronage? More politicians",
+   "summary": "I have never understood why it is considered an affront to British democracy for someone to sit in the House of Lords simply because of who their great-grandfather was, but perfectly reasonable for someone to do so by virtue of having spent several years carrying the Prime Minister’s bags. The post…",
+   "url": "https://conservativehome.com/2026/12/21/thomas-heald-andy-burnhams-answer-to-political-patronage-more-politicians/",
+   "source": "ConservativeHome",
+   "group": "Party voices",
+   "party_voice": "Conservative",
+   "published": "2026-12-21T11:00:06+00:00",
    "dateonly": false,
-   "parties": [],
-   "topics": [],
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Party leadership"
+   ],
    "tax": [],
    "countries": []
   },
@@ -285,21 +560,6 @@
    "kind": "open_consultation",
    "party_voice": "",
    "published": "2026-12-21T10:25:01Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "1d5a3701ea470a4d",
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-21T10:22:56+00:00",
-   "dateonly": false,
    "parties": [],
    "topics": [],
    "tax": [],
@@ -912,26 +1172,6 @@
    ],
    "topics": [
     "Europe"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "5cee670e303b96d9",
-   "title": "Less than half of voters back Burnham bid to abolish House of Lords",
-   "summary": "YouGov polling shows House of Lords reform is the second most unpopular proposal in the prime minister’s 10-year plan – but he is standing firm",
-   "url": "https://www.independent.co.uk/news/uk/politics/house-lords-burnham-palace-king-10-year-plan-b3105656.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-19T13:59:11+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Elections",
-    "Party leadership"
    ],
    "tax": [],
    "countries": []
@@ -11386,26 +11626,6 @@
    "countries": []
   },
   {
-   "id": "24bfc81d1c267e62",
-   "title": "HMRC videos and webinars for Making Tax Digital for Income Tax",
-   "summary": "Learn more about Making Tax Digital for Income Tax if you're an agent, sole trader or landlord.",
-   "url": "https://www.gov.uk/guidance/help-and-support-for-making-tax-digital",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "detailed_guide",
-   "party_voice": "",
-   "published": "2026-12-11T09:13:27Z",
-   "parties": [],
-   "topics": [
-    "Tax and spending",
-    "Housing"
-   ],
-   "tax": [
-    "Income tax"
-   ],
-   "countries": []
-  },
-  {
    "id": "c8ba013e7a323b07",
    "title": "Receiving, storing and moving excise goods",
    "summary": "How to move, store and trade duty-suspended and duty-paid excise goods.",
@@ -15019,201 +15239,6 @@
    "countries": [
     "Russia"
    ]
-  },
-  {
-   "id": "9445f8f074642ab0",
-   "title": "World on borrowed time with AI safety, Microsoft warns",
-   "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-   "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-08T17:47:05+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "fd6e98ff5313cbe7",
-   "title": "Social media ban will be 'emergency brake' for online harm to children, government says",
-   "summary": "The restrictions for under-16s will come into force in May and affect a host of popular platforms including Instagram, TikTok and YouTube.",
-   "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-08T17:14:28+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "d43945899627f800",
-   "title": "Budget 2026 and Finance Bill 2026-27",
-   "summary": "The Finance Bill received its Committee of the Whole House stage on 30 November and 1 December 2026.",
-   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12273/",
-   "source": "House of Commons Library",
-   "group": "Analysis",
-   "party_voice": "",
-   "published": "2026-12-08T17:01:56+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Tax and spending"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "a12b65637def2410",
-   "title": "Household levy being considered for BBC funding, minister confirms",
-   "summary": "The culture secretary says the only funding options ruled out were \"full-scale commercialisation\" or through general taxation.",
-   "url": "https://www.bbc.co.uk/news/articles/cj93r6y2gkgyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-08T16:29:45+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "93ff38838029f473",
-   "title": "Social media ban to be extended to livestreaming, minister says",
-   "summary": "Under-16s in the UK will be banned from major sites such as YouTube, Instagram, Snapchat and TikTok from late May",
-   "url": "https://www.independent.co.uk/news/uk/politics/social-media-ban-lisa-nandy-uk-australia-b3098535.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-08T16:07:03+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "88a49f6215631a93",
-   "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
-   "summary": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
-   "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-08T15:47:05+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "aa2d2d71e25a3ff1",
-   "title": "Mother of Henry Nowak's killer detained after early prison sentence release",
-   "summary": "Indian national Kiran Kaur faces an immigration hearing as the government looks to deport her.",
-   "url": "https://www.bbc.co.uk/news/articles/cr0jx2pd6yy8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-08T15:46:32+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Immigration"
-   ],
-   "tax": [],
-   "countries": [
-    "India"
-   ]
-  },
-  {
-   "id": "4fd6f4defbc0fe30",
-   "title": "HMRC email updates, videos and webinars for money laundering supervision",
-   "summary": "Learn more about money laundering regulations, your responsibilities and how to report suspicious activity.",
-   "url": "https://www.gov.uk/guidance/hmrc-email-updates-videos-and-webinars-for-money-laundering-supervision",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "detailed_guide",
-   "party_voice": "",
-   "published": "2026-12-08T15:40:19Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "a48542faf4b87441",
-   "title": "Social media ban is your children’s legacy, bereaved parents told",
-   "summary": "It is expected around 200 platforms including Instagram, Snapchat and TikTok could be off-limits for under-16s when the ban comes into effect.",
-   "url": "https://www.independent.co.uk/news/uk/politics/lisa-nandy-government-ofcom-reddit-b3098880.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-08T15:38:54+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "a124e1c208554bde",
-   "title": "Reform politician's Reddit account was banned for hateful content",
-   "summary": "Joe Martin had told women to lose weight and made derogatory remarks about Islam and immigrants.",
-   "url": "https://www.bbc.co.uk/news/articles/c6n4k330g5wko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-08T15:30:07+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "54b75798c98bbbe3",
-   "title": "PM to ‘welcome Chinese premier to UK in landmark visit’",
-   "summary": "Li Qiang will reportedly become the most senior Chinese leader to visit the UK in more than a decade",
-   "url": "https://www.independent.co.uk/news/uk/politics/li-qiang-china-uk-visit-andy-burnham-b3098657.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-08T15:23:11+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Party leadership"
-   ],
-   "tax": [],
-   "countries": [
-    "China"
-   ]
-  },
-  {
-   "id": "4155e2dbee5c7bff",
-   "title": "Christina Georgaki: Greece’s new ten per cent crypto tax coming in 2027 – here’s what investors need to know",
-   "summary": "Greece introduces a flat 10 per cent crypto tax starting in 2027. Discover the €500 exemption rules, how it compares to EU neighbours, and why it boosts foreign investment. The post Christina Georgaki: Greece’s new ten per cent crypto tax coming in 2027 – here’s what investors need to know appeared…",
-   "url": "https://conservativehome.com/2026/12/08/christina-georgaki-greeces-new-ten-per-cent-crypto-tax-coming-in-2027-heres-what-investors-need-to-know/",
-   "source": "ConservativeHome",
-   "group": "Party voices",
-   "party_voice": "Conservative",
-   "published": "2026-12-08T15:00:51+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Tax and spending",
-    "Europe"
-   ],
-   "tax": [],
-   "countries": [
-    "Greece"
-   ]
   }
  ],
  "feeds": [
@@ -15221,7 +15246,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 2,
+   "new": 1,
    "note": ""
   },
   {
@@ -15249,7 +15274,7 @@
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 2,
+   "new": 1,
    "note": ""
   },
   {
@@ -15262,9 +15287,9 @@
   {
    "name": "ConservativeHome",
    "group": "Party voices",
-   "ok": false,
-   "new": 0,
-   "note": "403 Client Error: Forbidden for url: https://conservativehome.com/feed/"
+   "ok": true,
+   "new": 3,
+   "note": ""
   },
   {
    "name": "LabourList",
@@ -15291,7 +15316,7 @@
    "name": "House of Commons Library",
    "group": "Analysis",
    "ok": true,
-   "new": 1,
+   "new": 6,
    "note": ""
   },
   {
@@ -19047,7 +19072,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 221330,
+   "signatures": 223441,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -19056,7 +19081,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 184455,
+   "signatures": 184481,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -19065,7 +19090,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 136015,
+   "signatures": 136217,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -19074,7 +19099,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 121875,
+   "signatures": 122629,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -19083,7 +19108,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 118321,
+   "signatures": 118335,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -19092,7 +19117,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 108971,
+   "signatures": 108983,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -19101,7 +19126,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 101183,
+   "signatures": 101229,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": true,
@@ -19110,7 +19135,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 96888,
+   "signatures": 97043,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -19119,7 +19144,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 92532,
+   "signatures": 92649,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -19128,7 +19153,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 74929,
+   "signatures": 75031,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -19137,7 +19162,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 69544,
+   "signatures": 69691,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -19146,7 +19171,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 64735,
+   "signatures": 64870,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
