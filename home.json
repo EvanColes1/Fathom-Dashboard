@@ -1,7 +1,43 @@
 {
- "updated": "2026-12-20T19:23:24.132720+00:00",
+ "updated": "2026-12-21T00:29:06.695871+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "15570f6e407828fb",
+   "title": "Burnham is warned he faces ‘very difficult’ challenge to end rough sleeping",
+   "summary": "Campaigners have welcomed the focus given to the issue, but stressed that the problem is ‘very complex’",
+   "url": "https://www.independent.co.uk/news/uk/politics/rough-sleeping-burnham-homelessness-shelter-b3106033.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-21T00:01:43+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "479523ab17991042",
+   "title": "Only a third of voters support Burnham’s new BBC funding plans, poll reveals",
+   "summary": "Two-thirds of UK adults surveyed think Andy Burnham’s planned £150 universal household levy is unfair",
+   "url": "https://www.independent.co.uk/news/uk/politics/bbc-licence-fee-funding-poll-yougov-survey-b3106030.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-20T22:55:18+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Elections"
+   ],
+   "tax": [],
+   "countries": []
+  },
   {
    "id": "54a84042517e3997",
    "title": "Briefings against King over Lords plan must stop, says No 10",
@@ -15198,38 +15234,6 @@
    ],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "36f385c21ac49fd9",
-   "title": "CIL Appeal 1890217 — 29 October 26 — buildings changed to new homes",
-   "summary": "Change of use of existing buildings to provide new homes (Use Class C3), together with internal and external works to the buildings, landscaping, etc.",
-   "url": "https://www.gov.uk/government/publications/cil-appeal-1890217-29-october-26-buildings-changed-to-new-homes",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "decision",
-   "party_voice": "",
-   "published": "2026-12-08T09:30:07Z",
-   "parties": [],
-   "topics": [
-    "Housing"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "c44e940788eef0b3",
-   "title": "CIL Appeal 1895626 — 21 October 26 — extensions to building",
-   "summary": "Data centre alterations to north and south façades, infill of reception atrium, installation of new flues and plant, upgrade of rooftop chillers and associated works.",
-   "url": "https://www.gov.uk/government/publications/cil-appeal-1895626-21-october-26-extensions-to-building",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "decision",
-   "party_voice": "",
-   "published": "2026-12-08T09:30:07Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
   }
  ],
  "feeds": [
@@ -15258,7 +15262,7 @@
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 3,
+   "new": 2,
    "note": ""
   },
   {
@@ -19063,7 +19067,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 217766,
+   "signatures": 219341,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -19072,7 +19076,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 184401,
+   "signatures": 184420,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -19081,7 +19085,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 135704,
+   "signatures": 135836,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -19090,7 +19094,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 120788,
+   "signatures": 121107,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -19099,7 +19103,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 118283,
+   "signatures": 118291,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -19108,7 +19112,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 108948,
+   "signatures": 108958,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -19117,7 +19121,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 101103,
+   "signatures": 101137,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": true,
@@ -19126,7 +19130,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 96614,
+   "signatures": 96743,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -19135,7 +19139,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 92229,
+   "signatures": 92311,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -19144,7 +19148,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 74716,
+   "signatures": 74802,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -19153,7 +19157,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 69132,
+   "signatures": 69225,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -19162,7 +19166,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 64300,
+   "signatures": 64503,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
@@ -19728,7 +19732,7 @@
    "source": "Bank of England",
    "series": [
     {
-     "d": "2024-11-20",
+     "d": "2024-11-21",
      "v": 4.75
     },
     {
