@@ -1,7 +1,201 @@
 {
- "updated": "2026-12-21T10:49:54.528984+00:00",
+ "updated": "2026-12-21T13:33:23.279878+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "28a1b3b04d77c4a9",
+   "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-21T13:12:53+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": [
+    "China",
+    "United States"
+   ]
+  },
+  {
+   "id": "89a58e6b0f4dcbae",
+   "title": "University’s ‘fusion of art and technology’ to mark double anniversary",
+   "summary": "A special silicon wafer marks the 575th anniversary of Glasgow University and 20 years since the James Watt Nanofabrication Centre was established.",
+   "url": "https://www.independent.co.uk/news/uk/politics/james-watt-international-space-station-b3106408.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-21T13:03:13+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "db1c5a29793426ef",
+   "title": "PM vows to take action after anonymous briefings against the King",
+   "summary": "Over the weekend an unnamed government figure criticised the King for intervening on plans to scrap the House of Lords.",
+   "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-21T12:58:47+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "30dbb5ac5ab21aa5",
+   "title": "Burnham vows to root out insiders briefing against King",
+   "summary": "It comes after reports the King had concerns over Burnham’s plans to scrap the House of Lords",
+   "url": "https://www.independent.co.uk/news/uk/politics/burnham-king-house-of-lords-angela-rayner-b3106251.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-21T12:37:41+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "1ff0a83bb996eade",
+   "title": "Correspondence Privacy Notice",
+   "summary": "This Privacy Notice should be read alongside HM Treasury’s (HMT’s) Personal Information Charter.",
+   "url": "https://www.gov.uk/government/publications/correspondence-privacy-notice",
+   "source": "HMT",
+   "group": "Government",
+   "kind": "guidance",
+   "party_voice": "",
+   "published": "2026-12-21T12:25:59Z",
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "3347fce6e441a137",
+   "title": "Freedom of Information Act and Environmental Information Regulations Requests Privacy Notice",
+   "summary": "This Privacy Notice supplements the Personal Information Charter and outlines additional information in relation to processing Freedom of Information Act 2000 (FOIA) and Environmental Information Regulations 2004 (EIR) requests.",
+   "url": "https://www.gov.uk/government/publications/freedom-of-information-act-and-environmental-information-regulations-requests-privacy-notice",
+   "source": "HMT",
+   "group": "Government",
+   "kind": "guidance",
+   "party_voice": "",
+   "published": "2026-12-21T12:25:51Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "9897155374528922",
+   "title": "HMRC email updates, videos and webinars for tax agents and advisers",
+   "summary": "Learn more about the support available to tax agents and advisers which will help you and your clients.",
+   "url": "https://www.gov.uk/guidance/help-and-support-for-agents",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "detailed_guide",
+   "party_voice": "",
+   "published": "2026-12-21T12:03:44Z",
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "24f60e64644dd77d",
+   "title": "High Value Council Tax Surcharge (HVCTS)",
+   "summary": "In the 2025 Budget the government announced it would introduce a a new charge on owners of residential property in England worth £2 million or more - the High Value Council Tax Surcharge (HVCTS) - from April 2028.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10869/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-12-21T11:38:50+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Tax and spending",
+    "Elections"
+   ],
+   "tax": [
+    "Council tax"
+   ],
+   "countries": []
+  },
+  {
+   "id": "18f2860a3d41dd94",
+   "title": "Digital Gilt Instrument (DIGIT)",
+   "summary": "Information and publications related to the Digital Gilt Instrument (DIGIT), including key milestone announcements and latest issuance details.",
+   "url": "https://www.gov.uk/government/collections/digital-gilt-instrument-digit",
+   "source": "HMT",
+   "group": "Government",
+   "kind": "document_collection",
+   "party_voice": "",
+   "published": "2026-12-21T11:33:36Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "ffd2a4929d43e7fd",
+   "title": "Government says councils confident they can offer rough sleepers route off street by Christmas",
+   "summary": "The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent some people from coming in.",
+   "url": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-21T11:16:21+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "73eab68cab281dca",
+   "title": "Data Element 2/3: Document and Other Reference Codes: Licence Types — Imports and Exports of the Customs Declaration Service (CDS)",
+   "summary": "Find a list of codes for the types of Government Department licences that can be declared for imports and exports in Data Element 2/3 (Appendix 5C).",
+   "url": "https://www.gov.uk/guidance/data-element-23-document-and-other-reference-codes-licence-types-imports-and-exports-of-the-customs-declaration-service-cds",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "detailed_guide",
+   "party_voice": "",
+   "published": "2026-12-21T10:51:50Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "75bbc65c3b393a5a",
+   "title": "South East Water shareholders exploring possible sale",
+   "summary": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
+   "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-21T10:50:14+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
   {
    "id": "ed32805ee8843482",
    "title": "Mandatory payrolling of benefits in kind and expenses — interim guidance and legislation",
@@ -45,23 +239,6 @@
    "parties": [],
    "topics": [
     "Europe"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "db1c5a29793426ef",
-   "title": "Briefings against King over Lords plan are unacceptable, Rayner says",
-   "summary": "The housing secretary says an investigation is under way to find the person responsible.",
-   "url": "https://www.bbc.co.uk/news/articles/cq1jjlkn8254o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-21T10:33:45+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Housing"
    ],
    "tax": [],
    "countries": []
@@ -114,23 +291,6 @@
    "countries": []
   },
   {
-   "id": "30dbb5ac5ab21aa5",
-   "title": "Burnham ‘upset’ over unauthorised briefings against King, Rayner says",
-   "summary": "It comes after reports the King had concerns over Burnham’s plans to scrap the House of Lords",
-   "url": "https://www.independent.co.uk/news/uk/politics/burnham-king-house-of-lords-angela-rayner-b3106251.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-21T10:24:30+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "1d5a3701ea470a4d",
    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
    "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
@@ -154,7 +314,7 @@
    "group": "Government",
    "kind": "news_story",
    "party_voice": "",
-   "published": "2026-12-21T10:01:07Z",
+   "published": "2026-12-21T10:01:00Z",
    "parties": [],
    "topics": [],
    "tax": [],
@@ -230,6 +390,38 @@
    "countries": []
   },
   {
+   "id": "1275fdb724419397",
+   "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+   "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
+   "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-21T09:28:34+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": [
+    "Saudi Arabia"
+   ]
+  },
+  {
+   "id": "300b5b98c3343f8d",
+   "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+   "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+   "url": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-21T09:18:33+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
    "id": "02e58225dfbc30d5",
    "title": "Childcare service: service availability and issues",
    "summary": "Check the availability and any issues affecting the Childcare service.",
@@ -259,21 +451,6 @@
    "tax": [
     "Pensions"
    ],
-   "countries": []
-  },
-  {
-   "id": "ffd2a4929d43e7fd",
-   "title": "Government says councils confident they can offer rough sleepers route off street by Christmas",
-   "summary": "The data does not show how many people accepted offers or what they were offered, with charities saying an over-reliance on communal, dorm-like spaces would prevent some people from coming in.",
-   "url": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-21T08:36:49+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
    "countries": []
   },
   {
@@ -11209,23 +11386,6 @@
    "countries": []
   },
   {
-   "id": "9897155374528922",
-   "title": "HMRC email updates, videos and webinars for tax agents and advisers",
-   "summary": "Learn more about the support available to tax agents and advisers which will help you and your clients.",
-   "url": "https://www.gov.uk/guidance/help-and-support-for-agents",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "detailed_guide",
-   "party_voice": "",
-   "published": "2026-12-11T09:13:31Z",
-   "parties": [],
-   "topics": [
-    "Tax and spending"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "24bfc81d1c267e62",
    "title": "HMRC videos and webinars for Making Tax Digital for Income Tax",
    "summary": "Learn more about Making Tax Digital for Income Tax if you're an agent, sole trader or landlord.",
@@ -15054,168 +15214,6 @@
    "countries": [
     "Greece"
    ]
-  },
-  {
-   "id": "a5cf51ecbb7af7d4",
-   "title": "Alcohol Wholesaler Registration Scheme: register as an alcohol wholesaler or producer",
-   "summary": "Use the digital service to register for the Alcohol Wholesaler Registration Scheme (AWRS) or change an existing application or registration.",
-   "url": "https://www.gov.uk/guidance/alcohol-wholesaler-registration-scheme-awrs-apply-to-register",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "detailed_guide",
-   "party_voice": "",
-   "published": "2026-12-08T15:00:25Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "daac269715fd4dbe",
-   "title": "Excise Notice 2002: Alcohol Wholesaler Registration Scheme",
-   "summary": "Find out the effects of the law and regulations covering the introduction of the Alcohol Wholesaler Registration Scheme.",
-   "url": "https://www.gov.uk/government/publications/excise-notice-2002-alcohol-wholesaler-registration-scheme",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "notice",
-   "party_voice": "",
-   "published": "2026-12-08T14:58:43Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "a4c0e95a9ce27c7c",
-   "title": "Reference Document for The Customs Tariff (Establishment) (EU Exit) Regulations 2020",
-   "summary": "Find the UK’s most favoured nation tariff rates as referenced in The Customs Tariff (Establishment) (EU Exit) Regulations 2020.",
-   "url": "https://www.gov.uk/government/publications/reference-document-for-the-customs-tariff-establishment-eu-exit-regulations-2020",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "statutory_guidance",
-   "party_voice": "",
-   "published": "2026-12-08T14:54:34Z",
-   "parties": [],
-   "topics": [
-    "Europe"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "8ebbb16a662b752c",
-   "title": "Reference Documents for The Customs Tariff (Suspension of Import Duty Rates) (EU Exit) Regulations 2020",
-   "summary": "Find out about the tariff suspensions that apply from the end of the transition period.",
-   "url": "https://www.gov.uk/government/publications/reference-documents-for-the-customs-tariff-suspension-of-import-duty-rates-eu-exit-regulations-2020",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "statutory_guidance",
-   "party_voice": "",
-   "published": "2026-12-08T14:54:27Z",
-   "parties": [],
-   "topics": [
-    "Europe"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "b404f8741432d804",
-   "title": "Reference document for authorised use: eligible goods and authorised uses",
-   "summary": "List of eligible goods and their authorised uses.",
-   "url": "https://www.gov.uk/government/publications/authorised-use-eligible-goods-and-authorised-uses",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "statutory_guidance",
-   "party_voice": "",
-   "published": "2026-12-08T14:54:21Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "8714667dac95fb39",
-   "title": "Reference documents for The Customs (Reliefs from a Liability to Import Duty and Miscellaneous Amendments) (EU Exit) Regulations 2020",
-   "summary": "Find the documents for details of the conditions in which a 'good' may be eligible for a relief from the standard tariff rate.",
-   "url": "https://www.gov.uk/government/publications/reference-documents-for-the-customs-reliefs-from-a-liability-to-import-duty-and-miscellaneous-amendments-eu-exit-regulations-2020",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "statutory_guidance",
-   "party_voice": "",
-   "published": "2026-12-08T14:54:13Z",
-   "parties": [],
-   "topics": [
-    "Europe"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "1b14fbbabb2c57f8",
-   "title": "Reference Documents for The Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020",
-   "summary": "Find the UK's preferential tariffs and Rules of Origin for the agreements contained within the Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020.",
-   "url": "https://www.gov.uk/government/publications/reference-documents-for-the-customs-tariff-preferential-trade-arrangements-eu-exit-regulations-2020",
-   "source": "HMT",
-   "group": "Government",
-   "kind": "statutory_guidance",
-   "party_voice": "",
-   "published": "2026-12-08T14:54:01Z",
-   "parties": [],
-   "topics": [
-    "Europe"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "f6d41df58d7d2ef5",
-   "title": "Customs, VAT and excise UK transition legislation from 1 January 2021",
-   "summary": "This collection brings together customs, VAT and excise EU Exit legislation and notices that have the force of law applicable to UK transition.",
-   "url": "https://www.gov.uk/government/collections/customs-vat-and-excise-uk-transition-legislation-from-1-january-2021",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "document_collection",
-   "party_voice": "",
-   "published": "2026-12-08T14:53:03Z",
-   "parties": [],
-   "topics": [
-    "Europe"
-   ],
-   "tax": [
-    "VAT"
-   ],
-   "countries": []
-  },
-  {
-   "id": "cbf10d7f451587dd",
-   "title": "Lawmakers will vote on whether to spend billions fixing Britain's crumbling Parliament",
-   "summary": "The U.K. Parliament is falling apart",
-   "url": "https://www.independent.co.uk/news/uk/politics/parliament-britain-house-of-commons-geoffrey-cliftonbrown-andy-burnham-b3098845.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-08T14:14:38+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "7eeec19275caa4a2",
-   "title": "Living former Members of the House of Commons",
-   "summary": "Known living former Members of Parliament.",
-   "url": "https://commonslibrary.parliament.uk/research-briefings/sn05324/",
-   "source": "House of Commons Library",
-   "group": "Analysis",
-   "party_voice": "",
-   "published": "2026-12-08T14:08:03+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
   }
  ],
  "feeds": [
@@ -15223,7 +15221,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 3,
+   "new": 2,
    "note": ""
   },
   {
@@ -15251,22 +15249,22 @@
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 5,
+   "new": 2,
    "note": ""
   },
   {
    "name": "Sky News Business",
    "group": "Economy news",
    "ok": true,
-   "new": 2,
+   "new": 0,
    "note": ""
   },
   {
    "name": "ConservativeHome",
    "group": "Party voices",
-   "ok": true,
-   "new": 4,
-   "note": ""
+   "ok": false,
+   "new": 0,
+   "note": "403 Client Error: Forbidden for url: https://conservativehome.com/feed/"
   },
   {
    "name": "LabourList",
@@ -15293,7 +15291,7 @@
    "name": "House of Commons Library",
    "group": "Analysis",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
@@ -19049,7 +19047,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 220604,
+   "signatures": 221330,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -19058,7 +19056,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 184446,
+   "signatures": 184455,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -19067,7 +19065,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 135960,
+   "signatures": 136015,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -19076,7 +19074,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 121465,
+   "signatures": 121875,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -19085,7 +19083,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 118307,
+   "signatures": 118321,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -19094,7 +19092,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 108966,
+   "signatures": 108971,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -19103,7 +19101,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 101166,
+   "signatures": 101183,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": true,
@@ -19112,7 +19110,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 96838,
+   "signatures": 96888,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -19121,7 +19119,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 92488,
+   "signatures": 92532,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -19130,7 +19128,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 74884,
+   "signatures": 74929,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -19139,7 +19137,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 69435,
+   "signatures": 69544,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -19148,7 +19146,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 64667,
+   "signatures": 64735,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
