@@ -1,16 +1,503 @@
 {
- "updated": "2026-12-22T02:43:28.873658+00:00",
+ "updated": "2026-12-22T10:26:48.962528+00:00",
  "government": "Labour",
  "articles": [
   {
-   "id": "e24bfe292296235d",
-   "title": "US passes bill to ban prediction market bets on death and war",
-   "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+   "id": "52c5493dea3f6206",
+   "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+   "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+   "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
    "group": "Economy news",
    "party_voice": "",
-   "published": "2026-12-22T01:59:48+00:00",
+   "published": "2026-12-22T10:12:07+00:00",
+   "dateonly": false,
+   "parties": [
+    "Reform UK"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "87332f4f63eb0e06",
+   "title": "Burnham ‘will refuse to appoint new peers’ as Lords row escalates",
+   "summary": "The decision is understood to be linked to the prime minister’s plans to replace the Lords with a new indirectly elected Senate of the Nations and Regions",
+   "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-house-of-lords-new-years-honours-b3106916.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-22T09:56:24+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Party leadership"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "b1ab4cab5b625e5a",
+   "title": "Burnham urges Stormont parties to agree multi-year budget",
+   "summary": "Talks have been taking place for months after Northern Ireland's power-sharing executive failed to agree a budget.",
+   "url": "https://www.bbc.co.uk/news/articles/c8r440vrlx75o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-22T09:50:27+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [],
+   "countries": [
+    "Ireland"
+   ]
+  },
+  {
+   "id": "a5d42b9612aba33d",
+   "title": "HMT OSCAR II: publishing from the database",
+   "summary": "Data recorded on the OSCAR II reporting system.",
+   "url": "https://www.gov.uk/government/collections/hmt-oscar-publishing-from-the-database",
+   "source": "HMT",
+   "group": "Government",
+   "kind": "document_collection",
+   "party_voice": "",
+   "published": "2026-12-22T09:30:06Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "e685a651f4c7b8ec",
+   "title": "Inside the brutal pecking order of Downing Street Christmas cards",
+   "summary": "The festive tradition might seem harmless, but in Whitehall, even something as simple as a Christmas card can become a symbol of status and power, Helen MacNamara and Cleo Watson tell Maja Anushka",
+   "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-christmas-cards-no-10-b3102307.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-22T09:27:37+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "9def7f260f1820b4",
+   "title": "In The Room | No 10 at Christmas: Cards from The Queen and gifts from the PM",
+   "summary": "Christmas in Downing Street looks like Love Actually, but behind the garlands it can feel more like Die Hard. In a special holiday episode, Helen and Cleo go inside No 10 at its most festive and its most fraught, with Andy Burnham facing his first Christmas as Prime Minister.",
+   "url": "https://www.independent.co.uk/tv/in-the-room/downing-street-burnham-christmas-b3106915.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-22T09:27:03+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Party leadership"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "00a1c767e885cb05",
+   "title": "Revenue and Customs Brief 17 (2026): VAT reverse charge on services received from abroad",
+   "summary": "This brief explains the reform to the business to business (B2B) reverse charge for services supplied by overseas businesses, announced at Budget 2026.",
+   "url": "https://www.gov.uk/government/publications/revenue-and-customs-brief-17-2026-vat-reverse-charge-on-services-received-from-abroad",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "policy_paper",
+   "party_voice": "",
+   "published": "2026-12-22T09:19:40Z",
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [
+    "VAT"
+   ],
+   "countries": []
+  },
+  {
+   "id": "b62644ad304669e8",
+   "title": "Apply for an agent services account",
+   "summary": "Apply for an agent services account (ASA) to register with HMRC as a tax adviser and use certain HMRC services.",
+   "url": "https://www.gov.uk/guidance/apply-for-an-agent-services-account",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "detailed_guide",
+   "party_voice": "",
+   "published": "2026-12-22T09:00:05Z",
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "6a58c1a01ec673c1",
+   "title": "Check if you meet HMRC's conditions to register as a tax adviser",
+   "summary": "Check if you meet the conditions to register with HMRC and interact on behalf of your clients.",
+   "url": "https://www.gov.uk/guidance/check-if-you-meet-hmrcs-conditions-to-register-as-a-tax-adviser",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "detailed_guide",
+   "party_voice": "",
+   "published": "2026-12-22T09:00:05Z",
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "b3f225bace4b37a1",
+   "title": "Community and Amateur Sports Club newsletter 6 — December 2026",
+   "summary": "Use this newsletter to get HMRC updates if you're a Community and Amateur Sports Club (CASC).",
+   "url": "https://www.gov.uk/government/publications/community-and-amateur-sports-club-newsletter-6-december-2026",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "guidance",
+   "party_voice": "",
+   "published": "2026-12-22T09:00:05Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "c7d4b2acfdcfcd8f",
+   "title": "Charities newsletter 4 — December 2026",
+   "summary": "Get information about using an intermediary or an agent, updates to the charities detailed guidance notes, simplifying the charity registration process and guidance for the Digital Markets, Competition and Consumer Act.",
+   "url": "https://www.gov.uk/government/publications/charities-newsletter-4-december-2026",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "guidance",
+   "party_voice": "",
+   "published": "2026-12-22T09:00:05Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "a4b2bd6d0a3199e8",
+   "title": "UK government borrows less than expected in November",
+   "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-22T08:59:14+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Economy"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "fdbc54c682758dad",
+   "title": "Mahmood's immigration rules threaten future of science in UK, academics warn",
+   "summary": "More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.",
+   "url": "https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-22T08:59:04+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Immigration"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "7c6b5151a4a30777",
+   "title": "Report Pillar 2 top-up taxes: service availability and issues",
+   "summary": "Check the availability and any issues affecting the Report Pillar 2 top-up taxes service.",
+   "url": "https://www.gov.uk/government/publications/report-pillar-2-top-up-taxes-service-availability-and-issues",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "guidance",
+   "party_voice": "",
+   "published": "2026-12-22T08:54:57Z",
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "d17c870aa87fbd42",
+   "title": "Apply for a manual release of certain plant, animal and food products imported into Great Britain",
+   "summary": "Request a manual release if you have a validated common health entry document (CHED) but have not received automatic customs clearance through the Border Trade Matching Service (BTMS).",
+   "url": "https://www.gov.uk/guidance/apply-for-a-manual-release-of-certain-plant-animal-and-food-products",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "detailed_guide",
+   "party_voice": "",
+   "published": "2026-12-22T08:27:02Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "b1f4705597df7328",
+   "title": "16. Partnerships",
+   "summary": "How HMRC deals with partnerships that become insolvent.",
+   "url": "https://www.gov.uk/guidance/insolvency-practitioner-s-handbook/16-partnerships",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "manual_section",
+   "party_voice": "",
+   "published": "2026-12-22T07:45:26Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "81d49641146ecf24",
+   "title": "Insolvency practitioner's handbook",
+   "summary": "Find out what you need to account for and who to contact if you're an insolvency practitioner or official receiver dealing with HMRC.",
+   "url": "https://www.gov.uk/guidance/insolvency-practitioner-s-handbook",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "manual",
+   "party_voice": "",
+   "published": "2026-12-22T07:45:26Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "15e5b8cd36018f5e",
+   "title": "5. Submitting returns",
+   "summary": "Your responsibilities when submitting returns.",
+   "url": "https://www.gov.uk/guidance/insolvency-practitioner-s-handbook/5-submitting-returns",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "manual_section",
+   "party_voice": "",
+   "published": "2026-12-22T07:45:26Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "98b12c00ade48d85",
+   "title": "23. Unincorporated associations and clubs, and payment of Corporation Tax",
+   "summary": "Steps to take when you're appointed to an unincorporated association or club.",
+   "url": "https://www.gov.uk/guidance/insolvency-practitioner-s-handbook/23-unincorporated-associations-and-clubs-and-payment-of-corporation-tax",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "manual_section",
+   "party_voice": "",
+   "published": "2026-12-22T07:45:26Z",
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [
+    "Corporation tax"
+   ],
+   "countries": []
+  },
+  {
+   "id": "3a3845a8fc5b3938",
+   "title": "Currency exchange rates when claiming Carbon Price Relief on Carbon Border Adjustment Mechanism (CBAM) goods",
+   "summary": "Find out about exchange rates for CBAM goods and how they apply to your imports.",
+   "url": "https://www.gov.uk/government/publications/currency-exchange-rates-when-claiming-carbon-price-relief-on-carbon-border-adjustment-mechanism-cbam-goods",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "guidance",
+   "party_voice": "",
+   "published": "2026-12-22T07:34:22Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "a2add65d8d0396da",
+   "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+   "summary": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+   "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-22T07:28:17+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "fca076345891a05e",
+   "title": "Tories risk looking nasty over rough sleeping",
+   "summary": "To tie himself to such a bold commitment is undoubtedly deserving of scrutiny, but in conflating Burnham’s ambition with his execution, those on the opposition benches may find themselves on the wrong side of public opinion. The post Tories risk looking nasty over rough sleeping appeared first on…",
+   "url": "https://conservativehome.com/2026/12/22/tories-risk-looking-nasty-over-rough-sleeping/",
+   "source": "ConservativeHome",
+   "group": "Party voices",
+   "party_voice": "Conservative",
+   "published": "2026-12-22T07:00:15+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour",
+    "Conservative"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "4f4ab1b1b369806f",
+   "title": "HMRC tax receipts and National Insurance contributions for the UK",
+   "summary": "Summary of HM Revenue and Customs' tax receipts, National Insurance contributions (NICs), and expenditure for the UK.",
+   "url": "https://www.gov.uk/government/statistics/hmrc-tax-and-nics-receipts-for-the-uk",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "national_statistics",
+   "party_voice": "",
+   "published": "2026-12-22T07:00:03Z",
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [
+    "National Insurance"
+   ],
+   "countries": []
+  },
+  {
+   "id": "73f6983ec54ef4a6",
+   "title": "Public sector finances bulletin",
+   "summary": "The public sector finances statistical bulletin.",
+   "url": "https://www.gov.uk/government/statistics/public-sector-finances-bulletin",
+   "source": "HMT",
+   "group": "Government",
+   "kind": "national_statistics",
+   "party_voice": "",
+   "published": "2026-12-22T07:00:03Z",
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "1ee2b4c97a5c567d",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-22T06:54:51+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Europe"
+   ],
+   "tax": [],
+   "countries": [
+    "China",
+    "United States"
+   ]
+  },
+  {
+   "id": "26459adfc2e68713",
+   "title": "David Willetts: So, what is the future of the House of Lords?",
+   "summary": "One of the strengths of the Lords is the real expertise of peers and the less partisan atmosphere, but there can be too many prepared speeches read out with no interventions. We also have a tendency to add extra tweaks and complexities to legislation. The post David Willetts: So, what is the future…",
+   "url": "https://conservativehome.com/2026/12/22/david-willetts-so-what-is-the-future-of-the-house-of-lords/",
+   "source": "ConservativeHome",
+   "group": "Party voices",
+   "party_voice": "Conservative",
+   "published": "2026-12-22T06:30:37+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "6be5c74250ea350e",
+   "title": "Austen Morgan: Could getting rid of the House of Lords be Andy Burham’s apocalypse?",
+   "summary": "The main takeaway of the 10 year plan is: a proposed senate of the nations and regions (replacing the House of Lords). Such a gamble – I fear as a constitutionalist - could see the assisted dying of the labour government in this current parliament, largely by its own hand. The post Austen Morgan:…",
+   "url": "https://conservativehome.com/2026/12/22/austen-morgan-could-getting-rid-of-the-house-of-lords-be-andy-burhams-apocalypse/",
+   "source": "ConservativeHome",
+   "group": "Party voices",
+   "party_voice": "Conservative",
+   "published": "2026-12-22T06:20:50+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "a32355d2f63ef611",
+   "title": "Families to miss out on free Christmas holiday clubs",
+   "summary": "Children will also have their first Christmas since the Covid-19 pandemic without holiday free school meal vouchers.",
+   "url": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-22T06:16:27+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "b61f556ad061bf46",
+   "title": "Jane Austin: We need justice for victims of the Community Infrastructure Levy",
+   "summary": "Imposing CIL liabilities on ordinary homeowners improving their family homes is different to developers undertaking infrastructure projects. The post Jane Austin: We need justice for victims of the Community Infrastructure Levy appeared first on Conservative Home .",
+   "url": "https://conservativehome.com/2026/12/22/jane-austin-we-need-justice-for-victims-of-the-community-infrastructure-levy/",
+   "source": "ConservativeHome",
+   "group": "Party voices",
+   "party_voice": "Conservative",
+   "published": "2026-12-22T06:10:17+00:00",
+   "dateonly": false,
+   "parties": [
+    "Conservative"
+   ],
+   "topics": [
+    "Housing"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "77233cae92491554",
+   "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+   "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+   "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-22T03:30:59+00:00",
    "dateonly": false,
    "parties": [],
    "topics": [],
@@ -20,22 +507,53 @@
    ]
   },
   {
-   "id": "1ee2b4c97a5c567d",
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "id": "e24bfe292296235d",
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
    "group": "Economy news",
    "party_voice": "",
-   "published": "2026-12-22T01:35:15+00:00",
+   "published": "2026-12-22T02:55:57+00:00",
    "dateonly": false,
    "parties": [],
    "topics": [],
    "tax": [],
    "countries": [
-    "China",
     "United States"
    ]
+  },
+  {
+   "id": "cfd4435eead90135",
+   "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+   "summary": "The US House of Representatives has approved legislation designed to prevent foreign adversaries from gaining access to US companies' most advanced computer chips.",
+   "url": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
+   "source": "Sky News Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-22T01:29:00+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": [
+    "United States"
+   ]
+  },
+  {
+   "id": "dbbb97f09b2846fa",
+   "title": "Tagged offenders to be tracked 'within minutes' using new software",
+   "summary": "Criminals wearing electronic tags can now be pinpointed \"within minutes\" by probation officers, the justice secretary has announced.",
+   "url": "https://news.sky.com/story/tagged-offenders-to-be-tracked-within-minutes-using-new-software-13626659",
+   "source": "Sky News Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-22T00:56:00+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
   },
   {
    "id": "dfec35369bce04c7",
@@ -139,7 +657,7 @@
   },
   {
    "id": "31eb3e87f2b9fbe6",
-   "title": "Regional accountability",
+   "title": "Regional accountability committees at Westminster",
    "summary": "A briefing about the Regional Select Committees established by the House of Commons in 2008-10.",
    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12423/",
    "source": "House of Commons Library",
@@ -1594,23 +2112,6 @@
    "topics": [
     "Economy",
     "Elections"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "7c6b5151a4a30777",
-   "title": "Report Pillar 2 top-up taxes: service availability and issues",
-   "summary": "Check the availability and any issues affecting the Report Pillar 2 top-up taxes service.",
-   "url": "https://www.gov.uk/government/publications/report-pillar-2-top-up-taxes-service-availability-and-issues",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "guidance",
-   "party_voice": "",
-   "published": "2026-12-18T15:37:14Z",
-   "parties": [],
-   "topics": [
-    "Tax and spending"
    ],
    "tax": [],
    "countries": []
@@ -6779,25 +7280,6 @@
    "countries": []
   },
   {
-   "id": "00a1c767e885cb05",
-   "title": "Revenue and Customs Brief 17 (2026): VAT reverse charge on services received from abroad",
-   "summary": "This brief explains the reform to the business to business (B2B) reverse charge for services supplied by overseas businesses, announced at Budget 2026.",
-   "url": "https://www.gov.uk/government/publications/revenue-and-customs-brief-17-2026-vat-reverse-charge-on-services-received-from-abroad",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "policy_paper",
-   "party_voice": "",
-   "published": "2026-12-15T16:15:02Z",
-   "parties": [],
-   "topics": [
-    "Tax and spending"
-   ],
-   "tax": [
-    "VAT"
-   ],
-   "countries": []
-  },
-  {
    "id": "33b4aac746b653cc",
    "title": "Income tax rates on income from property, savings and dividends",
    "summary": "In the 2025 Budget the government announced new separate tax rates on income from property, and an increase in tax rates on both savings income and dividend income.",
@@ -7805,21 +8287,6 @@
    "parties": [
     "Green Party"
    ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "3a3845a8fc5b3938",
-   "title": "Currency exchange rates when claiming Carbon Price Relief on Carbon Border Adjustment Mechanism (CBAM) goods",
-   "summary": "Find out about exchange rates for CBAM goods and how they apply to your imports.",
-   "url": "https://www.gov.uk/government/publications/currency-exchange-rates-when-claiming-carbon-price-relief-on-carbon-border-adjustment-mechanism-cbam-goods",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "guidance",
-   "party_voice": "",
-   "published": "2026-12-15T09:17:26Z",
-   "parties": [],
    "topics": [],
    "tax": [],
    "countries": []
@@ -14767,476 +15234,6 @@
    "topics": [],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "0ca7bc3cc3d25856",
-   "title": "Ferrari boss says controversial EV was launched in wrong colour",
-   "summary": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
-   "url": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-09T09:57:07+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "4aaae771186cd4c1",
-   "title": "Research into awareness of MTD and campaign effectiveness",
-   "summary": "Quantitative research with customers to understand awareness and preparedness for Making Tax Digital whilst evaluating the impact of HMRC's campaign.",
-   "url": "https://www.gov.uk/government/publications/research-into-awareness-of-mtd-and-campaign-effectiveness",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "research",
-   "party_voice": "",
-   "published": "2026-12-09T09:30:00Z",
-   "parties": [],
-   "topics": [
-    "Tax and spending"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "d9587d2f4c8a8161",
-   "title": "MTD for Income Tax Baseline Survey (£50,000+)",
-   "summary": "Quantitative research with sole trader and landlords to evaluate the impact of Making Tax Digital for Income Tax",
-   "url": "https://www.gov.uk/government/publications/mtd-for-income-tax-baseline-survey-50000",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "research",
-   "party_voice": "",
-   "published": "2026-12-09T09:30:00Z",
-   "parties": [],
-   "topics": [
-    "Tax and spending"
-   ],
-   "tax": [
-    "Income tax"
-   ],
-   "countries": []
-  },
-  {
-   "id": "60e1af6cbe0e906b",
-   "title": "MTD for Income Tax Baseline Survey (£30,000 to £50,000)",
-   "summary": "Quantitative research with sole trader and landlords to understand current record keeping practices, perceptions of MTD, and wider benefits.",
-   "url": "https://www.gov.uk/government/publications/mtd-for-income-tax-baseline-survey-30000-to-50000",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "research",
-   "party_voice": "",
-   "published": "2026-12-09T09:30:00Z",
-   "parties": [],
-   "topics": [
-    "Tax and spending"
-   ],
-   "tax": [
-    "Income tax"
-   ],
-   "countries": []
-  },
-  {
-   "id": "147cda4a9f0ea981",
-   "title": "Pay Vaping Products Duty",
-   "summary": "How to pay Vaping Products Duty if you are an approved UK vaping products manufacturer, and how long it takes for your payment to reach HMRC.",
-   "url": "https://www.gov.uk/guidance/pay-vaping-products-duty",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "detailed_guide",
-   "party_voice": "",
-   "published": "2026-12-09T09:26:02Z",
-   "parties": [],
-   "topics": [
-    "Economy"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "21b5005093855598",
-   "title": "In The Room | Why thousands of NHS patients are treated in corridors",
-   "summary": "In October, an average of 3,558 NHS patients a day were treated in hospital corridors and other unsuitable spaces in England, often without proper facilities or privacy. Now Health Secretary Yvette Cooper has given hospital bosses just one month to come up with plans to end the practice.",
-   "url": "https://www.independent.co.uk/tv/in-the-room/nhs-corridor-care-crisis-vyette-cooper-hospitals-b3099369.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-09T09:12:07+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "NHS and care"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "41a55a54b60f83a2",
-   "title": "Burnham's Man City disclosures held up by fears of missing meetings",
-   "summary": "Concerns that some of the PM's dealings with the club were still missing has delayed publication.",
-   "url": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-09T08:59:27+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "937168069ac25859",
-   "title": "Software developers supporting presentation of goods notifications",
-   "summary": "Find software developers that can provide software to let you submit presentation of goods notifications for the safety and security process when goods arrive in Northern Ireland.",
-   "url": "https://www.gov.uk/guidance/software-developers-supporting-presentation-of-goods-notifications",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "detailed_guide",
-   "party_voice": "",
-   "published": "2026-12-09T08:44:29Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "Ireland"
-   ]
-  },
-  {
-   "id": "66b1af84096e476e",
-   "title": "Corrections and adjustments",
-   "summary": "Information and examples about corrections and adjustments to benefits in kind and expenses.",
-   "url": "https://www.gov.uk/guidance/draft-guidance-and-legislation-to-aid-preparation-for-reporting-benefits-in-kind-in-real-time/corrections-and-adjustments",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "manual_section",
-   "party_voice": "",
-   "published": "2026-12-09T08:36:27Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "355cfdaed71e9217",
-   "title": "The principal problem with political principles is having to live them, by the book, and still be pragmatic",
-   "summary": "Politics is and has always been a balance between honouring foundational principles and yet applying pragmatism to tackling the problems of the here and now. The post The principal problem with political principles is having to live them, by the book, and still be pragmatic appeared first on…",
-   "url": "https://conservativehome.com/2026/12/09/the-principal-problem-with-political-principles-is-having-to-live-them-by-the-book-and-still-be-pragmatic/",
-   "source": "ConservativeHome",
-   "group": "Party voices",
-   "party_voice": "Conservative",
-   "published": "2026-12-09T07:00:08+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "21e90f571e167cf1",
-   "title": "'Oil costs are so high I boil a kettle to wash up'",
-   "summary": "With oil prices high, resident and businesses are having to find new ways to save money.",
-   "url": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-09T06:38:04+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "4bcbc604fb04de94",
-   "title": "Katie Lam: Why is Labour against transparency in local government?",
-   "summary": "It all points to a Government that sees the basics of local democracy as an inconvenience, rather than as the tools that keep politicians honest. Scrapping the Transparency Code will make it that much harder to hold any council to account, whichever party runs it. The post Katie Lam: Why is Labour…",
-   "url": "https://conservativehome.com/2026/12/09/katie-lam-why-is-labour-against-transparency-in-local-government/",
-   "source": "ConservativeHome",
-   "group": "Party voices",
-   "party_voice": "Conservative",
-   "published": "2026-12-09T06:30:15+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Elections"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "65f977788cf35480",
-   "title": "Max Thompson: The Tories’ full-hearted embrace of the social media ban is a mistake",
-   "summary": "Conservative politicians would be wise to open their eyes to the unintended consequences of the social media ban and learn from the past. Now is not the time for naivety. The post Max Thompson: The Tories’ full-hearted embrace of the social media ban is a mistake appeared first on Conservative Home…",
-   "url": "https://conservativehome.com/2026/12/09/max-thompson-the-tories-full-hearted-embrace-of-the-social-media-ban-is-a-mistake/",
-   "source": "ConservativeHome",
-   "group": "Party voices",
-   "party_voice": "Conservative",
-   "published": "2026-12-09T06:20:53+00:00",
-   "dateonly": false,
-   "parties": [
-    "Conservative"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "f543c3797e391b29",
-   "title": "Lana Hempsall: Burnham’s Welfare reform end of term report? ‘Must try harder’",
-   "summary": "Conservatives have long argued for personal responsibility, a stake in work, and honesty about the difference between those who cannot work and those who have been told not to try. If a Labour Prime Minister wants to borrow those arguments, we should make a bold offer to support him, even if lots…",
-   "url": "https://conservativehome.com/2026/12/09/lana-hempsall-burnhams-welfare-reform-end-of-term-report-must-try-harder/",
-   "source": "ConservativeHome",
-   "group": "Party voices",
-   "party_voice": "Conservative",
-   "published": "2026-12-09T06:10:57+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour",
-    "Conservative"
-   ],
-   "topics": [
-    "Party leadership"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "ada6f21f272f780f",
-   "title": "Donald Trump's net worth falls to its lowest level this year",
-   "summary": "Donald Trump's net worth has fallen to its lowest level this year following a sell-off in cryptocurrency and a drop in the value of his investments.",
-   "url": "https://news.sky.com/story/trumps-net-worth-falls-to-lowest-level-this-year-after-dropping-more-than-100m-in-a-single-day-13621761",
-   "source": "Sky News Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-09T03:03:00+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "United States"
-   ]
-  },
-  {
-   "id": "678fda7c02101c14",
-   "title": "Amount jurors can claim for lost earnings should increase, peers say",
-   "summary": "A report by the House of Lords Justice and Home Affairs Committee highlights that rates have not been updated since 2010.",
-   "url": "https://www.bbc.co.uk/news/articles/ck868dp7pv76o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-09T02:18:13+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "c074f3c91650ff39",
-   "title": "Britain urged to invest in second nuclear deterrent as threats rise",
-   "summary": "The UK should invest in a second nuclear deterrent, a new report has warned.",
-   "url": "https://news.sky.com/story/uk-urged-to-invest-in-second-nuclear-deterrent-as-threats-rise-13621764",
-   "source": "Sky News Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-09T01:48:00+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "a563f87825213770",
-   "title": "Councils say local government shake-up has cost millions and delayed decisions",
-   "summary": "Under paused plans the current system of county, district and borough councils would be replaced by unitary authorities in many areas.",
-   "url": "https://www.bbc.co.uk/news/articles/cxvg2r6r9jgvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-09T01:18:02+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "f1803e05a313904f",
-   "title": "Government criticised over ‘absurd’ jury service payments which sit below minimum wage",
-   "summary": "The last review of juror expenses took place in 2010 and no inflation-linked uplift has been applied since, according to the Justice and Home Affairs Committee",
-   "url": "https://www.independent.co.uk/news/uk/politics/jury-service-payments-government-jurors-b3099178.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-09T00:01:21+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "541e811cf5221a72",
-   "title": "7 in 10 want cap on political donations after Reform’s £72m funding controversy",
-   "summary": "Andy Burnham’s mentor Lord Blunkett calls on government to act",
-   "url": "https://www.independent.co.uk/news/uk/politics/7-in-10-want-cap-on-political-donations-after-reform-s-ps72m-funding-controversy-b3098828.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-09T00:01:00+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "05814a106d59dc28",
-   "title": "Are you one of the millions who will get a £10 Christmas bonus?",
-   "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
-   "url": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-09T00:00:11+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "d5f7e6f13e49b2ab",
-   "title": "A resurgence for the soap that grows on trees",
-   "summary": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
-   "url": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-09T00:00:08+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "298f27ad3ce1db78",
-   "title": "Flexibility on £1.5bn budget offer, but Stormont must raise £600m",
-   "summary": "Pay rows could be settled by front-loading £1.5bn budget offer but Stormont must still raise revenue.",
-   "url": "https://www.bbc.co.uk/news/articles/cm93r6g31219o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-08T22:25:55+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Tax and spending",
-    "Economy"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "86e26e7c213c0dbf",
-   "title": "UK needs second nuclear deterrent amid ‘genuine doubt’ US will back Nato allies",
-   "summary": "New report calls on Britain and France to ‘shoulder the burden’ of a new nuclear deterrent for Europe",
-   "url": "https://www.independent.co.uk/news/uk/politics/nuclear-deterrent-policy-exchange-report-trump-b3098839.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-08T22:10:58+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Europe"
-   ],
-   "tax": [],
-   "countries": [
-    "France",
-    "United States"
-   ]
-  },
-  {
-   "id": "8db906e9d0c5bad4",
-   "title": "Tories ready to trigger Commons vote to block ‘Netflix tax’ as licence fee row rumbles on",
-   "summary": "Kemi Badenoch has accused Labour of having a ‘tax addiction’",
-   "url": "https://www.independent.co.uk/news/uk/politics/netflix-tax-bbc-licence-fee-burnham-badenoch-b3099154.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-08T22:00:04+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour",
-    "Conservative"
-   ],
-   "topics": [
-    "Tax and spending"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "eb8d756df7a620ff",
-   "title": "The NATO Parliamentary Assembly and UK delegations",
-   "summary": "The NATO Parliamentary Assembly provides a forum for parliamentarians from the NATO Member States to debate key defence and security challenges.",
-   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-8951/",
-   "source": "House of Commons Library",
-   "group": "Analysis",
-   "party_voice": "",
-   "published": "2026-12-08T20:50:32+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Defence"
-   ],
-   "tax": [],
-   "countries": [
-    "NATO"
-   ]
-  },
-  {
-   "id": "96f7ec186c260d0f",
-   "title": "MPs approve initial £3bn to begin revamp of Parliament",
-   "summary": "A decision on plans for a longer-term, more expensive restoration of Parliament is expected in 2030.",
-   "url": "https://www.bbc.co.uk/news/articles/c3pw4jeellk1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-08T20:35:24+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "1a775fcccd36cca4",
-   "title": "MPs approve £3 billion plan to renovate crumbling Houses of Parliament",
-   "summary": "The vote took place on Tuesday evening",
-   "url": "https://www.independent.co.uk/news/uk/politics/houses-of-parliament-renovations-plans-mp-vote-b3099109.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-08T19:50:01+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
   }
  ],
  "feeds": [
@@ -15244,7 +15241,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 0,
+   "new": 4,
    "note": ""
   },
   {
@@ -15258,14 +15255,14 @@
    "name": "Sky News Politics",
    "group": "News",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 0,
+   "new": 3,
    "note": ""
   },
   {
@@ -15279,14 +15276,14 @@
    "name": "Sky News Business",
    "group": "Economy news",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
    "name": "ConservativeHome",
    "group": "Party voices",
    "ok": true,
-   "new": 0,
+   "new": 4,
    "note": ""
   },
   {
@@ -15342,7 +15339,7 @@
    "name": "Tax Policy Associates",
    "group": "Tax and fiscal",
    "ok": true,
-   "new": 2,
+   "new": 1,
    "note": ""
   },
   {
@@ -19070,7 +19067,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 224165,
+   "signatures": 224937,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -19079,7 +19076,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 184501,
+   "signatures": 184520,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -19088,7 +19085,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 136295,
+   "signatures": 136362,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -19097,7 +19094,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 122756,
+   "signatures": 123306,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -19106,7 +19103,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 118346,
+   "signatures": 118361,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -19115,7 +19112,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 108986,
+   "signatures": 108993,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -19124,7 +19121,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 101244,
+   "signatures": 101263,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": true,
@@ -19133,7 +19130,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 97157,
+   "signatures": 97399,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -19142,7 +19139,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 92692,
+   "signatures": 92764,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -19151,7 +19148,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 75081,
+   "signatures": 75162,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -19160,7 +19157,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 69737,
+   "signatures": 69815,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -19169,7 +19166,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 64932,
+   "signatures": 64988,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
@@ -19515,104 +19512,104 @@
    "source": "ONS",
    "series": [
     {
-     "d": "2024 OCT",
-     "v": -19.09
-    },
-    {
      "d": "2024 NOV",
-     "v": -13.26
+     "v": -13.37
     },
     {
      "d": "2024 DEC",
-     "v": -18.42
+     "v": -18.5
     },
     {
      "d": "2025 JAN",
-     "v": 14.96
+     "v": 14.97
     },
     {
      "d": "2025 FEB",
-     "v": -11.65
+     "v": -11.64
     },
     {
      "d": "2025 MAR",
-     "v": -13.44
+     "v": -13.42
     },
     {
      "d": "2025 APR",
-     "v": -20.17
+     "v": -20.2
     },
     {
      "d": "2025 MAY",
-     "v": -18.26
+     "v": -18.27
     },
     {
      "d": "2025 JUN",
-     "v": -24.29
+     "v": -24.27
     },
     {
      "d": "2025 JUL",
-     "v": -1.5
+     "v": -1.38
     },
     {
      "d": "2025 AUG",
-     "v": -15.37
+     "v": -15.25
     },
     {
      "d": "2025 SEP",
-     "v": -22.78
+     "v": -22.65
     },
     {
      "d": "2025 OCT",
-     "v": -16.19
+     "v": -16.06
     },
     {
      "d": "2025 NOV",
-     "v": -9.94
+     "v": -9.81
     },
     {
      "d": "2025 DEC",
-     "v": -12.94
+     "v": -12.8
     },
     {
      "d": "2026 JAN",
-     "v": 31.96
+     "v": 31.67
     },
     {
      "d": "2026 FEB",
-     "v": -12.83
+     "v": -10.62
     },
     {
      "d": "2026 MAR",
-     "v": -12.02
+     "v": -11.05
     },
     {
      "d": "2026 APR",
-     "v": -23.11
+     "v": -22.93
     },
     {
      "d": "2026 MAY",
-     "v": -19.04
+     "v": -18.71
     },
     {
      "d": "2026 JUN",
-     "v": -13.04
+     "v": -12.71
     },
     {
      "d": "2026 JUL",
-     "v": 0.24
+     "v": 0.47
     },
     {
      "d": "2026 AUG",
-     "v": -16.43
+     "v": -16.06
     },
     {
      "d": "2026 SEP",
-     "v": -22.88
+     "v": -22.13
     },
     {
      "d": "2026 OCT",
-     "v": -17.04
+     "v": -16.38
+    },
+    {
+     "d": "2026 NOV",
+     "v": -8.68
     }
    ],
    "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/j5ii/pusf"
@@ -19624,10 +19621,6 @@
    "good": "down",
    "source": "ONS",
    "series": [
-    {
-     "d": "2024 OCT",
-     "v": 93.7
-    },
     {
      "d": "2024 NOV",
      "v": 94.5
@@ -19642,7 +19635,7 @@
     },
     {
      "d": "2025 FEB",
-     "v": 92.9
+     "v": 92.8
     },
     {
      "d": "2025 MAR",
@@ -19674,7 +19667,7 @@
     },
     {
      "d": "2025 OCT",
-     "v": 93.9
+     "v": 93.8
     },
     {
      "d": "2025 NOV",
@@ -19682,7 +19675,7 @@
     },
     {
      "d": "2025 DEC",
-     "v": 94.2
+     "v": 94.1
     },
     {
      "d": "2026 JAN",
@@ -19694,7 +19687,7 @@
     },
     {
      "d": "2026 MAR",
-     "v": 93.0
+     "v": 92.9
     },
     {
      "d": "2026 APR",
@@ -19702,26 +19695,30 @@
     },
     {
      "d": "2026 MAY",
-     "v": 94.3
+     "v": 94.2
     },
     {
      "d": "2026 JUN",
-     "v": 94.7
+     "v": 94.5
     },
     {
      "d": "2026 JUL",
-     "v": 94.1
-    },
-    {
-     "d": "2026 AUG",
      "v": 93.9
     },
     {
+     "d": "2026 AUG",
+     "v": 93.8
+    },
+    {
      "d": "2026 SEP",
-     "v": 94.6
+     "v": 94.4
     },
     {
      "d": "2026 OCT",
+     "v": 95.4
+    },
+    {
+     "d": "2026 NOV",
      "v": 95.8
     }
    ],
@@ -19759,7 +19756,7 @@
      "v": 4.0
     },
     {
-     "d": "2026-12-18",
+     "d": "2026-12-21",
      "v": 4.0
     }
    ],
