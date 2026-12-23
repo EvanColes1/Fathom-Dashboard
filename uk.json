@@ -1,7 +1,715 @@
 {
- "updated": "2026-12-22T12:58:33.329719+00:00",
- "since": "2026-11-22",
+ "updated": "2026-12-23T12:42:05.442359+00:00",
+ "since": "2026-11-23",
  "whitehall": [
+  {
+   "title": "Trade with Serbia",
+   "url": "https://www.gov.uk/guidance/trade-with-serbia",
+   "published": "2026-12-23T12:24:10Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "BIST",
+    "DBT",
+    "DIT"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Serbia"
+   ]
+  },
+  {
+   "title": "Trade with Chile",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-chile-association-agreement",
+   "published": "2026-12-23T12:22:27Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "BIST",
+    "DBT",
+    "DIT"
+   ],
+   "themes": [],
+   "regions": [
+    "americas"
+   ],
+   "countries": [
+    "Chile"
+   ]
+  },
+  {
+   "title": "Trade with the CARIFORUM States",
+   "url": "https://www.gov.uk/guidance/summary-of-the-cariforum-uk-economic-partnership-agreement-epa",
+   "published": "2026-12-23T12:21:18Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "BIST",
+    "DBT",
+    "DIT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Capture Redress Scheme: required information and documentation",
+   "url": "https://www.gov.uk/government/publications/capture-redress-scheme-required-information-and-documentation",
+   "published": "2026-12-23T12:18:49Z",
+   "kind": "guidance",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Trade with Japan",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-japan-comprehensive-economic-partnership-agreement",
+   "published": "2026-12-23T12:09:47Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "asia_pacific"
+   ],
+   "countries": [
+    "Japan"
+   ]
+  },
+  {
+   "title": "Trade with Turkey",
+   "url": "https://www.gov.uk/guidance/summary-of-the-uk-turkey-trade-agreement",
+   "published": "2026-12-23T12:08:03Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "BIST",
+    "DBT",
+    "DIT"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Turkey"
+   ]
+  },
+  {
+   "title": "People with significant control: guidance on regime for legal entities",
+   "url": "https://www.gov.uk/government/publications/people-with-significant-control-guidance-on-regime-for-legal-entities",
+   "published": "2026-12-23T11:49:18Z",
+   "kind": "guidance",
+   "orgs": [
+    "BIST",
+    "DBT",
+    "Companies House"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Business population estimates 2025",
+   "url": "https://www.gov.uk/government/statistics/business-population-estimates-2025",
+   "published": "2026-12-23T11:44:27Z",
+   "kind": "official_statistics",
+   "orgs": [
+    "DBT",
+    "BIST"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Register of people with significant control",
+   "url": "https://www.gov.uk/government/publications/register-of-people-with-significant-control",
+   "published": "2026-12-23T11:41:09Z",
+   "kind": "guidance",
+   "orgs": [
+    "BIST",
+    "DBT",
+    "Companies House"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Capture Redress Scheme: independent panel assessment framework",
+   "url": "https://www.gov.uk/government/publications/capture-redress-scheme-independent-panel-assessment-framework",
+   "published": "2026-12-23T11:39:39Z",
+   "kind": "guidance",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Capture Redress Scheme: independent panel chair framework",
+   "url": "https://www.gov.uk/government/publications/capture-redress-scheme-independent-panel-chair-framework",
+   "published": "2026-12-23T11:39:36Z",
+   "kind": "guidance",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Interministerial Group for Business and Industry: communiqués",
+   "url": "https://www.gov.uk/government/publications/interministerial-group-for-business-and-industry-communiques",
+   "published": "2026-12-23T11:32:44Z",
+   "kind": "notice",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "People with significant control: summary guidance",
+   "url": "https://www.gov.uk/government/publications/people-with-significant-control-summary-guidance",
+   "published": "2026-12-23T11:27:16Z",
+   "kind": "guidance",
+   "orgs": [
+    "BIST",
+    "DBT",
+    "Companies House"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "People with significant control requirements",
+   "url": "https://www.gov.uk/government/collections/people-with-significant-control-requirements",
+   "published": "2026-12-23T11:24:38Z",
+   "kind": "document_collection",
+   "orgs": [
+    "DBT",
+    "Companies House",
+    "BIST"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "FCDO Statement on Craig and Lindsay Foreman",
+   "url": "https://www.gov.uk/government/news/fcdo-statement-on-craig-and-lindsay-foreman",
+   "published": "2026-12-23T11:17:47Z",
+   "kind": "news_story",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Border Force seizes rare ancient demon head at Heathrow",
+   "url": "https://www.gov.uk/government/news/border-force-seizes-rare-ancient-demon-head-at-heathrow",
+   "published": "2026-12-23T11:10:07Z",
+   "kind": "news_story",
+   "orgs": [
+    "Home Office",
+    "Border Force"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Trade remedies notice: definitive anti-dumping duty on certain engine oils and hydraulic fluids originating from Lithuania and the United Arab Emirates",
+   "url": "https://www.gov.uk/government/publications/trade-remedies-notice-provisional-anti-dumping-duty-on-certain-engine-oils-and-hydraulic-fluids-from-lithuania-and-the-united-arab-emirates-uae",
+   "published": "2026-12-23T11:00:00Z",
+   "kind": "notice",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [
+    "trade"
+   ],
+   "regions": [
+    "europe_eurasia",
+    "mena"
+   ],
+   "countries": [
+    "Lithuania",
+    "United Arab Emirates"
+   ]
+  },
+  {
+   "title": "Sri Lanka travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/sri-lanka",
+   "published": "2026-12-23T10:26:40Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "asia_pacific"
+   ],
+   "countries": [
+    "Sri Lanka"
+   ]
+  },
+  {
+   "title": "Global human rights and IHL sanctions: guidance",
+   "url": "https://www.gov.uk/government/publications/global-human-rights-and-ihl-sanctions-guidance",
+   "published": "2026-12-23T09:49:36Z",
+   "kind": "statutory_guidance",
+   "orgs": [
+    "FCDO",
+    "OFSI"
+   ],
+   "themes": [
+    "sanctions"
+   ],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Japan: medical",
+   "url": "https://www.gov.uk/government/publications/japan-list-of-doctors-and-medical-facilities",
+   "published": "2026-12-23T09:29:22Z",
+   "kind": "guidance",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "asia_pacific"
+   ],
+   "countries": [
+    "Japan"
+   ]
+  },
+  {
+   "title": "Early years safeguarding: digital device, AI and data protection",
+   "url": "https://www.gov.uk/government/publications/early-years-safeguarding-digital-device-ai-and-data-protection",
+   "published": "2026-12-23T09:01:23Z",
+   "kind": "guidance",
+   "orgs": [
+    "DfE",
+    "Home Office",
+    "NCSC"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Lebanon: translators",
+   "url": "https://www.gov.uk/government/publications/lebanon-translators",
+   "published": "2026-12-23T08:52:02Z",
+   "kind": "guidance",
+   "orgs": [
+    "FCO",
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia",
+    "mena"
+   ],
+   "countries": [
+    "United Kingdom",
+    "Lebanon"
+   ]
+  },
+  {
+   "title": "Arrested or in prison in Lebanon",
+   "url": "https://www.gov.uk/government/publications/lebanon-prisoner-pack",
+   "published": "2026-12-23T08:48:14Z",
+   "kind": "guidance",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia",
+    "mena"
+   ],
+   "countries": [
+    "United Kingdom",
+    "Lebanon"
+   ]
+  },
+  {
+   "title": "UK recycles nuclear submarine for first time",
+   "url": "https://www.gov.uk/government/news/uk-recycles-nuclear-submarine-for-first-time",
+   "published": "2026-12-23T00:01:03Z",
+   "kind": "press_release",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "UK ETS allocation table for operators of installations",
+   "url": "https://www.gov.uk/government/publications/uk-ets-allocation-table-for-operators-of-installations",
+   "published": "2026-12-22T17:15:00Z",
+   "kind": "notice",
+   "orgs": [
+    "DESNZ"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "UK Emissions Trading Scheme (UK ETS): technical guidance and tools",
+   "url": "https://www.gov.uk/government/collections/uk-emissions-trading-scheme-uk-ets-technical-guidance-and-tools",
+   "published": "2026-12-22T17:15:00Z",
+   "kind": "document_collection",
+   "orgs": [
+    "DESNZ"
+   ],
+   "themes": [
+    "climate"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "UK ETS: Activity level report template",
+   "url": "https://www.gov.uk/government/publications/uk-ets-activity-level-report-template",
+   "published": "2026-12-22T17:15:00Z",
+   "kind": "guidance",
+   "orgs": [
+    "DESNZ"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Participating in the UK Emissions Trading Scheme (UK ETS)",
+   "url": "https://www.gov.uk/government/publications/participating-in-the-uk-ets",
+   "published": "2026-12-22T17:15:00Z",
+   "kind": "guidance",
+   "orgs": [
+    "DESNZ"
+   ],
+   "themes": [
+    "climate"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Energy leads government’s drive to reindustrialise Britain",
+   "url": "https://www.gov.uk/government/news/energy-leads-governments-drive-to-reindustrialise-britain",
+   "published": "2026-12-22T16:23:59Z",
+   "kind": "press_release",
+   "orgs": [
+    "DESNZ"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Ministry of Defence Police: misconduct hearings",
+   "url": "https://www.gov.uk/guidance/ministry-of-defence-police-misconduct-hearings",
+   "published": "2026-12-22T16:19:47Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Energy infrastructure development applications: decisions",
+   "url": "https://www.gov.uk/government/collections/energy-infrastructure-development-applications-decisions",
+   "published": "2026-12-22T16:19:18Z",
+   "kind": "document_collection",
+   "orgs": [
+    "DESNZ"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Fosse Green Energy: development consent order, Planning Act 2008",
+   "url": "https://www.gov.uk/government/publications/fosse-green-energy-development-consent-order-planning-act-2008",
+   "published": "2026-12-22T16:18:57Z",
+   "kind": "decision",
+   "orgs": [
+    "DESNZ"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Capture Redress Scheme: legal costs framework",
+   "url": "https://www.gov.uk/government/publications/capture-redress-scheme-legal-costs-framework",
+   "published": "2026-12-22T15:57:21Z",
+   "kind": "guidance",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Notices to exporters",
+   "url": "https://www.gov.uk/government/collections/notices-to-exporters",
+   "published": "2026-12-22T15:25:01Z",
+   "kind": "document_collection",
+   "orgs": [
+    "BIST",
+    "ECJU",
+    "OTSI"
+   ],
+   "themes": [
+    "sanctions"
+   ],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "UK subsidy control regime: statutory guidance",
+   "url": "https://www.gov.uk/government/publications/uk-subsidy-control-statutory-guidance",
+   "published": "2026-12-22T15:15:26Z",
+   "kind": "statutory_guidance",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "UK nuclear safeguards support programme: reports on activities and progress",
+   "url": "https://www.gov.uk/government/collections/uk-safeguards-support-programme-report-on-activities-and-progress",
+   "published": "2026-12-22T15:12:19Z",
+   "kind": "document_collection",
+   "orgs": [
+    "DESNZ",
+    "BEIS"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "UK nuclear safeguards support programme: report on activities and progress 2024 to 2026",
+   "url": "https://www.gov.uk/government/publications/uk-nuclear-safeguards-support-programme-report-on-activities-and-progress-2024-to-2026",
+   "published": "2026-12-22T15:12:13Z",
+   "kind": "corporate_report",
+   "orgs": [
+    "DESNZ"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Azerbaijan travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan",
+   "published": "2026-12-22T15:12:00Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Azerbaijan"
+   ]
+  },
+  {
+   "title": "UK-Vietnam Free Trade Agreement: committee documents",
+   "url": "https://www.gov.uk/government/collections/uk-vietnam-free-trade-agreement-committee-documents",
+   "published": "2026-12-22T14:59:01Z",
+   "kind": "document_collection",
+   "orgs": [
+    "BIST",
+    "DBT"
+   ],
+   "themes": [
+    "trade"
+   ],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Accounting officer system statements",
+   "url": "https://www.gov.uk/government/collections/accounting-officer-system-statements",
+   "published": "2026-12-22T14:34:58Z",
+   "kind": "document_collection",
+   "orgs": [
+    "HMT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "HM Treasury Accounting Officer System Statement 2026",
+   "url": "https://www.gov.uk/government/publications/hm-treasury-accounting-officer-system-statement-2026",
+   "published": "2026-12-22T14:34:45Z",
+   "kind": "corporate_report",
+   "orgs": [
+    "HMT"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "The International Residual Mechanism for Criminal Tribunals must transition towards a substantially smaller, more efficient framework: UK Explanation of Vote at the UN Security Council",
+   "url": "https://www.gov.uk/government/speeches/the-international-residual-mechanism-for-criminal-tribunals-must-transition-towards-a-substantially-smaller-more-efficient-framework-uk-explanation-of",
+   "published": "2026-12-22T14:15:38Z",
+   "kind": "speech",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [
+    "politics"
+   ],
+   "regions": [
+    "europe_eurasia",
+    "global"
+   ],
+   "countries": [
+    "United Kingdom",
+    "United Nations"
+   ]
+  },
+  {
+   "title": "Serbia travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/serbia",
+   "published": "2026-12-22T13:00:58Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Serbia"
+   ]
+  },
   {
    "title": "Communiqués from the Interministerial Group for Trade",
    "url": "https://www.gov.uk/government/collections/communiques-from-the-interministerial-group-for-trade",
@@ -344,7 +1052,7 @@
   {
    "title": "Drones have transformed the war in Sudan, bringing death and destruction to civilians far beyond the conflict’s front lines: UK statement at the UN Security Council",
    "url": "https://www.gov.uk/government/speeches/drones-have-transformed-the-war-in-sudan-bringing-death-and-destruction-to-civilians-far-beyond-the-conflicts-front-lines-uk-statement-at-the-un-secur",
-   "published": "2026-12-21T17:05:37Z",
+   "published": "2026-12-21T17:05:00Z",
    "kind": "speech",
    "orgs": [
     "FCDO"
@@ -687,20 +1395,6 @@
    "kind": "promotional",
    "orgs": [
     "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Energy infrastructure development applications: decisions",
-   "url": "https://www.gov.uk/government/collections/energy-infrastructure-development-applications-decisions",
-   "published": "2026-12-21T11:34:30Z",
-   "kind": "document_collection",
-   "orgs": [
-    "DESNZ"
    ],
    "themes": [],
    "regions": [
@@ -1128,150 +1822,6 @@
    ]
   },
   {
-   "title": "Bulgaria travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/bulgaria",
-   "published": "2026-12-18T16:31:55Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Bulgaria"
-   ]
-  },
-  {
-   "title": "Belgium travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/belgium",
-   "published": "2026-12-18T16:31:32Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Belgium"
-   ]
-  },
-  {
-   "title": "Slovenia travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/slovenia",
-   "published": "2026-12-18T16:31:09Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Slovenia"
-   ]
-  },
-  {
-   "title": "Austria travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/austria",
-   "published": "2026-12-18T16:31:04Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Austria"
-   ]
-  },
-  {
-   "title": "Slovakia travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/slovakia",
-   "published": "2026-12-18T16:30:28Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Slovakia"
-   ]
-  },
-  {
-   "title": "Romania travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/romania",
-   "published": "2026-12-18T16:29:52Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Romania"
-   ]
-  },
-  {
-   "title": "Italy travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/italy",
-   "published": "2026-12-18T16:29:45Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Italy"
-   ]
-  },
-  {
-   "title": "Iceland travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/iceland",
-   "published": "2026-12-18T16:29:34Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Iceland"
-   ]
-  },
-  {
-   "title": "Hungary travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/hungary",
-   "published": "2026-12-18T16:29:26Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Hungary"
-   ]
-  },
-  {
    "title": "Armed forces pensions",
    "url": "https://www.gov.uk/guidance/pensions-and-compensation-for-veterans",
    "published": "2026-12-18T16:23:35Z",
@@ -1655,24 +2205,6 @@
    ]
   },
   {
-   "title": "Notices to exporters",
-   "url": "https://www.gov.uk/government/collections/notices-to-exporters",
-   "published": "2026-12-18T10:45:51Z",
-   "kind": "document_collection",
-   "orgs": [
-    "BIST",
-    "ECJU",
-    "OTSI"
-   ],
-   "themes": [
-    "sanctions"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
    "title": "EU Settlement Scheme: caseworker guidance",
    "url": "https://www.gov.uk/government/publications/eu-settlement-scheme-caseworker-guidance",
    "published": "2026-12-18T10:38:58Z",
@@ -1868,577 +2400,6 @@
    "countries": [
     "European Union"
    ]
-  },
-  {
-   "title": "Open general export licence (export after repair/replacement under warranty: military goods)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-export-after-repair-replacement-under-warranty-military-goods",
-   "published": "2026-12-18T10:00:11Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Open general export licence software and source code for military goods",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-software-and-source-code-for-military-goods",
-   "published": "2026-12-18T10:00:11Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Open general export licence: exports under the US-UK defence trade co-operation treaty",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-export-under-the-us-uk-defence-trade-co-operation-treaty",
-   "published": "2026-12-18T10:00:11Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [
-    "conflict",
-    "trade"
-   ],
-   "regions": [
-    "europe_eurasia",
-    "americas"
-   ],
-   "countries": [
-    "United Kingdom",
-    "United States"
-   ]
-  },
-  {
-   "title": "Open general export licence (military goods: collaborative project Typhoon)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-military-goods-collaborative-project-typhoon",
-   "published": "2026-12-18T10:00:11Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [
-    "conflict",
-    "climate"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Open general export licence (export for repair/replacement under warranty: dual-use items)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-export-for-repair-replacement-under-warranty-dual-use-items",
-   "published": "2026-12-18T10:00:11Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DBT",
-    "BIST"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Open general export licence (oil and gas exploration: dual-use items)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-oil-and-gas-exploration-dual-use-items",
-   "published": "2026-12-18T10:00:11Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [
-    "energy"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Open general export licence (export for repair/replacement under warranty: military goods)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-export-for-repair-replacement-under-warranty-military-goods--7",
-   "published": "2026-12-18T10:00:11Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Open general export licence military goods: for demonstration",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-military-goods-for-demonstration--9",
-   "published": "2026-12-18T10:00:11Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Open general export licence (exports in support of Joint Strike Fighter: F-35 Lightning II)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-exports-in-support-of-joint-strike-fighter-f-35-lightning-ii",
-   "published": "2026-12-18T10:00:11Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [
-    "conflict",
-    "trade"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Open general export licence (military goods: A400M collaborative programme)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-military-goods-a400m-collaborative-programme",
-   "published": "2026-12-18T10:00:11Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DBT",
-    "BIST"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Open general export licence (information security items)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-information-security-items",
-   "published": "2026-12-18T10:00:10Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Open general export licence (export of dual-use items to EU member states)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-export-of-dual-use-items-to-eu-member-states",
-   "published": "2026-12-18T10:00:10Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DBT",
-    "BIST"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "European Union"
-   ]
-  },
-  {
-   "title": "Open general export licence (PCBs and components for dual-use items)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-pcbs-and-components-for-dual-use-items",
-   "published": "2026-12-18T10:00:10Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Open general export licence PCBs and components for military goods",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-pcbs-and-components-for-military-goods",
-   "published": "2026-12-18T10:00:10Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DBT",
-    "BIST"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Open general export licence (military components)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-military-components",
-   "published": "2026-12-18T10:00:10Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Open general export licence (chemicals)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-chemicals",
-   "published": "2026-12-18T10:00:10Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "BIST",
-    "DBT"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Open general export licence (historic military vehicles and artillery pieces)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-historic-military-vehicles-and-artillery-pieces--3",
-   "published": "2026-12-18T10:00:10Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "European Union"
-   ]
-  },
-  {
-   "title": "Open general export licence (exports or transfers in support of UK government defence contracts)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-exports-or-transfers-in-support-of-uk-government-defence-contracts",
-   "published": "2026-12-18T10:00:10Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [
-    "conflict",
-    "trade"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Open general export licence (military and dual-use goods: UK forces deployed in embargoed destinations)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-military-and-dual-use-goods-uk-force-deployed-in-embargoed-destinations",
-   "published": "2026-12-18T10:00:10Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Open general export licence X",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-x",
-   "published": "2026-12-18T10:00:10Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Open general export licence (vintage aircraft)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-vintage-aircraft",
-   "published": "2026-12-18T10:00:10Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "European Union"
-   ]
-  },
-  {
-   "title": "Open general export licence technology for military goods",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-technology-for-military-goods",
-   "published": "2026-12-18T10:00:10Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Open general export licence (export after exhibition or demonstration: military goods)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-export-after-exhibition-or-demonstration-military-goods",
-   "published": "2026-12-18T10:00:10Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Open general export licence (military surplus vehicles)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-military-surplus-vehicles",
-   "published": "2026-12-18T10:00:10Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Open general export licence (historic military goods)",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-historic-military-goods",
-   "published": "2026-12-18T10:00:10Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Open general export licence - access overseas to software and technology for military goods: individual use only",
-   "url": "https://www.gov.uk/government/publications/open-general-export-licence-access-overseas-to-software-and-technology-for-military-goods-individual-use-only",
-   "published": "2026-12-18T10:00:10Z",
-   "kind": "guidance",
-   "orgs": [
-    "ECJU",
-    "DIT",
-    "DBT"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Smart Secure Electricity Systems (SSES) Programme: first phase energy smart appliances regulations",
-   "url": "https://www.gov.uk/government/consultations/smart-secure-electricity-systems-sses-programme-first-phase-energy-smart-appliances-regulations",
-   "published": "2026-12-18T09:59:37Z",
-   "kind": "consultation_outcome",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [
-    "energy"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "MAA regulatory notices (RN)",
-   "url": "https://www.gov.uk/government/publications/maa-regulatory-notices-rn",
-   "published": "2026-12-18T09:44:53Z",
-   "kind": "regulation",
-   "orgs": [
-    "MOD",
-    "MAA"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "HMT workforce management information",
-   "url": "https://www.gov.uk/government/collections/workforce-management--2",
-   "published": "2026-12-18T09:28:15Z",
-   "kind": "document_collection",
-   "orgs": [
-    "HMT"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Controlled drugs and precursor chemicals: annual returns forms",
-   "url": "https://www.gov.uk/government/publications/controlled-drugs-annual-returns-form",
-   "published": "2026-12-18T08:48:34Z",
-   "kind": "form",
-   "orgs": [
-    "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "PACE Code B 2026",
-   "url": "https://www.gov.uk/government/publications/pace-code-b-2026",
-   "published": "2026-12-18T08:44:19Z",
-   "kind": "policy_paper",
-   "orgs": [
-    "Home Office"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Home Guard service questionnaire",
-   "url": "https://www.gov.uk/government/publications/home-guard-service-questionnaire",
-   "published": "2026-12-18T08:00:04Z",
-   "kind": "form",
-   "orgs": [
-    "MOD"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
   }
  ],
  "laws": [
@@ -2606,87 +2567,87 @@
  "attention": [
   {
    "country": "United States",
-   "news_7d": 535,
+   "news_7d": 529,
    "contributions": 123,
    "debates": 1,
    "statements": 0
   },
   {
-   "country": "Ukraine",
-   "news_7d": 278,
-   "contributions": 195,
-   "debates": 3,
-   "statements": 4
-  },
-  {
    "country": "Israel",
-   "news_7d": 260,
+   "news_7d": 286,
    "contributions": 68,
    "debates": 1,
    "statements": 0
   },
   {
+   "country": "Ukraine",
+   "news_7d": 254,
+   "contributions": 195,
+   "debates": 3,
+   "statements": 4
+  },
+  {
    "country": "Russia",
-   "news_7d": 243,
+   "news_7d": 214,
    "contributions": 157,
    "debates": 0,
    "statements": 2
   },
   {
    "country": "Palestine",
-   "news_7d": 172,
+   "news_7d": 181,
    "contributions": 71,
    "debates": 1,
    "statements": 1
   },
   {
    "country": "Iran",
-   "news_7d": 159,
+   "news_7d": 181,
    "contributions": 84,
    "debates": 0,
    "statements": 3
   },
   {
-   "country": "China",
-   "news_7d": 143,
-   "contributions": 111,
-   "debates": 1,
-   "statements": 3
-  },
-  {
    "country": "France",
-   "news_7d": 142,
+   "news_7d": 143,
    "contributions": 60,
    "debates": 0,
    "statements": 2
   },
   {
-   "country": "India",
-   "news_7d": 89,
-   "contributions": 35,
-   "debates": 0,
-   "statements": 1
+   "country": "China",
+   "news_7d": 135,
+   "contributions": 111,
+   "debates": 1,
+   "statements": 3
   },
   {
    "country": "Nigeria",
-   "news_7d": 81,
+   "news_7d": 94,
    "contributions": 14,
    "debates": 0,
    "statements": 1
   },
   {
-   "country": "G7 / G20",
-   "news_7d": 76,
+   "country": "Lebanon",
+   "news_7d": 85,
    "contributions": 0,
    "debates": 0,
    "statements": 0
   },
   {
-   "country": "Lebanon",
-   "news_7d": 75,
-   "contributions": 0,
+   "country": "India",
+   "news_7d": 74,
+   "contributions": 35,
    "debates": 0,
-   "statements": 0
+   "statements": 1
+  },
+  {
+   "country": "Yemen",
+   "news_7d": 58,
+   "contributions": 4,
+   "debates": 0,
+   "statements": 2
   }
  ],
  "issues": [

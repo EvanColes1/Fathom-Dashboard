@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-23T10:22:02.232286+00:00",
+ "updated": "2026-12-23T12:42:05.442359+00:00",
  "feeds": [
   {
    "name": "BBC World",
    "group": "World news",
    "ok": true,
-   "new": 11,
+   "new": 1,
    "note": ""
   },
   {
    "name": "Al Jazeera",
    "group": "World news",
    "ok": true,
-   "new": 24,
+   "new": 6,
    "note": ""
   },
   {
@@ -26,14 +26,14 @@
    "name": "France 24",
    "group": "World news",
    "ok": true,
-   "new": 14,
+   "new": 1,
    "note": ""
   },
   {
    "name": "DW",
    "group": "World news",
    "ok": true,
-   "new": 2,
+   "new": 1,
    "note": ""
   },
   {
@@ -54,43 +54,43 @@
    "name": "RFE/RL",
    "group": "Regional",
    "ok": true,
-   "new": 1,
+   "new": 2,
    "note": ""
   },
   {
    "name": "Kyiv Independent",
    "group": "Regional",
-   "ok": false,
-   "new": 0,
-   "note": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Akyivindependent.com%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "new": 3,
+   "note": "via backup feed"
   },
   {
    "name": "The Diplomat",
    "group": "Regional",
    "ok": true,
-   "new": 1,
+   "new": 4,
    "note": ""
   },
   {
    "name": "Middle East Eye",
    "group": "Regional",
    "ok": true,
-   "new": 0,
+   "new": 7,
    "note": ""
   },
   {
    "name": "AllAfrica",
    "group": "Regional",
    "ok": true,
-   "new": 14,
+   "new": 9,
    "note": ""
   },
   {
    "name": "Americas Quarterly",
    "group": "Regional",
-   "ok": false,
-   "new": 0,
-   "note": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aamericasquarterly.org%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "new": 2,
+   "note": "via backup feed"
   },
   {
    "name": "Crisis Group",
@@ -102,15 +102,15 @@
   {
    "name": "Chatham House",
    "group": "Think tank",
-   "ok": false,
-   "new": 0,
-   "note": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Achathamhouse.org%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "new": 16,
+   "note": "via backup feed"
   },
   {
    "name": "RUSI",
    "group": "Think tank",
    "ok": true,
-   "new": 3,
+   "new": 4,
    "note": ""
   },
   {
@@ -123,9 +123,9 @@
   {
    "name": "Carnegie",
    "group": "Think tank",
-   "ok": false,
-   "new": 0,
-   "note": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Acarnegieendowment.org%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "new": 9,
+   "note": "via backup feed"
   },
   {
    "name": "ECFR",
@@ -145,36 +145,36 @@
    "name": "War on the Rocks",
    "group": "Think tank",
    "ok": true,
-   "new": 8,
+   "new": 5,
    "note": ""
   },
   {
    "name": "OFAC and US Treasury sanctions",
    "group": "Sanctions",
-   "ok": false,
-   "new": 0,
-   "note": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=OFAC%20sanctions%20designates%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "new": 5,
+   "note": ""
   },
   {
    "name": "UK Financial Sanctions (OFSI)",
    "group": "Sanctions",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
    "name": "OilPrice.com",
    "group": "Energy",
    "ok": true,
-   "new": 4,
+   "new": 1,
    "note": ""
   },
   {
    "name": "IEA News",
    "group": "Energy",
-   "ok": false,
-   "new": 0,
-   "note": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aiea.org%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "new": 14,
+   "note": ""
   },
   {
    "name": "Carbon Brief",
@@ -187,21 +187,21 @@
    "name": "gCaptain",
    "group": "Maritime",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
    "name": "Splash247",
    "group": "Maritime",
    "ok": true,
-   "new": 7,
+   "new": 0,
    "note": ""
   },
   {
    "name": "The Maritime Executive",
    "group": "Maritime",
    "ok": true,
-   "new": 6,
+   "new": 0,
    "note": ""
   },
   {
@@ -214,9 +214,9 @@
   {
    "name": "UNHCR News",
    "group": "Migration",
-   "ok": false,
-   "new": 0,
-   "note": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aunhcr.org%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "new": 13,
+   "note": "via backup feed"
   },
   {
    "name": "Migration Policy Institute",
@@ -235,9 +235,9 @@
   {
    "name": "Bulletin of the Atomic Scientists",
    "group": "Nuclear",
-   "ok": false,
-   "new": 0,
-   "note": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Athebulletin.org%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en"
+   "ok": true,
+   "new": 3,
+   "note": "via backup feed"
   },
   {
    "name": "IAEA News",
