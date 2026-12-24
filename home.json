@@ -1,7 +1,42 @@
 {
- "updated": "2026-12-23T19:06:02.385678+00:00",
+ "updated": "2026-12-24T01:33:09.114055+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "46d73c7ec3408882",
+   "title": "US and China agree to extend trade truce by six months",
+   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-24T00:39:29+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": [
+    "China",
+    "United States"
+   ]
+  },
+  {
+   "id": "8db4f7deac897a11",
+   "title": "Solving homelessness ‘gets to the heart of what Christmas is all about’, says Burnham in festive message",
+   "summary": "‘At the heart of the Christmas story is a family looking for somewhere to stay,’ says PM",
+   "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-christmas-message-homelessness-b3107573.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-24T00:01:00+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
   {
    "id": "86a6613421b22b64",
    "title": "Joanne Young case is ‘tip of the iceberg’ and is being fuelled by ‘dehumanising’ online pornography, warns UN special rapporteur",
@@ -10,7 +45,7 @@
    "source": "Independent Politics",
    "group": "News",
    "party_voice": "",
-   "published": "2026-12-23T18:02:55+00:00",
+   "published": "2026-12-23T23:29:43+00:00",
    "dateonly": false,
    "parties": [],
    "topics": [],
@@ -19,13 +54,13 @@
   },
   {
    "id": "ddba9e0b93f99975",
-   "title": "Medals stolen from ex armed forces minister",
+   "title": "Lord offers £50k for ex-minister's stolen medals",
    "summary": "Al Carns says his Distinguished Service Order (DSO), Military Cross, and OBE were taken.",
    "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Politics",
    "group": "News",
    "party_voice": "",
-   "published": "2026-12-23T17:41:21+00:00",
+   "published": "2026-12-23T20:04:41+00:00",
    "dateonly": false,
    "parties": [],
    "topics": [
@@ -33,6 +68,23 @@
    ],
    "tax": [],
    "countries": []
+  },
+  {
+   "id": "2e009c6635669b5b",
+   "title": "Britain ‘could veto’ Argentina joining trade deal over Falklands stance",
+   "summary": "It comes amid increasing tensions between the UK and Javier Milei, who has claimed the South Atlantic archipelago was ‘under illegal foreign occupation’",
+   "url": "https://www.independent.co.uk/news/uk/politics/falkland-islands-uk-government-trade-deal-b3107729.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-23T19:24:06+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": [
+    "Argentina"
+   ]
   },
   {
    "id": "f07875a34a1475cd",
@@ -48,23 +100,6 @@
    "topics": [],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "2e009c6635669b5b",
-   "title": "Britain ‘could veto’ Argentina joining trade deal over Falklands stance",
-   "summary": "It comes amid increasing tensions between the UK and Javier Milei, who has claimed the South Atlantic archipelago was ‘under illegal foreign occupation’",
-   "url": "https://www.independent.co.uk/news/uk/politics/falkland-islands-uk-government-trade-deal-b3107729.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-23T16:56:33+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "Argentina"
-   ]
   },
   {
    "id": "332640db73325b6d",
@@ -15194,36 +15229,6 @@
     "National Insurance"
    ],
    "countries": []
-  },
-  {
-   "id": "967796a1308c6d3f",
-   "title": "Education Campaign Tracking research report",
-   "summary": "Research to evaluate the effectiveness of the 2026 Education Communication advertising campaign.",
-   "url": "https://www.gov.uk/government/publications/education-campaign-tracking-research-report",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "research",
-   "party_voice": "",
-   "published": "2026-12-10T09:30:06Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "38ade9034e5de7d5",
-   "title": "Digital Channel Shift campaign tracking report 2025 to 2026",
-   "summary": "Research to evaluate the effectiveness of the 2025 to 2026 Digital Channel Shift advertising campaign.",
-   "url": "https://www.gov.uk/government/publications/digital-channel-shift-campaign-tracking-report-2025-to-2026",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "research",
-   "party_voice": "",
-   "published": "2026-12-10T09:30:06Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
   }
  ],
  "feeds": [
@@ -15231,7 +15236,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 6,
+   "new": 0,
    "note": ""
   },
   {
@@ -15252,14 +15257,14 @@
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 3,
+   "new": 1,
    "note": ""
   },
   {
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 2,
+   "new": 1,
    "note": ""
   },
   {
@@ -15273,7 +15278,7 @@
    "name": "ConservativeHome",
    "group": "Party voices",
    "ok": true,
-   "new": 2,
+   "new": 0,
    "note": ""
   },
   {
@@ -15301,7 +15306,7 @@
    "name": "House of Commons Library",
    "group": "Analysis",
    "ok": true,
-   "new": 3,
+   "new": 0,
    "note": ""
   },
   {
@@ -19057,7 +19062,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 228957,
+   "signatures": 229513,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -19066,7 +19071,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 184616,
+   "signatures": 184628,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -19075,7 +19080,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 136700,
+   "signatures": 136740,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -19084,7 +19089,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 125223,
+   "signatures": 125420,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -19093,7 +19098,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 118429,
+   "signatures": 118439,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -19102,7 +19107,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 109037,
+   "signatures": 109048,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -19111,7 +19116,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 101391,
+   "signatures": 101397,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": true,
@@ -19120,7 +19125,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 97973,
+   "signatures": 98023,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -19129,7 +19134,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 94424,
+   "signatures": 94510,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -19138,7 +19143,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 75776,
+   "signatures": 75900,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -19147,7 +19152,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 70114,
+   "signatures": 70165,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -19156,7 +19161,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 65643,
+   "signatures": 65915,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
