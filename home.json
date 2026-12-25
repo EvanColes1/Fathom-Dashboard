@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-25T01:25:48.207164+00:00",
+ "updated": "2026-12-25T10:45:16.106232+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "3147c53c5a4a98eb",
+   "title": "Exclusive: we name the men who dodged tax by posing as tin miners",
+   "summary": "Tax Policy Associates can exclusively reveal the names of 39 Devon men suspected of avoiding tax by pretending to be tin miners. Our report is unfortunately a little late. On 2 December 1340 the King ordered the Exchequer to collect the tax. We found the story thanks to Glyph Machina, a project…",
+   "url": "https://taxpolicy.org.uk/2026/12/25/medieval-tax-avoidance/",
+   "source": "Tax Policy Associates",
+   "group": "Tax and fiscal",
+   "party_voice": "",
+   "published": "2026-12-25T08:37:24+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Tax and spending"
+   ],
+   "tax": [],
+   "countries": []
+  },
   {
    "id": "ef5dfdbfe851bd23",
    "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
@@ -10,7 +27,7 @@
    "source": "BBC Business",
    "group": "Economy news",
    "party_voice": "",
-   "published": "2026-12-24T22:54:03+00:00",
+   "published": "2026-12-25T08:19:46+00:00",
    "dateonly": false,
    "parties": [],
    "topics": [],
@@ -18,6 +35,21 @@
    "countries": [
     "Turkey"
    ]
+  },
+  {
+   "id": "b8ef5aa604f482e2",
+   "title": "Christmas shows 'our fears can be met with hope beyond measure'",
+   "summary": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
+   "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-25T07:52:16+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
   },
   {
    "id": "341be6b05c9c996b",
@@ -90,6 +122,23 @@
    "countries": [
     "Canada"
    ]
+  },
+  {
+   "id": "ca211990104bcb4a",
+   "title": "Labour minister's birth rate comments 'worrying', academic says",
+   "summary": "Comments from women and equalities minister Bridget Phillipson - about British women having more babies - have been described as \"tone deaf\" and \"worrying\" by a campaigner and an academic, respectively.",
+   "url": "https://news.sky.com/story/labour-ministers-birth-rate-comments-worrying-academic-says-13627329",
+   "source": "Sky News Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-24T19:01:00+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": []
   },
   {
    "id": "d915091996cb2516",
@@ -481,6 +530,25 @@
    "topics": [],
    "tax": [],
    "countries": []
+  },
+  {
+   "id": "49b998cde24b8031",
+   "title": "Former defence secretary says he was summoned to appear in a Russian court on terrorism charges",
+   "summary": "Sir Ben Wallace has told Sky News he was scheduled for a military court hearing in Moscow on terrorism charges on Thursday, after Russia launched legal proceedings against him.",
+   "url": "https://news.sky.com/story/sir-ben-wallace-says-he-was-summoned-to-appear-in-a-russian-court-today-on-terrorism-charges-13627177",
+   "source": "Sky News Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-24T07:18:00+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Defence"
+   ],
+   "tax": [],
+   "countries": [
+    "Russia"
+   ]
   },
   {
    "id": "c36e539b03b2eb78",
@@ -13725,38 +13793,6 @@
    "countries": []
   },
   {
-   "id": "095937c114178ac9",
-   "title": "Poundland administrators offer discounts to cash in on festive retail rush",
-   "summary": "Poundland's administrators are kicking off a wave of discounts this weekend as they seek to drive footfall to the stricken chain's stores ahead of the busiest weekend of the retail calendar.",
-   "url": "https://news.sky.com/story/poundland-administrators-offer-discounts-to-cash-in-on-festive-retail-rush-13622639",
-   "source": "Sky News Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-11T10:10:00+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "be53e22e885e03f9",
-   "title": "UK economy stalls in October but overall growth robust",
-   "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
-   "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-11T10:07:51+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Economy"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "60a1807785cfc418",
    "title": "Payment problems: enquiries",
    "summary": "Contact HMRC if you’re having problems making a payment.",
@@ -14142,23 +14178,6 @@
    "countries": []
   },
   {
-   "id": "dcf43157677daf8d",
-   "title": "Nvidia to stop selling AI chips to some customers in 'stunning' change",
-   "summary": "Nvidia's boss says the company will stop selling its high-powered AI chips to some international cloud computing providers amid fears of possible smuggling to China.",
-   "url": "https://news.sky.com/story/nvidia-to-stop-selling-ai-chips-to-some-customers-in-stunning-change-13622634",
-   "source": "Sky News Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-11T09:29:00+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "China"
-   ]
-  },
-  {
    "id": "0c128593bde8ae9f",
    "title": "PFI Centre of Excellence",
    "summary": "The PFI Centre of Excellence is run by NISTA to provide expert support and advice to departments and contracting authorities.",
@@ -14183,278 +14202,6 @@
    "kind": "detailed_guide",
    "party_voice": "",
    "published": "2026-12-11T09:07:35Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "3da2017a51663ab3",
-   "title": "I've stockpiled a lot of water in case of emergency, says Badenoch",
-   "summary": "Politicians have revealed what they are stockpiling as a government campaign urges households to be prepared for crises.",
-   "url": "https://www.bbc.co.uk/news/articles/cxzd9e06vmvqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-11T08:48:47+00:00",
-   "dateonly": false,
-   "parties": [
-    "Conservative"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "871e496e698aabd5",
-   "title": "JD Vance says NHS is ‘one of the world’s worst healthcare systems’",
-   "summary": "The US vice president said the NHS has left doctors badly paid and patients ‘miserable’",
-   "url": "https://www.independent.co.uk/news/uk/politics/jd-vance-nhs-worst-healthcare-uk-b3102065.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-11T08:01:00+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "NHS and care"
-   ],
-   "tax": [],
-   "countries": [
-    "United States"
-   ]
-  },
-  {
-   "id": "87096d734662bcbc",
-   "title": "Burnham the prig threatens Badenoch and Farage with an early election, but they could respond with a pact",
-   "summary": "The great difficulty in any pact is that candidates have to be stood down: if they have not yet been selected, this becomes much less of a problem. The post Burnham the prig threatens Badenoch and Farage with an early election, but they could respond with a pact appeared first on Conservative Home .",
-   "url": "https://conservativehome.com/2026/12/11/burnham-the-prig-threatens-badenoch-and-farage-with-an-early-election-but-they-could-respond-with-a-pact/",
-   "source": "ConservativeHome",
-   "group": "Party voices",
-   "party_voice": "Conservative",
-   "published": "2026-12-11T07:00:12+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour",
-    "Conservative",
-    "Reform UK"
-   ],
-   "topics": [
-    "Elections"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "0fe52395e82a3407",
-   "title": "Sarah Ingham: Why the BBC must go subscription",
-   "summary": "Those Labour MPs should realise Netflix, Disney+ and the rest could go nuclear and simply stop broadcasting in Britain. Goodbye Rivals, hello Mrs Brown’s Boys. Instead of embroiling overseas private companies in a failing business model, the BBC should learn from them and move to subscription. The…",
-   "url": "https://conservativehome.com/2026/12/11/sarah-ingham-why-the-bbc-must-go-subscription/",
-   "source": "ConservativeHome",
-   "group": "Party voices",
-   "party_voice": "Conservative",
-   "published": "2026-12-11T06:30:19+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "1ed53465f58a5eb7",
-   "title": "Rhys Laverty: Private medical insurance is now for the many, not the few",
-   "summary": "With 59 per cent of voters preferring NHS reform over increased funding, any government which facilitates a more mixed model of healthcare provision will find themselves - unlike Gordon Brown - vindicated twenty years from now. The post Rhys Laverty: Private medical insurance is now for the many,…",
-   "url": "https://conservativehome.com/2026/12/11/rhys-laverty-private-medical-insurance-is-now-for-the-many-not-the-few/",
-   "source": "ConservativeHome",
-   "group": "Party voices",
-   "party_voice": "Conservative",
-   "published": "2026-12-11T06:20:38+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Elections",
-    "NHS and care"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "0a300e5a428456e0",
-   "title": "What GWR renationalisation means for passengers",
-   "summary": "GWR is returning to public ownership, but will fares, delays and overcrowding improve?",
-   "url": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-11T06:20:05+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "5992303d742ad07b",
-   "title": "UK economy unexpectedly flatlines with no growth recorded in October",
-   "summary": "The UK economy surprisingly flatlined with zero growth recorded over the course of a month, according to the latest official figures.",
-   "url": "https://news.sky.com/story/uk-economy-flatlines-with-no-growth-recorded-in-october-13622592",
-   "source": "Sky News Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-11T06:20:00+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Economy"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "bd3476ac60f26b00",
-   "title": "Mice destroy £10k of donated toys before Christmas",
-   "summary": "The Toy Project rehomes unwanted toys, selling some through its shops and donating others.",
-   "url": "https://www.bbc.co.uk/news/articles/cvkg50y01w5ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-11T06:19:42+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "c3e70f43476f33cb",
-   "title": "RAF enlists AI and lasers in £3.85bn Typhoon fighter jet maintenance deal",
-   "summary": "The MoD says the 10-year contract with BAE Systems will support 750 jobs at RAF Lossiemouth and Coningsby, as well as 450 jobs at other sites.",
-   "url": "https://www.bbc.co.uk/news/articles/c5m2lj1e89pwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-11T06:17:49+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Economy"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "f839398da7a8da84",
-   "title": "Christmas gifts donated for 1,400 children",
-   "summary": "More than 800 referrals have been made to a charity providing Christmas gifts for children in Bristol.",
-   "url": "https://www.bbc.co.uk/news/articles/cq99elnd2e7lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-11T06:15:25+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "d3ca9c1f3d1ed1ab",
-   "title": "Seb James: The Green Party is taking foreign policy debates into the Council Chamber",
-   "summary": "A Green Party councillor who stated that he had not stood for election to discuss litter collections or local services. He said he had stood to discuss genocide and world affairs. The post Seb James: The Green Party is taking foreign policy debates into the Council Chamber appeared first on…",
-   "url": "https://conservativehome.com/2026/12/11/seb-james-the-green-party-is-taking-foreign-policy-debates-into-the-council-chamber/",
-   "source": "ConservativeHome",
-   "group": "Party voices",
-   "party_voice": "Conservative",
-   "published": "2026-12-11T06:10:55+00:00",
-   "dateonly": false,
-   "parties": [
-    "Green Party"
-   ],
-   "topics": [
-    "Elections"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "4fb174cd3d15079c",
-   "title": "Who is Time Person of The Year Dario Amodei?",
-   "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
-   "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-11T04:44:15+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "213cbf1bdaf7a203",
-   "title": "More than £9bn of COVID fraud and errors still not recovered, MPs say",
-   "summary": "More than £9bn of the estimated £10.9bn lost to fraud and error during the COVID pandemic has still not been recovered, a damning report by MPs has found.",
-   "url": "https://news.sky.com/story/more-than-9bn-of-covid-fraud-and-errors-still-not-recovered-mps-say-13622571",
-   "source": "Sky News Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-11T03:27:00+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "8baebcd6a1c62c01",
-   "title": "£3.85bn fighter jet contract will make war 'less likely', says Streeting",
-   "summary": "A £3.85bn investment to maintain Britain's fighter jets will help to make war \"less likely\" amid growing security threats to Europe, Defence Secretary Wes Streeting has said.",
-   "url": "https://news.sky.com/story/uks-385bn-fighter-jet-contract-will-make-war-less-likely-says-streeting-13622570",
-   "source": "Sky News Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-11T02:58:00+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Europe",
-    "Defence"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "82a2720d76861167",
-   "title": "Chris Mason: Five big moments for PM before Christmas break",
-   "summary": "The BBC row, Manchester City meetings and social care are among the unresolved issues Andy Burnham faces next week.",
-   "url": "https://www.bbc.co.uk/news/articles/cr8942qej1nwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-11T01:53:50+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "NHS and care"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "59c91aaaafc5813d",
-   "title": "More than £9bn lost to Covid fraud still to be recovered, MPs warn",
-   "summary": "MPs want a full investigation into claims of corruption and favouritism in procurement contracts.",
-   "url": "https://www.bbc.co.uk/news/articles/cw8dv2r19ev3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-11T01:34:21+00:00",
-   "dateonly": false,
    "parties": [],
    "topics": [],
    "tax": [],
@@ -15041,7 +14788,7 @@
    "name": "Sky News Politics",
    "group": "News",
    "ok": true,
-   "new": 0,
+   "new": 2,
    "note": ""
   },
   {
@@ -15055,7 +14802,7 @@
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 2,
+   "new": 1,
    "note": ""
   },
   {
@@ -15125,7 +14872,7 @@
    "name": "Tax Policy Associates",
    "group": "Tax and fiscal",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
@@ -18853,7 +18600,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 230743,
+   "signatures": 230982,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -18862,7 +18609,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 184645,
+   "signatures": 184652,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -18871,7 +18618,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 136817,
+   "signatures": 136831,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -18880,7 +18627,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 125931,
+   "signatures": 126021,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -18889,7 +18636,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 118460,
+   "signatures": 118468,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -18898,7 +18645,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 109067,
+   "signatures": 109071,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -18907,7 +18654,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 101422,
+   "signatures": 101429,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": true,
@@ -18916,7 +18663,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 98134,
+   "signatures": 98155,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -18925,7 +18672,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 94871,
+   "signatures": 94940,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -18934,7 +18681,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 76120,
+   "signatures": 76145,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -18943,7 +18690,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 70288,
+   "signatures": 70294,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -18952,7 +18699,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 66226,
+   "signatures": 66258,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
