@@ -1,7 +1,124 @@
 {
- "updated": "2026-12-24T12:48:35.880550+00:00",
- "since": "2026-11-24",
+ "updated": "2026-12-25T12:38:41.621442+00:00",
+ "since": "2026-11-25",
  "whitehall": [
+  {
+   "title": "When someone dies in Cuba",
+   "url": "https://www.gov.uk/guidance/when-someone-dies-in-cuba",
+   "published": "2026-12-24T15:46:54Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia",
+    "americas"
+   ],
+   "countries": [
+    "United Kingdom",
+    "Cuba"
+   ]
+  },
+  {
+   "title": "Cuba: information for victims of rape and sexual assault",
+   "url": "https://www.gov.uk/guidance/cuba-information-for-victims-of-rape-and-sexual-assault",
+   "published": "2026-12-24T15:32:22Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia",
+    "americas"
+   ],
+   "countries": [
+    "United Kingdom",
+    "Cuba"
+   ]
+  },
+  {
+   "title": "Mental health support for British nationals in Czechia",
+   "url": "https://www.gov.uk/guidance/mental-health-support-for-british-nationals-in-czechia",
+   "published": "2026-12-24T14:06:28Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom",
+    "Czechia"
+   ]
+  },
+  {
+   "title": "Kenya travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/kenya",
+   "published": "2026-12-24T13:52:22Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "africa"
+   ],
+   "countries": [
+    "Kenya"
+   ]
+  },
+  {
+   "title": "Somalia travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/somalia",
+   "published": "2026-12-24T13:36:22Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "africa"
+   ],
+   "countries": [
+    "Somalia"
+   ]
+  },
+  {
+   "title": "Reduce your risk from terrorism while abroad",
+   "url": "https://www.gov.uk/guidance/reduce-your-risk-from-terrorism-while-abroad",
+   "published": "2026-12-24T13:13:54Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Mozambique travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/mozambique",
+   "published": "2026-12-24T12:59:53Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "africa"
+   ],
+   "countries": [
+    "Mozambique"
+   ]
+  },
   {
    "title": "Reference Documents for The Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020",
    "url": "https://www.gov.uk/government/publications/reference-documents-for-the-customs-tariff-preferential-trade-arrangements-eu-exit-regulations-2020",
@@ -1753,59 +1870,6 @@
    "countries": []
   },
   {
-   "title": "56 American leaders awarded Marshall Scholarships to study in UK",
-   "url": "https://www.gov.uk/government/news/56-american-leaders-awarded-marshall-scholarships-to-study-in-uk",
-   "published": "2026-12-21T14:57:10Z",
-   "kind": "press_release",
-   "orgs": [
-    "MACC",
-    "British Council",
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia",
-    "americas"
-   ],
-   "countries": [
-    "United Kingdom",
-    "United States"
-   ]
-  },
-  {
-   "title": "Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships, 2009 [MS No.12/2026]",
-   "url": "https://www.gov.uk/government/publications/hong-kong-international-convention-for-the-safe-and-environmentally-sound-recycling-of-ships-2009-ms-no122026",
-   "published": "2026-12-21T14:44:37Z",
-   "kind": "international_treaty",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [
-    "maritime"
-   ],
-   "regions": [
-    "asia_pacific"
-   ],
-   "countries": [
-    "China"
-   ]
-  },
-  {
-   "title": "Trade and Cooperation Agreement Governance",
-   "url": "https://www.gov.uk/government/collections/trade-and-cooperation-agreement-governance",
-   "published": "2026-12-21T14:00:00Z",
-   "kind": "document_collection",
-   "orgs": [
-    "Cabinet Office",
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
    "title": "Management of health and safety in defence – chapter 16: Safety occurrence reporting and investigation (JSP 375, volume 1)",
    "url": "https://www.gov.uk/government/publications/management-of-health-and-safety-in-defence-chapter-16-safety-occurrence-reporting-and-investigation-jsp-375-volume-1",
    "published": "2026-12-21T13:21:11Z",
@@ -1951,20 +2015,6 @@
    "countries": []
   },
   {
-   "title": "Georgia travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/georgia",
-   "published": "2026-12-21T10:46:01Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
    "title": "Fake toys, no joy: Border Force warns families before Christmas",
    "url": "https://www.gov.uk/government/news/fake-toys-no-joy-border-force-warns-families-before-christmas",
    "published": "2026-12-21T10:30:02Z",
@@ -1978,22 +2028,6 @@
     "global"
    ],
    "countries": []
-  },
-  {
-   "title": "Medical repatriation companies in the UK",
-   "url": "https://www.gov.uk/guidance/medical-repatriation-companies-in-the-uk",
-   "published": "2026-12-21T10:19:46Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
   },
   {
    "title": "Bloomberg, LSEG and Tradeweb to support trading in UK digital instrument",
@@ -2030,22 +2064,6 @@
    ]
   },
   {
-   "title": "Papua New Guinea travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/papua-new-guinea",
-   "published": "2026-12-21T09:59:35Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "asia_pacific"
-   ],
-   "countries": [
-    "Pacific Islands"
-   ]
-  },
-  {
    "title": "Enabling interoperable electric vehicle (EV) smart charging and vehicle-to-grid (V2G) technology",
    "url": "https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology",
    "published": "2026-12-21T09:30:00Z",
@@ -2058,24 +2076,6 @@
     "global"
    ],
    "countries": []
-  },
-  {
-   "title": "UK-China Cooperation on Intellectual Property",
-   "url": "https://www.gov.uk/government/case-studies/uk-china-cooperation-on-intellectual-property",
-   "published": "2026-12-21T09:08:54Z",
-   "kind": "case_study",
-   "orgs": [
-    "FCO",
-    "FCDO",
-    "IPO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
   },
   {
    "title": "Protective Security for Faith Communities Scheme",
@@ -2627,87 +2627,87 @@
  "attention": [
   {
    "country": "United States",
-   "news_7d": 505,
-   "contributions": 117,
+   "news_7d": 456,
+   "contributions": 111,
    "debates": 1,
    "statements": 0
   },
   {
    "country": "Israel",
-   "news_7d": 261,
+   "news_7d": 255,
    "contributions": 67,
    "debates": 1,
    "statements": 0
   },
   {
    "country": "Ukraine",
-   "news_7d": 256,
-   "contributions": 189,
+   "news_7d": 237,
+   "contributions": 184,
    "debates": 3,
    "statements": 4
   },
   {
    "country": "Russia",
-   "news_7d": 203,
-   "contributions": 153,
-   "debates": 0,
-   "statements": 2
-  },
-  {
-   "country": "Iran",
-   "news_7d": 185,
-   "contributions": 80,
+   "news_7d": 191,
+   "contributions": 150,
    "debates": 0,
    "statements": 2
   },
   {
    "country": "Palestine",
-   "news_7d": 179,
-   "contributions": 63,
+   "news_7d": 174,
+   "contributions": 62,
    "debates": 1,
-   "statements": 1
+   "statements": 0
   },
   {
-   "country": "China",
-   "news_7d": 124,
-   "contributions": 107,
-   "debates": 1,
-   "statements": 3
-  },
-  {
-   "country": "France",
-   "news_7d": 123,
-   "contributions": 59,
+   "country": "Iran",
+   "news_7d": 172,
+   "contributions": 78,
    "debates": 0,
    "statements": 2
   },
   {
-   "country": "Nigeria",
-   "news_7d": 94,
-   "contributions": 14,
+   "country": "France",
+   "news_7d": 113,
+   "contributions": 53,
    "debates": 0,
-   "statements": 1
+   "statements": 2
+  },
+  {
+   "country": "China",
+   "news_7d": 106,
+   "contributions": 98,
+   "debates": 1,
+   "statements": 3
   },
   {
    "country": "Lebanon",
-   "news_7d": 87,
+   "news_7d": 86,
    "contributions": 0,
    "debates": 0,
    "statements": 0
   },
   {
+   "country": "Nigeria",
+   "news_7d": 75,
+   "contributions": 13,
+   "debates": 0,
+   "statements": 1
+  },
+  {
    "country": "India",
    "news_7d": 66,
-   "contributions": 35,
+   "contributions": 32,
    "debates": 0,
    "statements": 1
   },
   {
    "country": "Yemen",
-   "news_7d": 56,
-   "contributions": 4,
+   "news_7d": 53,
+   "contributions": 3,
    "debates": 0,
-   "statements": 2
+   "statements": 1
   }
  ],
  "issues": [
@@ -2720,13 +2720,13 @@
   {
    "term": "sanctions",
    "theme": "sanctions",
-   "contributions": 94,
+   "contributions": 88,
    "debates": 3
   },
   {
    "term": "energy security",
    "theme": "energy",
-   "contributions": 108,
+   "contributions": 98,
    "debates": 0
   },
   {
@@ -2756,7 +2756,7 @@
   {
    "term": "nuclear deterrent",
    "theme": "nuclear",
-   "contributions": 12,
+   "contributions": 11,
    "debates": 0
   }
  ],

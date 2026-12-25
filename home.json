@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-25T10:45:16.106232+00:00",
+ "updated": "2026-12-25T12:38:41.621442+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "5d932261390e14ab",
+   "title": "Vladimir Putin directly responds to Andy Burnham’s Ukraine stance",
+   "summary": "The prime minister condemned the ‘illegal invasion’ of Ukraine at his first G20 summit as leader",
+   "url": "https://www.independent.co.uk/news/uk/politics/putin-war-andy-burnham-russia-ukraine-b3108366.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-25T11:36:56+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Party leadership"
+   ],
+   "tax": [],
+   "countries": [
+    "Russia",
+    "Ukraine",
+    "G7 / G20"
+   ]
+  },
   {
    "id": "3147c53c5a4a98eb",
    "title": "Exclusive: we name the men who dodged tax by posing as tin miners",
@@ -13709,21 +13732,6 @@
    "countries": []
   },
   {
-   "id": "6d706f3f67bb1102",
-   "title": "Majority of people in UK ‘concerned’ about AI impact, says OECD",
-   "summary": "Research by the global economics organisation found that workplace adoption of AI remains ‘limited’ and ‘shallow’.",
-   "url": "https://www.independent.co.uk/news/uk/politics/organisation-for-economic-cooperation-and-development-chatgpt-claude-press-association-b3101069.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-11T11:30:34+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "349bd366415000ec",
    "title": "Old plots, new plans, and certainly no pies",
    "summary": "Morning all, Does it feel like we’ve been waiting ten years for the Government’s ten-year plan? Not quite, but for us policy nerds it really has felt like a while. To pass the time, the team and I have produced the missing ten-year economic and fiscal outlook and look that looks ahead to how the ……",
@@ -13753,41 +13761,6 @@
    "parties": [],
    "topics": [
     "Tax and spending"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "e0d9ddcbfd20616e",
-   "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-   "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-11T11:15:53+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "China",
-    "United States"
-   ]
-  },
-  {
-   "id": "a2ead5b3ba4799b2",
-   "title": "Elizabeth Hall: Sometimes a pause is simply that – a pause",
-   "summary": "But let us not confuse urgency with haste. We are rebuilding a Party with the ambition not simply to win the next general election, but to govern effectively thereafter. The calibre of the parliamentary candidates we select will be fundamental to our ability to do both. The post Elizabeth Hall:…",
-   "url": "https://conservativehome.com/2026/12/11/elizabeth-hall-sometimes-a-pause-is-simply-that-a-pause/",
-   "source": "ConservativeHome",
-   "group": "Party voices",
-   "party_voice": "Conservative",
-   "published": "2026-12-11T11:00:10+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Elections"
    ],
    "tax": [],
    "countries": []
@@ -14788,21 +14761,21 @@
    "name": "Sky News Politics",
    "group": "News",
    "ok": true,
-   "new": 2,
+   "new": 0,
    "note": ""
   },
   {
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
@@ -14872,7 +14845,7 @@
    "name": "Tax Policy Associates",
    "group": "Tax and fiscal",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
@@ -18600,7 +18573,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 230982,
+   "signatures": 231072,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -18618,7 +18591,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 136831,
+   "signatures": 136840,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -18627,7 +18600,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 126021,
+   "signatures": 126046,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -18636,7 +18609,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 118468,
+   "signatures": 118472,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -18645,7 +18618,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 109071,
+   "signatures": 109073,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -18654,7 +18627,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 101429,
+   "signatures": 101432,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": true,
@@ -18663,7 +18636,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 98155,
+   "signatures": 98165,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -18672,7 +18645,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 94940,
+   "signatures": 94960,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -18681,7 +18654,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 76145,
+   "signatures": 76157,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -18699,7 +18672,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 66258,
+   "signatures": 66264,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
