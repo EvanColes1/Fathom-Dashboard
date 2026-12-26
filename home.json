@@ -1,7 +1,56 @@
 {
- "updated": "2026-12-26T11:56:42.416216+00:00",
+ "updated": "2026-12-26T17:43:38.265893+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "0c258764dd73248c",
+   "title": "Boxing Day sales off to steady start, early data suggests",
+   "summary": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
+   "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-26T16:51:44+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "b13f4ce11485b0fc",
+   "title": "Burnham's devolution arguments 'insulting' to people of Wales, says constitutional expert",
+   "summary": "The prime minister and Welsh secretary are accused of being \"dishonest\" in arguing against more devolution.",
+   "url": "https://www.bbc.co.uk/news/articles/c6799neqzpylo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-26T11:12:48+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Party leadership"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "2c6edfe51d8662d0",
+   "title": "New national walking routes to be created alongside rivers in England",
+   "summary": "The government said it will fund a new two-mile walk along the River Brent that will connect parks.",
+   "url": "https://www.bbc.co.uk/news/articles/cqvggxd45rkeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-26T10:59:20+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
   {
    "id": "c177107cb5eca796",
    "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
@@ -11,6 +60,21 @@
    "group": "Economy news",
    "party_voice": "",
    "published": "2026-12-26T09:50:53+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "349d11edfc8a60a0",
+   "title": "The year a Green surge changed London's politics",
+   "summary": "A look back at what has been a busy political year for London.",
+   "url": "https://www.bbc.co.uk/news/articles/cjdx15kwn5pko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-26T09:17:58+00:00",
    "dateonly": false,
    "parties": [],
    "topics": [],
@@ -13067,45 +13131,6 @@
    "countries": []
   },
   {
-   "id": "34132703794c51f9",
-   "title": "Burnham welcomes call by former Lord Speaker for parliamentary commission on AI",
-   "summary": "Exclusive: Lord McFall has written to the prime minister calling for a commission similar to the one he sat on to fix the banking system after the 2008 crash",
-   "url": "https://www.independent.co.uk/news/uk/politics/artificial-intelligence-parliamentary-commission-burnham-mcfall-b3100620.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-12T17:06:28+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Party leadership"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "5ced0dcdfb689ae8",
-   "title": "Andy Burnham vows 10-year plan will help fix cost of living crisis",
-   "summary": "The prime minister has said Downing Street will release a series of weekly ‘everyday fixes’ to support struggling families",
-   "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-cost-of-living-crisis-10-year-plan-b3101560.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-12T15:43:57+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Economy",
-    "Party leadership"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "11b9c4e00cc1ca9c",
    "title": "Manchester City’s internal emails suggest it may have underpaid £47m in tax",
    "summary": "In October, we estimated that Manchester City may have failed to pay up to £12m of tax on payments to Roberto Mancini. We were wrong twice. We overestimated the tax on Mancini. And we dramatically underestimated the scale of the problem at Manchester City. On 6 December, the Premier League…",
@@ -14288,7 +14313,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 0,
+   "new": 3,
    "note": ""
   },
   {
@@ -14316,14 +14341,14 @@
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
    "name": "Sky News Business",
    "group": "Economy news",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
@@ -18114,7 +18139,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 231791,
+   "signatures": 232059,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -18123,7 +18148,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 184665,
+   "signatures": 184668,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -18132,7 +18157,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 137040,
+   "signatures": 137188,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -18141,7 +18166,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 126218,
+   "signatures": 126471,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -18150,7 +18175,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 118513,
+   "signatures": 118530,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -18159,7 +18184,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 109087,
+   "signatures": 109098,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -18168,7 +18193,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 101460,
+   "signatures": 101472,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": true,
@@ -18177,7 +18202,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 98240,
+   "signatures": 98263,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -18186,7 +18211,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 96050,
+   "signatures": 96603,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -18195,7 +18220,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 76286,
+   "signatures": 76348,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -18204,7 +18229,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 70317,
+   "signatures": 70329,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -18213,7 +18238,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 66476,
+   "signatures": 66559,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
@@ -18770,46 +18795,10 @@
     }
    ],
    "url": "https://www.ons.gov.uk/economy/governmentpublicsectorandtaxes/publicsectorfinance/timeseries/hf6x/pusf"
-  },
-  {
-   "key": "bank",
-   "label": "Bank Rate",
-   "unit": "%",
-   "good": "",
-   "source": "Bank of England",
-   "series": [
-    {
-     "d": "2024-11-26",
-     "v": 4.75
-    },
-    {
-     "d": "2025-02-06",
-     "v": 4.5
-    },
-    {
-     "d": "2025-05-08",
-     "v": 4.25
-    },
-    {
-     "d": "2025-08-07",
-     "v": 4.0
-    },
-    {
-     "d": "2025-12-18",
-     "v": 3.75
-    },
-    {
-     "d": "2026-11-05",
-     "v": 4.0
-    },
-    {
-     "d": "2026-12-23",
-     "v": 4.0
-    }
-   ],
-   "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
   }
  ],
  "key_dates": [],
- "problems": []
+ "problems": [
+  "bank rate: too many values to unpack (expected 2)"
+ ]
 }
