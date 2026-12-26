@@ -1,6 +1,639 @@
 {
- "updated": "2026-12-25T18:48:20.438133+00:00",
+ "updated": "2026-12-26T01:17:31.748063+00:00",
  "items": [
+  {
+   "id": "c89fbb4aa13fe463",
+   "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "group": "World news",
+   "published": "2026-12-26T01:15:47+00:00",
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "37e01079d722c431",
+   "title": "What Did Thailand’s War on Cambodian Scams Achieve?",
+   "summary": "Thailand’s brief 2025 war and continued occupation of Cambodian border scam compounds have failed to curtail cyberscams as the industry adapts.",
+   "url": "https://thediplomat.com/2026/12/what-did-thailands-war-on-cambodian-scams-achieve/",
+   "source": "The Diplomat",
+   "group": "Regional",
+   "published": "2026-12-26T01:11:00+00:00",
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "asia_pacific"
+   ],
+   "countries": [
+    "Thailand",
+    "Cambodia"
+   ]
+  },
+  {
+   "id": "80912da7a0c91cbb",
+   "title": "Iranians mark Christmas amid war and economic hardship",
+   "summary": "Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
+   "source": "Al Jazeera",
+   "group": "World news",
+   "published": "2026-12-26T01:01:03+00:00",
+   "themes": [
+    "conflict",
+    "trade"
+   ],
+   "regions": [
+    "mena"
+   ],
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "d03fbed756ba5260",
+   "title": "Israeli soldier faces war crimes complaint in Argentina over southern Lebanon devastation",
+   "summary": "Israeli soldier faces war crimes complaint in Argentina over southern Lebanon devastation The Hind Rajab Foundation (HRF) has filed a criminal complaint in Argentina against Israeli soldier Matan Werker over his involvement in war crimes in southern Lebanon, including the destruction of Bint Jbeil. In a statement on 23 December, HRF said that having located Werker in Argentina, the organisation…",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-soldier-faces-war-crimes-complaint-argentina-over-southern",
+   "source": "Middle East Eye",
+   "group": "Regional",
+   "published": "2026-12-26T01:00:46+00:00",
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "mena",
+    "americas"
+   ],
+   "countries": [
+    "Israel",
+    "Lebanon",
+    "Argentina"
+   ]
+  },
+  {
+   "id": "0a0feb2084103215",
+   "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+   "summary": "Christians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss",
+   "source": "Al Jazeera",
+   "group": "World news",
+   "published": "2026-12-26T00:28:49+00:00",
+   "themes": [],
+   "regions": [
+    "mena"
+   ],
+   "countries": [
+    "Iraq"
+   ]
+  },
+  {
+   "id": "1f48cc09d0337171",
+   "title": "Over 130 former Israeli lawmakers condemn anti-Arab pogroms",
+   "summary": "Over 130 former Israeli lawmakers condemn anti-Arab pogroms Two former Israeli prime ministers, Ehud Barak and Ehud Olmert, were among 136 former lawmakers who have signed a statement condemning the violent attacks on Arab Israelis by far-right Israeli rioters. The statement was published as an advertisement in the Haaretz daily by the human rights organisation Zulat, according to The Times of…",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/former-israeli-lawmakers-say-anti-arab-pogroms-not-protected-freedom",
+   "source": "Middle East Eye",
+   "group": "Regional",
+   "published": "2026-12-26T00:20:36+00:00",
+   "themes": [],
+   "regions": [
+    "mena"
+   ],
+   "countries": [
+    "Israel"
+   ]
+  },
+  {
+   "id": "251268dbdc4d625a",
+   "title": "King Charles warns of technology’s potential for harm in Christmas message",
+   "summary": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
+   "source": "Al Jazeera",
+   "group": "World news",
+   "published": "2026-12-26T00:19:26+00:00",
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "id": "b5c8d942cae83be7",
+   "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+   "summary": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+   "source": "Al Jazeera",
+   "group": "World news",
+   "published": "2026-12-26T00:00:00+00:00",
+   "themes": [
+    "maritime",
+    "conflict"
+   ],
+   "regions": [
+    "mena"
+   ],
+   "countries": [
+    "Iran",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "827300df60d8cfef",
+   "title": "Pro-unification parties agree to form Northern Cyprus government",
+   "summary": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+   "source": "Al Jazeera",
+   "group": "World news",
+   "published": "2026-12-25T23:50:58+00:00",
+   "themes": [
+    "politics"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Turkey",
+    "Cyprus"
+   ]
+  },
+  {
+   "id": "0d52eef878a8ab38",
+   "title": "Nigeria: Kebbi Government Condemns Killing Of APC Supporter In Gulma, Accuses ADC Supporters Of Political Murder, Demands Immediate Justice",
+   "summary": "[Kebbi State] The Kebbi State Government has expressed grave concern over the disturbing escalation of political violence in the state, following the gruesome killing of an All Progressives Congress (APC) supporter, Shafiu Salihu, in Gulma, allegedly by supporters of the African Democratic Congress (ADC). The government has condemned the incident as a heinous criminal act and called for an…",
+   "url": "https://allafrica.com/stories/202612250285.html",
+   "source": "AllAfrica",
+   "group": "Regional",
+   "published": "2026-12-25T23:36:37+00:00",
+   "themes": [],
+   "regions": [
+    "americas",
+    "africa"
+   ],
+   "countries": [
+    "United States",
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "cad7b98529b5dd06",
+   "title": "AI Disaster Deadlines",
+   "summary": "Four powerful people put a date on an AI disaster, all within two weeks.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
+   "source": "Al Jazeera",
+   "group": "World news",
+   "published": "2026-12-25T23:31:32+00:00",
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "id": "28740b0b5db42a0f",
+   "title": "Saudi Arabia, Egypt, Jordan, UAE condemn drone attacks on Kuwait",
+   "summary": "Saudi Arabia, Egypt, Jordan, UAE condemn drone attacks on Kuwait Saudi Arabia, the United Arab Emirates, Egypt and Jordan condemned on Friday the drone attacks that targeted Kuwaiti territory on Thursday, which were launched by the Iraqi armed group Kataeb Hezbollah. Riyadh denounced the \"heinous attacks\", while the UAE and Jordan called them a flagrant violation of Kuwait's sovereignty. Egypt…",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-egypt-jordan-uae-condemn-drone-attacks-kuwait",
+   "source": "Middle East Eye",
+   "group": "Regional",
+   "published": "2026-12-25T23:21:11+00:00",
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "mena"
+   ],
+   "countries": [
+    "Lebanon",
+    "Jordan",
+    "Iraq",
+    "Saudi Arabia",
+    "United Arab Emirates",
+    "Kuwait"
+   ]
+  },
+  {
+   "id": "c1b412e484f30dac",
+   "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
+   "summary": "Sao Paulo, country's most populous city, is also under heat alert, recording highest temperature in three years.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+   "source": "Al Jazeera",
+   "group": "World news",
+   "published": "2026-12-25T23:08:46+00:00",
+   "themes": [],
+   "regions": [
+    "americas"
+   ],
+   "countries": [
+    "Brazil"
+   ]
+  },
+  {
+   "id": "2b5ac6d5944d1174",
+   "title": "Blasts Rock Kyiv As Truce Ends, While Finland Reports New Suspected Russian Airspace Violation",
+   "summary": "Explosions rocked the Ukrainian capital early on December 26 after a Christmas cease-fire agreed by Kyiv and Moscow expired, ending two days of relative calm, while tensions mounted between new NATO member Finland and Russia with reports of a fresh airspace violation.",
+   "url": "https://www.rferl.org/a/russia-ukraine-ceasefire-finland-airspace-violation-nato/33927967.html",
+   "source": "RFE/RL",
+   "group": "Regional",
+   "published": "2026-12-25T23:07:13+00:00",
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "europe_eurasia",
+    "global"
+   ],
+   "countries": [
+    "Russia",
+    "Ukraine",
+    "Finland",
+    "NATO"
+   ]
+  },
+  {
+   "id": "e8f4057ffca1a6a7",
+   "title": "Two tankers hit mines east of Hormuz, Iranian navy says",
+   "summary": "Two tankers hit mines east of Hormuz, Iranian navy says Two oil tankers caught fire after striking naval mines east of the Strait of Hormuz late on Friday evening, the Iranian navy said. Both vessels violated maritime regulations by switching off their navigation systems as they passed through the Strait, the navy said. It urged tanker owners to stay out of restricted waters and coordinate their…",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-mines-east-hormuz-iranian-navy-says",
+   "source": "Middle East Eye",
+   "group": "Regional",
+   "published": "2026-12-25T22:26:26+00:00",
+   "themes": [
+    "maritime"
+   ],
+   "regions": [
+    "mena"
+   ],
+   "countries": [
+    "Iran"
+   ]
+  },
+  {
+   "id": "486a4bc3d51f1046",
+   "title": "Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends",
+   "summary": "Russia launches ballistic missiles at Kyiv shortly after Christmas ceasefire ends    The Kyiv Independent",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYS1HZDFMR3dnM3NYMU91bFBJWkR4V014U2cya1JKb0hXdFdRTzlLZ00tcjFuUDZaTnAzMzJmYWoyOGJnRHFSeW9VV1p2WWNPSFA1Y0wtSXRHQ1BjWWZSNjByMjhxSEtmWFlURXlWeVA0WENkX1czMTRKLW05YjVZZ04xUzk1TC02Y3NKRDVwRU0zTzYteDdTZlFXUEliV2hUamNUdU9YOFNrV01zNnc?oc=5",
+   "source": "Kyiv Independent",
+   "group": "Regional",
+   "published": "2026-12-25T22:21:48+00:00",
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "1796e4ad86c8ed19",
+   "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+   "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+   "source": "Al Jazeera",
+   "group": "World news",
+   "published": "2026-12-25T22:13:39+00:00",
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "mena",
+    "americas"
+   ],
+   "countries": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "494b80f45ea0a240",
+   "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+   "summary": "Qatari broadcaster Al Jazeera \"strongly condemned\" Islamabad's decision to stop its operations in the country on Friday, describing the ban as undermining \"the independence of journalism\". Pakistan's information ministry, for its part, said the network had failed to submit necessary documentation and meet the requirements to continue operating in the country and pointed to Al Jazeera's coverage…",
+   "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
+   "source": "France 24",
+   "group": "World news",
+   "published": "2026-12-25T22:07:57+00:00",
+   "themes": [],
+   "regions": [
+    "mena",
+    "asia_pacific"
+   ],
+   "countries": [
+    "Qatar",
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "7628e92d30248594",
+   "title": "World’s Largest Wind Farm Begins Operations in North Sea",
+   "summary": "The blades have started turning on the world’s largest wind farm, located about 74 miles off England’s Norfolk coast. First power was generated from the Hornsea 3 offshore wind farm project, which is jointly owned by Denmark’s Ørsted and Apollo-managed funds. The site covers about 269 square miles or 696 square kilometers. According to a news release, when fully operational, Hornsea 3 will be…",
+   "url": "https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html",
+   "source": "OilPrice.com",
+   "group": "Energy",
+   "published": "2026-12-25T22:00:00+00:00",
+   "themes": [
+    "energy"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom",
+    "Denmark"
+   ]
+  },
+  {
+   "id": "853adcc9beea91dc",
+   "title": "Analyst criticises closure of Al Jazeera in Pakistan",
+   "summary": "Analyst criticises closure of Al Jazeera in Pakistan",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+   "source": "Al Jazeera",
+   "group": "World news",
+   "published": "2026-12-25T21:58:09+00:00",
+   "themes": [],
+   "regions": [
+    "asia_pacific"
+   ],
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "f04fc8ab6fe9d615",
+   "title": "UK homeless remain on streets despite PM’s festive pledge",
+   "summary": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+   "source": "Al Jazeera",
+   "group": "World news",
+   "published": "2026-12-25T20:56:10+00:00",
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "id": "87f814e9dcba2a7d",
+   "title": "Christmas gifts bring cheer to children with Ebola in DR Congo",
+   "summary": "Christmas gifts brought joy to children receiving Ebola treatment in eastern DR Congo.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-gifts-bring-cheer-to-children-with-ebola-in-dr-congo?traffic_source=rss",
+   "source": "Al Jazeera",
+   "group": "World news",
+   "published": "2026-12-25T20:51:52+00:00",
+   "themes": [],
+   "regions": [
+    "africa"
+   ],
+   "countries": [
+    "DR Congo"
+   ]
+  },
+  {
+   "id": "038869574a962e36",
+   "title": "Houthis accuse Saudi Arabia of killing two in attack on Yemen's Ras Isa port",
+   "summary": "Houthis accuse Saudi Arabia of killing two in attack on Yemen's Ras Isa port An air attack hit a vessel attempting to unload a fuel cargo at Yemen's Ras Isa port on Friday, Reuters reported, citing two Yemeni military sources. Houthi-run Al Masirah TV said two people were killed and ten wounded in what it described as a Saudi attack on the port, citing a preliminary toll. The extent of any damage…",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-arabia-killing-two-attack-yemens-ras-isa-port",
+   "source": "Middle East Eye",
+   "group": "Regional",
+   "published": "2026-12-25T20:43:34+00:00",
+   "themes": [
+    "maritime",
+    "conflict"
+   ],
+   "regions": [
+    "mena"
+   ],
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ]
+  },
+  {
+   "id": "5f0261c5d8748ab4",
+   "title": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
+   "summary": "San Antonio Spurs forward Victor Wembanyama helped his team bar the New York Knicks from a repeat of their victory in June's NBA Finals by scoring 41 points and completing 13 rebounds in a thrilling match in New York's Madison Square Garden on Christmas Day.",
+   "url": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch",
+   "source": "France 24",
+   "group": "World news",
+   "published": "2026-12-25T20:29:56+00:00",
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "France"
+   ]
+  },
+  {
+   "id": "89ff2db156c6bad7",
+   "title": "How Israeli universities are turning to India to offset academic boycotts in Europe",
+   "summary": "How Israeli universities are turning to India to offset academic boycotts in Europe Submitted by Azad Essa on Fri, 12/18/2026 - 20:09 University leaders from both countries agree to pursue joint research funding, academic exchanges and closer technological cooperation Meetings between Israeli and Indian university leadership took place in early December in New Delhi (Konstantin Platonov/Linkedin)…",
+   "url": "https://www.middleeasteye.net/news/how-israeli-universities-are-looking-expand-their-footprint-india",
+   "source": "Middle East Eye",
+   "group": "Regional",
+   "published": "2026-12-25T20:21:50+00:00",
+   "themes": [],
+   "regions": [
+    "mena",
+    "asia_pacific"
+   ],
+   "countries": [
+    "Israel",
+    "India"
+   ]
+  },
+  {
+   "id": "15ff652b47f269ed",
+   "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+   "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+   "source": "Al Jazeera",
+   "group": "World news",
+   "published": "2026-12-25T20:18:38+00:00",
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Ukraine"
+   ]
+  },
+  {
+   "id": "f24a7744e4a77155",
+   "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+   "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+   "source": "Al Jazeera",
+   "group": "World news",
+   "published": "2026-12-25T20:12:52+00:00",
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "mena",
+    "americas"
+   ],
+   "countries": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "df0cc8da7e2d19d0",
+   "title": "Iraq's Kataeb Hezbollah claims Thursday attack on Kuwait",
+   "summary": "Iraq's Kataeb Hezbollah claims Thursday attack on Kuwait The Iraqi armed group Kataeb Hezbollah on Friday claimed responsibility for Thursday's attack on a US base in Kuwait, saying it came in retaliation for a US strike that killed four people this week. \"Our fighters carried out yesterday an operation targeting a US base in Kuwait... in response to the latest American aggression on Iraq that…",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataeb-hezbollah-claims-thursday-attack-kuwait",
+   "source": "Middle East Eye",
+   "group": "Regional",
+   "published": "2026-12-25T20:03:08+00:00",
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "mena",
+    "americas"
+   ],
+   "countries": [
+    "Lebanon",
+    "Iraq",
+    "Kuwait",
+    "United States"
+   ]
+  },
+  {
+   "id": "e6dd620bffd20b3f",
+   "title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
+   "summary": "Nigeria is steadily expanding its oil and gas production while also pursuing long-term ambitions to develop its renewable energy capacity to support a green transition. The government hopes to add value to drilling operations by developing the country’s refining capacity. Meanwhile, the development of more wind and solar projects is expected to help Nigeria achieve its longer-term energy security…",
+   "url": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
+   "source": "OilPrice.com",
+   "group": "Energy",
+   "published": "2026-12-25T20:00:00+00:00",
+   "themes": [
+    "energy"
+   ],
+   "regions": [
+    "africa"
+   ],
+   "countries": [
+    "Nigeria"
+   ]
+  },
+  {
+   "id": "d577fd875f0985eb",
+   "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+   "summary": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+   "source": "Al Jazeera",
+   "group": "World news",
+   "published": "2026-12-25T19:45:43+00:00",
+   "themes": [],
+   "regions": [
+    "asia_pacific"
+   ],
+   "countries": [
+    "Pakistan"
+   ]
+  },
+  {
+   "id": "6814afa2b2608439",
+   "title": "Israeli settlers attack Palestinian farmer ploughing his land in occupied West Bank",
+   "summary": "Israeli settlers attack Palestinian farmer ploughing his land in occupied West Bank A Palestinian farmer was wounded on Friday after being beaten by Israeli settlers in the town of al-Dhahiriya, south of Hebron in the occupied West Bank, the Palestinian news agency Wafa reported. Citing local sources, the agency said a group of settlers beat Osama Ahmad al-Tal, 63, with sticks while he was…",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-settlers-attack-palestinian-farmer-ploughing-his-land-occupied",
+   "source": "Middle East Eye",
+   "group": "Regional",
+   "published": "2026-12-25T19:30:00+00:00",
+   "themes": [],
+   "regions": [
+    "mena"
+   ],
+   "countries": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "0b071b09790cc4ae",
+   "title": "Israeli strikes leave widespread destruction across Gaza",
+   "summary": "Israeli strikes leave widespread destruction across Gaza",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/israeli-strikes-leave-widespread-destruction-across-gaza?traffic_source=rss",
+   "source": "Al Jazeera",
+   "group": "World news",
+   "published": "2026-12-25T19:15:44+00:00",
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "mena"
+   ],
+   "countries": [
+    "Israel",
+    "Palestine"
+   ]
+  },
+  {
+   "id": "38e0dc42be5ce825",
+   "title": "Trump says ‘MERRY CHRISTMAS’ while railing against criminals, immigration",
+   "summary": "US president touted his administration’s record on crime and deportations while downplaying Republicans’ midterm losses.",
+   "url": "https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration?traffic_source=rss",
+   "source": "Al Jazeera",
+   "group": "World news",
+   "published": "2026-12-25T19:12:43+00:00",
+   "themes": [],
+   "regions": [
+    "americas"
+   ],
+   "countries": [
+    "United States"
+   ]
+  },
+  {
+   "id": "335b4067857e5880",
+   "title": "Peru's mudslide death toll rises to more than 70, with scores still missing",
+   "summary": "The death toll from a mudslide linked to the El Nino weather phenomenon in southeastern Peru rose again Friday to 73, a local official said, with dozens still missing.",
+   "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains",
+   "source": "France 24",
+   "group": "World news",
+   "published": "2026-12-25T18:45:39+00:00",
+   "themes": [],
+   "regions": [
+    "americas"
+   ],
+   "countries": [
+    "Peru"
+   ]
+  },
+  {
+   "id": "2e401887303cc167",
+   "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+   "summary": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+   "source": "Al Jazeera",
+   "group": "World news",
+   "published": "2026-12-25T18:45:31+00:00",
+   "themes": [],
+   "regions": [
+    "mena"
+   ],
+   "countries": [
+    "Israel",
+    "Palestine"
+   ]
+  },
   {
    "id": "938e5a6f802e8673",
    "title": "Saudi pop music is thriving — but for the right reasons?",
@@ -31,6 +664,22 @@
    ],
    "countries": [
     "Russia"
+   ]
+  },
+  {
+   "id": "08e0df6ba0d3ff13",
+   "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+   "summary": "Authorities had previously tightened controls for international media outlets.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+   "source": "Al Jazeera",
+   "group": "World news",
+   "published": "2026-12-25T18:23:08+00:00",
+   "themes": [],
+   "regions": [
+    "asia_pacific"
+   ],
+   "countries": [
+    "Pakistan"
    ]
   },
   {
@@ -283,6 +932,25 @@
    ]
   },
   {
+   "id": "1c97f03eee080fc9",
+   "title": "Russian drone attacks kill 1, injure at least 5 despite ceasefire, officials say",
+   "summary": "Russian drone attacks kill 1, injure at least 5 despite ceasefire, officials say    The Kyiv Independent",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQakJMQXJjZXdoSkVsSHJnZ2oxckhzMVBNLU5ScjBhZEs5T1Fka2p0azExRkp6M0tCa3Eya0VVU1Z3ZTVJcWJRVTlqdDBRSEVQTWZxQkN0MklsMU5jQk90aXU5T3R3V3BXSHpkcGlxakl0MzNfd29tQVBCNm45Q09fZHZYcGVVdXI1akdvTEtUY1FlSDh4UThjS29jTUF3ZVlrZEI0Wmg0VTFLcjcxaWN0SHFTeXBqOVJMUGc?oc=5",
+   "source": "Kyiv Independent",
+   "group": "Regional",
+   "published": "2026-12-25T16:06:41+00:00",
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ]
+  },
+  {
    "id": "49caf5365a021e41",
    "title": "Tanker struck by unknown projectile off Saudi Arabia, UKMTO says",
    "summary": "Tanker struck by unknown projectile off Saudi Arabia, UKMTO says The United Kingdom Maritime Trade Operations (UKMTO) said it had received a report of a tanker being struck by an unknown projectile 66 nautical miles (122km) northeast of Jubail, Saudi Arabia. The strike caused a fire aboard the vessel, which has since been extinguished, the agency said, adding that all crew members were safe and…",
@@ -317,6 +985,23 @@
    "countries": [
     "Israel",
     "Palestine"
+   ]
+  },
+  {
+   "id": "a133e6a388027b83",
+   "title": "Russia reopens, then closes Crimean Bridge to car traffic within hours",
+   "summary": "Russia reopens, then closes Crimean Bridge to car traffic within hours    The Kyiv Independent",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ3JjRnBkdGxSX0FNRXRXWU9FMlpMYlZndFRzLTVMUXJkUkhkZ1R6U2otNFJubURMWnRfbmJDOTRIMVRRWHVsbmMxdFdwTzJwQ2duaUxqYmd0ZEZqQzFJM0loemlMa1JGbmxNMF9sZ1hBSXlqYUJBS1V2ZGpJcHhZRXJOdEpQQlZTa1Y4MVk0bzNyaU1jU2RiU3RxSTVPMUE?oc=5",
+   "source": "Kyiv Independent",
+   "group": "Regional",
+   "published": "2026-12-25T15:13:12+00:00",
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Russia",
+    "Ukraine"
    ]
   },
   {
@@ -1044,6 +1729,22 @@
    ],
    "countries": [
     "DR Congo"
+   ]
+  },
+  {
+   "id": "756d7ce2eb0ef451",
+   "title": "A lot of Ukrainian books were translated in 2026. Here are 10 you should read",
+   "summary": "A lot of Ukrainian books were translated in 2026. Here are 10 you should read    The Kyiv Independent",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNmwwTHpfYW9DOXA4Rkp5MGhJWW1GZk9NaVdnaDQwaDQxN3JOSVZUWVpZUzVrRl9LUTYtbXN4RV94WUFIOExxTU5LeWlzRHpHSGJ2VlFvUFd6YUh5a0llYzRoTDNCUE5WN25JNi1CNzdzZVUwbXh2Y2Vob1VxWVNDYlpENFZodkRaTDRIQjFlS0NpazlacW9jdFZGU1puZDZxUEw0?oc=5",
+   "source": "Kyiv Independent",
+   "group": "Regional",
+   "published": "2026-12-25T11:36:15+00:00",
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "Ukraine"
    ]
   },
   {
@@ -2336,6 +3037,20 @@
    "countries": [
     "Kenya"
    ]
+  },
+  {
+   "id": "6759dfd7519ba4f8",
+   "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+   "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+   "url": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "group": "World news",
+   "published": "2026-12-25T00:02:53+00:00",
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
   },
   {
    "id": "f089590f27831c42",
@@ -14940,6 +15655,22 @@
    ]
   },
   {
+   "id": "1aae8901be7eb6ab",
+   "title": "TURAN/UNHCR/RFQ/4204/2026 FOR THE SUPPLY AND DELIVERY OF FOUR (4) MACBOOK PRO LAPTOPS ANNE - UNHCR",
+   "summary": "TURAN/UNHCR/RFQ/4204/2026 FOR THE SUPPLY AND DELIVERY OF FOUR (4) MACBOOK PRO LAPTOPS ANNE    UNHCR - The UN Refugee Agency",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcGR6NkNZNGgwWncyVTVTMmlVS2ZRM09GSi1HelQ2cHZpcjltSEVNMnFrM0VWalJpWlIxWC1fdVZHajVmLVNiSkVGWG5lb3BRTHEtNnZaQmRxMjUzNmNLa3llbTQ4b3pGcnI5bW9vY1dPRjIyWkYwU0s0RVFTMHhkdGxtbkUwMllWam45ZXpKbTBzdWUwQjgtRktsMnM?oc=5",
+   "source": "UNHCR News",
+   "group": "Migration",
+   "published": "2026-12-22T20:55:10+00:00",
+   "themes": [
+    "migration"
+   ],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
    "id": "70751af5e96065f8",
    "title": "Wave of Attacks on Gulf Shipping as Iran Strikes Back at U.S. Interests",
    "summary": "Since Sunday, a wave of drone attacks has hit shipping interests across the Arabian Gulf, Strait of Hormuz and Gulf of Oman - the latest fallout from...",
@@ -20011,6 +20742,20 @@
    "countries": []
   },
   {
+   "id": "7f99b91e663b8a0a",
+   "title": "The Russia-ASEAN Trade Boom Is Unsustainable",
+   "summary": "The Russia-ASEAN Trade Boom Is Unsustainable    Carnegie Endowment for International Peace",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPenBtcmFxdHg3UE5icDdXSXZXcU1wdkp1UjYzWUNGTElFRzR5ai1LV0FpdkdLaDRGLTZ5R1FSNjBZbnZidHhwWjYxTjJPUE1vU2x1MWJwLVQ0TXU5dXhBOW9YdU5uajZwQ3VlNzBwQ1FGU2VrQkdzblBSbml3VHVUclVIZjZxdlRRRGl3SA?oc=5",
+   "source": "Carnegie",
+   "group": "Think tank",
+   "published": "2026-12-22T08:00:00+00:00",
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
    "id": "0f97ead2ade7bf9a",
    "title": "MERS cases confirmed in China: Here’s what you need to know",
    "summary": "Three people infected with MERS in Urumqi, but the UN health agency has advised against travel restrictions on China.",
@@ -22748,6 +23493,20 @@
    "countries": [
     "Ukraine"
    ]
+  },
+  {
+   "id": "b74d17ac63580b0f",
+   "title": "Why Europe Must Have a Middle Powers Strategy",
+   "summary": "Why Europe Must Have a Middle Powers Strategy    Chatham House",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMmF2OVgtcjZ6d2ZJV3pvOXQwMzUzZURUVHczOVJQNUZfaU1odWtJS1QwZlcxTWNSa0pCazdoeklmVFhUdUdnSU5oMWkxRzVfZGFuWVRjUExueno5a0JycDIxRi11NW14RllHbGN4Q2Zkbzd5ZHBxM1hjRXNILUFqVU1EX0M5bWRMTjZJYnNsSkhWcFFkUmhoTzh6UjdSVm8?oc=5",
+   "source": "Chatham House",
+   "group": "Think tank",
+   "published": "2026-12-21T19:14:15+00:00",
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
   },
   {
    "id": "968807b796a7e509",
@@ -44947,6 +45706,20 @@
    ]
   },
   {
+   "id": "a6322d1deb473167",
+   "title": "The Africa Programme in 2026",
+   "summary": "The Africa Programme in 2026    Chatham House",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR2c4V29IbVRNWHI5a3A5bG1rRmxwTjNHVmpRX1I2Z3RFQnZRSGY5c2RkQnlBdlg1Xzc2eHdPcnlnMFNtQUdzcm9HdWdjNmVIZldXOGxHZDVxOXlJRkxyUG9FbnhwZ0NjTlR4R2U2REx6bno2eHU1WmwzQjVjNl95OVpjUmk3UXl5Nkp6Nl8tUVcwSTBMbFlNd011SzgzQjQzQkRKOGFDNllIWFU?oc=5",
+   "source": "Chatham House",
+   "group": "Think tank",
+   "published": "2026-12-18T00:48:14+00:00",
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
    "id": "b5b4a1442e6feae8",
    "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
    "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
@@ -61032,6 +61805,22 @@
    ]
   },
   {
+   "id": "eb77ddc3335d4aef",
+   "title": "Mostafa Atef - UNHCR",
+   "summary": "Mostafa Atef    UNHCR - The UN Refugee Agency",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUmhMdWdQbFFadWxJRzVYZ0FhQkoxMW1Bc2RMaXE2N181SDVDREFITlg3ZlV6ZGVjNUtXbHUwZkt4MVRjTWtGUlFraU1WM2hMNWdvMXozeWJQUkZDTGg5ekVidXVaQ1BJaGF4WmlDalpucHg0d2F0V2toYk4wMFlCZTNyVm1oY3VaVUo5amF5ODJOaUxIbnNrd1dfYWh4ZHlqZUM5dEhTaw?oc=5",
+   "source": "UNHCR News",
+   "group": "Migration",
+   "published": "2026-12-16T05:24:10+00:00",
+   "themes": [
+    "migration"
+   ],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
    "id": "46e1a2e345238cba",
    "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
    "summary": "Talks for the agreement started in 2007, but several disagreements led to their suspension and delay.",
@@ -70270,830 +71059,6 @@
    "countries": [
     "Saudi Arabia",
     "Yemen"
-   ]
-  },
-  {
-   "id": "8e6aa28f220dc2b6",
-   "title": "EU sanctions top Rwandan mining CEO over DRC mineral trafficking",
-   "summary": "In tonight's edition, the head of Rwanda's mines board is hit by EU sanctions ​over the trade in minerals trafficked from rebel-occupied areas of DRC. Also, UNESCO and Google have put out what they call the first toolkit to help creators use AI responsibly. And the Kivu Fashion Week took place this weekend, combining messages of peace with awareness-raising efforts regarding the fight against…",
-   "url": "https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking",
-   "source": "France 24",
-   "group": "World news",
-   "published": "2026-12-14T21:19:27+00:00",
-   "themes": [
-    "sanctions"
-   ],
-   "regions": [
-    "europe_eurasia",
-    "africa"
-   ],
-   "countries": [
-    "European Union",
-    "Rwanda",
-    "DR Congo"
-   ]
-  },
-  {
-   "id": "9108d3e9c69ad69c",
-   "title": "Finnish president warns of ‘AI catastrophe’ at G20",
-   "summary": "Finnish President Alexander Stubb warns of an ‘AI catastrophe’ within the next six months as he speaks during the G20.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
-   "source": "Al Jazeera",
-   "group": "World news",
-   "published": "2026-12-14T21:09:00+00:00",
-   "themes": [
-    "politics"
-   ],
-   "regions": [
-    "europe_eurasia",
-    "global"
-   ],
-   "countries": [
-    "Finland",
-    "G7 / G20"
-   ]
-  },
-  {
-   "id": "09766f7137aacea6",
-   "title": "Russia-Ukraine war dominates discussions at G20 summit",
-   "summary": "Russia’s war on Ukraine dominated heated discussions at the G20 summit in Miami.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit?traffic_source=rss",
-   "source": "Al Jazeera",
-   "group": "World news",
-   "published": "2026-12-14T21:05:35+00:00",
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "europe_eurasia",
-    "global"
-   ],
-   "countries": [
-    "Russia",
-    "Ukraine",
-    "G7 / G20"
-   ]
-  },
-  {
-   "id": "bec6edefb6af1dd5",
-   "title": "French presidential candidates promising \"some kind of magic\" to bring down debt, expert says",
-   "summary": "International investors are increasingly concerned about French public debt, which stands at around 120 percent of GDP -- one of the highest levels in the eurozone and well above the European Union limit of 60 percent. Speaking with FRANCE 24's Mark Owen, Renaud Foucart, Senior Lecturer in Economics at Lancaster University, says that pensions \"are at the root of the deficit\" but the main…",
-   "url": "https://www.france24.com/en/french-presidential-candidates-promising-some-kind-of-magic-to-bring-down-debt-expert-says",
-   "source": "France 24",
-   "group": "World news",
-   "published": "2026-12-14T21:00:29+00:00",
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "France",
-    "European Union"
-   ]
-  },
-  {
-   "id": "9cb192921d2fd07d",
-   "title": "Who Owns Serica, the £2.8 Billon Buyer of BP’s North Sea Business?",
-   "summary": "After six decades of oil-rich history drilling in the North Sea, BP has announced plans to sell up and move out of the waters with which it was once synonymous. Serica Energy will pay almost £3bn to take the place of one of the FTSE 100’s biggest names in the 13 oil fields in the central North Sea and to the west of Shetland. The company is no stranger to the area. It already operates around 10…",
-   "url": "https://oilprice.com/Energy/Energy-General/Who-Owns-Serica-the-28-Billon-Buyer-of-BPs-North-Sea-Business.html",
-   "source": "OilPrice.com",
-   "group": "Energy",
-   "published": "2026-12-14T21:00:00+00:00",
-   "themes": [
-    "energy"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "id": "232d91311ac90a16",
-   "title": "Iran Reports Rescue of Cargo Ship in the Caspian Sea",
-   "summary": "Iranian officials, without commenting on the circumstances, are reporting that teams were able to rescue an Azerbaijani cargo vessel that was in dange...",
-   "url": "https://maritime-executive.com/article/iran-reports-rescue-of-cargo-ship-in-the-caspian-sea",
-   "source": "The Maritime Executive",
-   "group": "Maritime",
-   "published": "2026-12-14T20:51:55+00:00",
-   "themes": [
-    "maritime"
-   ],
-   "regions": [
-    "europe_eurasia",
-    "mena"
-   ],
-   "countries": [
-    "Azerbaijan",
-    "Iran"
-   ]
-  },
-  {
-   "id": "54ef016221b4fd13",
-   "title": "Israeli strike kills two, including child in Gaza",
-   "summary": "Israeli strike kills two, including child in Gaza An Israeli drone strike on the Firas Market area in Gaza City killed two Palestinians, including a girl, and wounded several others. The strike raised the number of Palestinians killed in Gaza since Monday morning to seven.",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-strike-kills-two-including-child-gaza",
-   "source": "Middle East Eye",
-   "group": "Regional",
-   "published": "2026-12-14T20:51:34+00:00",
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "mena"
-   ],
-   "countries": [
-    "Israel",
-    "Palestine"
-   ]
-  },
-  {
-   "id": "c1198075a73abdc3",
-   "title": "Inside the AI-driven Russian cyberattack on Kyiv Independent, other targets",
-   "summary": "Inside the AI-driven Russian cyberattack on Kyiv Independent, other targets    The Kyiv Independent",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR3hQa0tXWDNQWkw1bkFGR3RDZVFiUVY3VUtYLVNpbjVaSHBYeUlpWXJsZTlvaHVFOFBQZjNIalJCdGo2aEFTQTNHNl9XOGZSLWw1Z2ZfQ1psdjNDejI1MUVFX3dSbXllSnJ0M0dmalV6T09zQl9hY1NBTmVubXkxTDB0bkx5VDYta0xvVUs3LU9nVm5Ya0h5UlFmbEhTYVptLWdnWmxR?oc=5",
-   "source": "Kyiv Independent",
-   "group": "Regional",
-   "published": "2026-12-14T20:47:30+00:00",
-   "themes": [
-    "cyber"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "06eabea00d0f56a2",
-   "title": "Former politicians to be investigated over Beirut port explosion",
-   "summary": "Lebanese Judge Tarek Bitar has summoned 30 people for questioning over the Beirut port explosion.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/former-politicians-to-be-investigated-over-beirut-port-explosion?traffic_source=rss",
-   "source": "Al Jazeera",
-   "group": "World news",
-   "published": "2026-12-14T20:46:57+00:00",
-   "themes": [
-    "maritime"
-   ],
-   "regions": [
-    "mena"
-   ],
-   "countries": [
-    "Lebanon"
-   ]
-  },
-  {
-   "id": "ad94f3f6c43373bb",
-   "title": "Israel's incoming ambassador to US has called Palestinians 'bloodthirsty animals'",
-   "summary": "Israel's incoming ambassador to US has called Palestinians 'bloodthirsty animals' Submitted by MEE staff on Mon, 12/14/2026 - 18:32 Ron Prosor succeeds Yechiel Leiter, who resigned from his post after the ousting of Benjamin Netanyahu Israel's ambassador to Germany Ron Prosor addresses guests during the inauguration of the Weill Synagogue in Dessau-Rosslau, eastern Germany, on 22 October 2023…",
-   "url": "https://www.middleeasteye.net/news/israels-incoming-ambassador-us-has-called-palestinians-bloodthirsty-animals",
-   "source": "Middle East Eye",
-   "group": "Regional",
-   "published": "2026-12-14T20:42:37+00:00",
-   "themes": [],
-   "regions": [
-    "europe_eurasia",
-    "mena",
-    "americas"
-   ],
-   "countries": [
-    "Germany",
-    "Israel",
-    "Palestine",
-    "United States"
-   ]
-  },
-  {
-   "id": "c400eb9d00328304",
-   "title": "Notre-Dame's 'satanic' windows: AI and Russian propaganda fuel conspiracy theories",
-   "summary": "Notre-Dame's new stained-glass windows have fuelled satanic conspiracy theories, with a viral image appearing to show a serpent emerging from the Virgin Mary's mouth. But the photograph was inadvertently manipulated using AI. Meanwhile, a new investigation has uncovered how Russian-linked networks have exploited the controversy, spreading conspiracy theories that have generated over 17 million…",
-   "url": "https://www.france24.com/en/tv-shows/truth-or-fake/20261214-notre-dame-s-new-stained-glass-windows-fuel-satanic-conspiracy-theories",
-   "source": "France 24",
-   "group": "World news",
-   "published": "2026-12-14T20:39:43+00:00",
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Russia"
-   ]
-  },
-  {
-   "id": "768cb522fd284ce9",
-   "title": "MARAD Bans Chinese-Built Ships From Enrolling in Tanker Security Program",
-   "summary": "The Maritime Administration says that going forward, vessels \"constructed or reconstructed\" in any nation under an American arms embargo will not be a...",
-   "url": "https://maritime-executive.com/article/marad-bans-chinese-built-tankers-from-enrolling-in-tanker-security-program",
-   "source": "The Maritime Executive",
-   "group": "Maritime",
-   "published": "2026-12-14T20:36:00+00:00",
-   "themes": [
-    "maritime"
-   ],
-   "regions": [
-    "americas"
-   ],
-   "countries": [
-    "United States"
-   ]
-  },
-  {
-   "id": "d1fa12025a1c4a28",
-   "title": "Shipping pays for carbon. Where does the money go?",
-   "summary": "Sunil Kapoor writes for Splash today. On September 30, while sitting in the office discussing the surrender of our European Union Allowances (EUAs) from our Maritime Operator Holding Account (MOHA), I asked a simple question: where does the money shipping pays for carbon emissions actually go? We knew how to calculate our emissions, purchase allowances …",
-   "url": "https://splash247.com/shipping-pays-for-carbon-where-does-the-money-go/",
-   "source": "Splash247",
-   "group": "Maritime",
-   "published": "2026-12-14T20:32:00+00:00",
-   "themes": [
-    "maritime",
-    "climate"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "European Union"
-   ]
-  },
-  {
-   "id": "fa5ac21b83e6bad8",
-   "title": "The Information Front: Ukraine Looks to Europe as Elections Near",
-   "summary": "Welcome to The Ukraine Compass, a weekly digest of Ukrainian commentary and analysis from across the political spectrum, only for War on the Rocks members. Each week, we bring you a curated selection of articles from Ukrainian media offering insight into how Ukrainians themselves debate the issues shaping their country.Western coverage often narrows the view to the battlefield — these pieces…",
-   "url": "https://warontherocks.com/the-information-front-ukraine-looks-to-europe-as-elections-near/",
-   "source": "War on the Rocks",
-   "group": "Think tank",
-   "published": "2026-12-14T20:30:34+00:00",
-   "themes": [
-    "politics"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "ce18f64f5e28ac16",
-   "title": "Putin draws sharp rebuke from European leaders at G20 after claiming Ukraine was not invaded",
-   "summary": "US President Donald Trump has repeatedly expressed his belief that Putin wants to end the war on Ukraine. European leaders used the G20 summit to call on Moscow to do just that.",
-   "url": "https://www.euronews.com/2026/12/14/putin-hits-out-at-western-sanctions-and-denies-invasion-of-ukraine-at-g20-summit",
-   "source": "Euronews",
-   "group": "World news",
-   "published": "2026-12-14T20:27:14+00:00",
-   "themes": [],
-   "regions": [
-    "europe_eurasia",
-    "americas",
-    "global"
-   ],
-   "countries": [
-    "Russia",
-    "Ukraine",
-    "United States",
-    "G7 / G20"
-   ]
-  },
-  {
-   "id": "17db7df968096b43",
-   "title": "Eight States Challenge Trump’s $1.1 Billion Deal to Cancel New York Offshore Wind Project",
-   "summary": "New York and seven other states sued the Trump administration Monday over a $1.1 billion agreement to cancel RWE’s Community Offshore Wind lease, expanding the legal challenge to Washington’s strategy...",
-   "url": "https://gcaptain.com/eight-states-challenge-trumps-1-1-billion-deal-to-cancel-new-york-offshore-wind-project/",
-   "source": "gCaptain",
-   "group": "Maritime",
-   "published": "2026-12-14T20:27:04+00:00",
-   "themes": [
-    "maritime"
-   ],
-   "regions": [
-    "americas"
-   ],
-   "countries": [
-    "United States"
-   ]
-  },
-  {
-   "id": "778951c0bfc394f8",
-   "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
-   "summary": "Fighting around the city of Taiz, besieged by the Houthis, remains intense.",
-   "url": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss",
-   "source": "Al Jazeera",
-   "group": "World news",
-   "published": "2026-12-14T20:17:31+00:00",
-   "themes": [
-    "maritime"
-   ],
-   "regions": [
-    "mena"
-   ],
-   "countries": [
-    "Yemen"
-   ]
-  },
-  {
-   "id": "175496c8f60c2119",
-   "title": "🔴 Morocco appoints Zineb Bentahila as first ever ambassador to Israel",
-   "summary": "",
-   "url": "https://www.france24.com/en/africa/20261214-morocco-king-appoints-zineb-bentahila-first-ever-envoy-israel",
-   "source": "France 24",
-   "group": "World news",
-   "published": "2026-12-14T20:14:38+00:00",
-   "themes": [],
-   "regions": [
-    "mena"
-   ],
-   "countries": [
-    "Israel",
-    "Morocco"
-   ]
-  },
-  {
-   "id": "389b2fd0b9f30c14",
-   "title": "As Serbia Mourns Factory Blast Victims, EU Urges Probe Into Possible 'Terrorism'",
-   "summary": "As Serbia observes three days of national mourning following a blast at an explosives factory that killed at least 14 and wounded 1,700 in a town southeast of Belgrade on December 12, the EU has called on Serbian officials to investigate whether state-sponsored \"terrorism\" was involved.",
-   "url": "https://www.rferl.org/a/33919762.html",
-   "source": "RFE/RL",
-   "group": "Regional",
-   "published": "2026-12-14T20:13:52+00:00",
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Serbia",
-    "European Union"
-   ]
-  },
-  {
-   "id": "0e010d1d4ceebc1d",
-   "title": "Lombok Is Indonesia’s ‘New Bali.’ But Who Is Profiting?",
-   "summary": "There’s a tourism boom underway on Lombok. Will it improve lives for locals – or push them out of the way?",
-   "url": "https://thediplomat.com/2026/12/lombok-is-indonesias-new-bali-but-who-is-profiting/",
-   "source": "The Diplomat",
-   "group": "Regional",
-   "published": "2026-12-14T20:11:00+00:00",
-   "themes": [],
-   "regions": [
-    "asia_pacific"
-   ],
-   "countries": [
-    "Indonesia"
-   ]
-  },
-  {
-   "id": "7d00de8eda99737f",
-   "title": "Putin denies Russian 'invasion' of Ukraine in speech to G20",
-   "summary": "President Vladimir Putin on Monday insisted at a G20 summit hosted by his US counterpart Donald Trump that Russia did not invade Ukraine. Speaking by remote video link to the summit in Doral, Florida, Putin said that Russia's nearly five-year war in the country -- the biggest conflict in Europe since World War II -- is about \"self-determination.\" \"It is not about an invasion of Ukraine by Russian…",
-   "url": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20",
-   "source": "France 24",
-   "group": "World news",
-   "published": "2026-12-14T20:07:37+00:00",
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "europe_eurasia",
-    "americas",
-    "global"
-   ],
-   "countries": [
-    "Russia",
-    "Ukraine",
-    "United States",
-    "G7 / G20"
-   ]
-  },
-  {
-   "id": "ff6e448e6386d31e",
-   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
-   "summary": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.",
-   "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
-   "source": "The Record",
-   "group": "Cyber",
-   "published": "2026-12-14T20:00:00+00:00",
-   "themes": [
-    "cyber"
-   ],
-   "regions": [
-    "mena",
-    "asia_pacific",
-    "americas"
-   ],
-   "countries": [
-    "Morocco",
-    "New Zealand",
-    "United States"
-   ]
-  },
-  {
-   "id": "f13dff3740fe2a39",
-   "title": "Trump Eyes Restart of U.S. Oil Shipments to China as High Tanker Rates Pose Hurdle",
-   "summary": "President Donald Trump said he is working on a deal with China to send US oil there for refining, a move that would mark the first such shipment in nearly two years.",
-   "url": "https://gcaptain.com/trump-eyes-restart-of-u-s-oil-shipments-to-china-as-high-tanker-rates-pose-hurdle/",
-   "source": "gCaptain",
-   "group": "Maritime",
-   "published": "2026-12-14T19:56:30+00:00",
-   "themes": [
-    "energy",
-    "maritime"
-   ],
-   "regions": [
-    "asia_pacific",
-    "americas"
-   ],
-   "countries": [
-    "China",
-    "United States"
-   ]
-  },
-  {
-   "id": "465f7335f62a7e22",
-   "title": "David who? 'French Milei' Lisnard surges in presidential race",
-   "summary": "Could France - poster child of the welfare state in all its glory - really elect the French Riviera’s answer to Argentina’s Javier Milei? Cannes mayor David Lisnard drawing 15-thousand to his first major campaign rally Sunday. In just a few weeks, an astute social media campaign pushing the name recognition of the former conservative and propelling him from dark horse candidate to strong…",
-   "url": "https://www.france24.com/en/tv-shows/the-debate/20261214-david-who-french-milei-lisnard-surges-in-presidential-race",
-   "source": "France 24",
-   "group": "World news",
-   "published": "2026-12-14T19:55:41+00:00",
-   "themes": [],
-   "regions": [
-    "europe_eurasia",
-    "americas"
-   ],
-   "countries": [
-    "France",
-    "Argentina"
-   ]
-  },
-  {
-   "id": "2d7a81858df8a52f",
-   "title": "Iran not optimistic regarding US negotiations",
-   "summary": "Iran not optimistic regarding US negotiations Major General Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said on Monday that Iran is not optimistic about negotiations with the US. \"We concluded that we should give up on optimism regarding the negotiations,\" Rezaei said, stressing that the Strait of Hormuz would not reopen until Iran's seven demands are met. The former…",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-not-optimistic-regarding-us-negotiations",
-   "source": "Middle East Eye",
-   "group": "Regional",
-   "published": "2026-12-14T19:48:54+00:00",
-   "themes": [],
-   "regions": [
-    "mena",
-    "americas",
-    "global"
-   ],
-   "countries": [
-    "Iran",
-    "United States",
-    "United Nations"
-   ]
-  },
-  {
-   "id": "6e2e8e9fb57f81a8",
-   "title": "Document - UNHCR Regional Bureau for Europe: Mixed Movements Arrival Trends - 2026 Q3 - UNHCR",
-   "summary": "Document - UNHCR Regional Bureau for Europe: Mixed Movements Arrival Trends - 2026 Q3    UNHCR - The UN Refugee Agency",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IclE1c09qQ2hNMGN6cnFRUFF2OFZvUnY2dG9xNW1qRlBrSVdoZ3JwbzJqVWJ3eEc3cUY2NHphSzJ1aWxac2NhZDRJRkVjY0JfT25STmkzVlNkdmtCSVJz?oc=5",
-   "source": "UNHCR News",
-   "group": "Migration",
-   "published": "2026-12-14T19:47:18+00:00",
-   "themes": [
-    "migration"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "id": "c46d89cd1b97b645",
-   "title": "Document - UNHCR Romania Ukraine Refugee Situation Update - 14 December 2026 - UNHCR",
-   "summary": "Document - UNHCR Romania Ukraine Refugee Situation Update - 14 December 2026    UNHCR - The UN Refugee Agency",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tcHM0dzdTemNRLWlWdEtBVjRIenJwd0hobzJvcndIUmR0UWYwX2lEbWp4NEJNYVBjanNlbW5jZkZTalpXZzI0SXR2c3VKN3Y5ZllySkhQMmZmUWJrOElF?oc=5",
-   "source": "UNHCR News",
-   "group": "Migration",
-   "published": "2026-12-14T19:47:03+00:00",
-   "themes": [
-    "migration"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Ukraine",
-    "Romania"
-   ]
-  },
-  {
-   "id": "c48293afafcd2742",
-   "title": "Haiti’s gangs are losing ground. Washington should help turn that momentum into elections.",
-   "summary": "Washington has an opening in Haiti it has not seen in years, and its goal of stabilizing the country and regional cost of a failed state make it one worth seizing. The post Haiti’s gangs are losing ground. Washington should help turn that momentum into elections. appeared first on Atlantic Council .",
-   "url": "https://www.atlanticcouncil.org/dispatches/haitis-gangs-are-losing-ground-washington-should-help-turn-that-momentum-into-elections/",
-   "source": "Atlantic Council",
-   "group": "Think tank",
-   "published": "2026-12-14T19:42:49+00:00",
-   "themes": [
-    "politics"
-   ],
-   "regions": [
-    "americas"
-   ],
-   "countries": [
-    "United States",
-    "Haiti"
-   ]
-  },
-  {
-   "id": "b4ec3cf468dac84d",
-   "title": "Tokayev discusses space, AI and industrial cooperation with US companies ahead of G20",
-   "summary": "Kazakhstan is seeking to expand cooperation with US companies in AI, space exploration and domestic manufacturing as it looks to strengthen its technology sector and move towards higher value-added production.",
-   "url": "https://www.euronews.com/2026/12/14/tokayev-discusses-space-ai-and-industrial-cooperation-with-us-companies-ahead-of-g20",
-   "source": "Euronews",
-   "group": "World news",
-   "published": "2026-12-14T19:32:37+00:00",
-   "themes": [],
-   "regions": [
-    "europe_eurasia",
-    "americas",
-    "global"
-   ],
-   "countries": [
-    "Kazakhstan",
-    "United States",
-    "G7 / G20"
-   ]
-  },
-  {
-   "id": "2985c14198c5562e",
-   "title": "Thousands dress up as Santa for annual Mexico City race",
-   "summary": "Runners were joined by children and pets also dressed in costume for the eighth annual run that took place on Sunday.",
-   "url": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "group": "World news",
-   "published": "2026-12-14T19:31:20+00:00",
-   "themes": [],
-   "regions": [
-    "americas"
-   ],
-   "countries": [
-    "Mexico"
-   ]
-  },
-  {
-   "id": "0c4c0d8e7c955990",
-   "title": "Iraq’s Kirkuk-Ceyhan Pipeline Faces Fresh Disruption",
-   "summary": "Crude oil flows through Iraq’s recently rehabilitated Kirkuk-Ceyhan pipeline were suspended on Monday following a leak, highlighting the vulnerability of an increasingly important export corridor for OPEC’s second-largest producer. A source at Iraq’s North Oil Company told Shafaq News that the pipeline was carrying approximately 300,000 barrels per day (bpd) before the shutdown. Repairs are…",
-   "url": "https://oilprice.com/Energy/Crude-Oil/Iraqs-Kirkuk-Ceyhan-Pipeline-Faces-Fresh-Disruption.html",
-   "source": "OilPrice.com",
-   "group": "Energy",
-   "published": "2026-12-14T19:29:00+00:00",
-   "themes": [
-    "energy"
-   ],
-   "regions": [
-    "mena"
-   ],
-   "countries": [
-    "Iraq"
-   ]
-  },
-  {
-   "id": "800b30b73ae91e9e",
-   "title": "Annette Prieto",
-   "summary": "Annette Prieto    Bulletin of the Atomic Scientists",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mMlk0a3duNlE0TExlYUFnallLRU5mSUR4dm5IU0RIYkRyMWFoYURVVmstYXVkYkdSZXhqVnd3dXJObEtCMmZKSlVCRmJ6VmNla0lMVEdLOUJadldTX3c?oc=5",
-   "source": "Bulletin of the Atomic Scientists",
-   "group": "Nuclear",
-   "published": "2026-12-14T19:24:35+00:00",
-   "themes": [
-    "nuclear"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "id": "4d56e2f5a0b80575",
-   "title": "John V. Parachini",
-   "summary": "John V. Parachini    Bulletin of the Atomic Scientists",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QX0h4NWNGWFBxd0dkOHhQVDdFNkxzT1BOUXppTmZhXzNvT2dyOXh6VmhfTTdCRnJVcVo0b1Mwc3U4LXJjZmg1TkV4b3JsVlhfX1dTb2dxOExYb2N0cmo0aQ?oc=5",
-   "source": "Bulletin of the Atomic Scientists",
-   "group": "Nuclear",
-   "published": "2026-12-14T19:24:30+00:00",
-   "themes": [
-    "nuclear"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "id": "7a8b7fa80dc44029",
-   "title": "Adeline Williams",
-   "summary": "Adeline Williams    Bulletin of the Atomic Scientists",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qNEMyd3Fhb0RUS2hTSFBQRk1yZU5USVpmb3Z0UG9EM09lSlVHb1lDX3FFWDhWRUxfazl6R3BKYVlISFdUdU1NZlZ3VmZPc2NOYkdpNmpzelNtQVBjOXEtNQ?oc=5",
-   "source": "Bulletin of the Atomic Scientists",
-   "group": "Nuclear",
-   "published": "2026-12-14T19:24:28+00:00",
-   "themes": [
-    "nuclear"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "id": "16ce152f11dc0f6b",
-   "title": "New Terms Presented to Strengthen Zim in Hapag’s Proposed Takeover",
-   "summary": "Ten months after agreeing to take over Zim, Hapag-Lloyd and its Israeli partner, investment firm FIMI, have submitted new terms, which they assert sig...",
-   "url": "https://maritime-executive.com/article/new-terms-presented-to-strengthen-zim-in-hapag-s-proposed-takeover",
-   "source": "The Maritime Executive",
-   "group": "Maritime",
-   "published": "2026-12-14T19:21:48+00:00",
-   "themes": [
-    "maritime"
-   ],
-   "regions": [
-    "mena"
-   ],
-   "countries": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "a612dfc15fb5aea3",
-   "title": "Will the West’s ‘reset’ with Israel mean any change?",
-   "summary": "Western powers have welcomed Israel’s new government as a chance to realign relations.",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/14/will-the-wests-reset-with-israel-mean-any-change?traffic_source=rss",
-   "source": "Al Jazeera",
-   "group": "World news",
-   "published": "2026-12-14T19:14:43+00:00",
-   "themes": [],
-   "regions": [
-    "mena"
-   ],
-   "countries": [
-    "Israel"
-   ]
-  },
-  {
-   "id": "56554dc4585b2ae2",
-   "title": "Antarctic Ice Marathon marks its 21st run",
-   "summary": "Runners from around the world travel to Antarctica to take part in the extreme-endurance ice marathon.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/antarctic-ice-marathon-marks-its-21st-run?traffic_source=rss",
-   "source": "Al Jazeera",
-   "group": "World news",
-   "published": "2026-12-14T19:12:23+00:00",
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "id": "aade57fc43ac8973",
-   "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-   "summary": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
-   "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-   "source": "NPR World",
-   "group": "World news",
-   "published": "2026-12-14T19:04:49+00:00",
-   "themes": [],
-   "regions": [
-    "americas"
-   ],
-   "countries": [
-    "Brazil"
-   ]
-  },
-  {
-   "id": "f0bd3227d125be7d",
-   "title": "Instagram, Facebook, WhatsApp restored after a widespread outage hit users",
-   "summary": "Over 40,000 Meta users reported issues on Downdetector during the Monday outage, spanning multiple platforms.",
-   "url": "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users?traffic_source=rss",
-   "source": "Al Jazeera",
-   "group": "World news",
-   "published": "2026-12-14T19:00:56+00:00",
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "id": "e3dbddc3335747ab",
-   "title": "Dr. Copper Is Flashing a Global Recession Warning",
-   "summary": "Investors frequently refer to copper as Dr. Copper, the metal with a Ph.D. in economics. That's because movements in its price often closely track overall economic activity. And, that's because the metal is so ubiquitous in our infrastructure, for example, in construction, electronics and electrical equipment, transportation and even many consumer products (copper-bottom pots come to mind).…",
-   "url": "https://oilprice.com/Metals/Commodities/Dr-Copper-Is-Flashing-a-Global-Recession-Warning.html",
-   "source": "OilPrice.com",
-   "group": "Energy",
-   "published": "2026-12-14T19:00:00+00:00",
-   "themes": [
-    "energy",
-    "trade"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "id": "5273c192e818ce03",
-   "title": "Trump Wants China to Refine American Oil",
-   "summary": "President Donald Trump said on Monday he hopes to reach a deal with Chinese President Xi Jinping to send U.S. oil to China for refining. \"They built some incredible refineries, and we're going to be hopefully making a deal with President Xi where we send oil to China for refinery, for refinement,\" Trump said in his opening remarks at the G20 summit at his Doral resort near Miami. \"That'll be a…",
-   "url": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Wants-China-to-Refine-American-Oil.html",
-   "source": "OilPrice.com",
-   "group": "Energy",
-   "published": "2026-12-14T18:54:43+00:00",
-   "themes": [
-    "energy",
-    "politics"
-   ],
-   "regions": [
-    "asia_pacific",
-    "americas",
-    "global"
-   ],
-   "countries": [
-    "China",
-    "United States",
-    "G7 / G20"
-   ]
-  },
-  {
-   "id": "efb7d9f2cb577658",
-   "title": "Ukraine war latest: Russia confirms ceasefire for Christmas, New Year holidays",
-   "summary": "Ukraine war latest: Russia confirms ceasefire for Christmas, New Year holidays    The Kyiv Independent",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVWp0UVNyZHp3R3c4TDNIVF83ZXRoT29LR1l2aUEyZ2JHNnA0Uzl3OVdmbVlYWGh6NGxfWHl3YlhFTm1nN01WQUp6MVlpZHJnTXNTUXVsWXFnQ1c1Rmo1Ti0yX2hZUXR6aHRGeElmODY0b3NQLU9fUnZkamtGUVBQeC1zVFVfMng5eDJ5dVNjSWRJYjBwekxzRjVkaUpuS29DaUtXcndYaWk?oc=5",
-   "source": "Kyiv Independent",
-   "group": "Regional",
-   "published": "2026-12-14T18:54:11+00:00",
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
-   "id": "0ac710b9d4be550a",
-   "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-   "summary": "OPEC chief tells Al Jazeera organisation dismisses forecast that oil demand will drop in 2027.",
-   "url": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
-   "source": "Al Jazeera",
-   "group": "World news",
-   "published": "2026-12-14T18:51:56+00:00",
-   "themes": [
-    "energy"
-   ],
-   "regions": [
-    "mena"
-   ],
-   "countries": [
-    "Iran",
-    "Yemen"
-   ]
-  },
-  {
-   "id": "e652d099260c3458",
-   "title": "Thirteen killed in Colombia’s Cauca region amid wave of attacks",
-   "summary": "President Abelardo de la Espriella accused two trucks of men of carrying out a predawn shooting in the province Cauca.",
-   "url": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks?traffic_source=rss",
-   "source": "Al Jazeera",
-   "group": "World news",
-   "published": "2026-12-14T18:51:45+00:00",
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "americas"
-   ],
-   "countries": [
-    "Colombia"
-   ]
-  },
-  {
-   "id": "772ebad497296778",
-   "title": "Vatican senior official holds 'cordial conversation' with Iranian president",
-   "summary": "Vatican senior official holds 'cordial conversation' with Iranian president The Vatican's Secretary of State Cardinal Pietro Parolin held a \"cordial conversation\" with Iranian President Masoud Pezeshkian on Monday, expressing the Pope's \"closeness to the Iranian people\", according to an official statement released by the Vatican's press office. \"The Cardinal reiterated that only dialogue and…",
-   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/vatican-senior-official-holds-cordial-conversation-iranian-president",
-   "source": "Middle East Eye",
-   "group": "Regional",
-   "published": "2026-12-14T18:51:12+00:00",
-   "themes": [
-    "politics"
-   ],
-   "regions": [
-    "mena"
-   ],
-   "countries": [
-    "Iran"
    ]
   }
  ]

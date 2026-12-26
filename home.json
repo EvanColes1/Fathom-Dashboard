@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-25T18:48:20.438133+00:00",
+ "updated": "2026-12-26T01:17:31.748063+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "00aa359f309e561d",
+   "title": "Labour MPs fear government will drop manifesto pledge to ban trail hunting",
+   "summary": "Campaigners say loopholes have left the practice largely unchanged since it was banned 20 years ago",
+   "url": "https://www.independent.co.uk/news/uk/politics/boxing-day-hunt-labour-burnham-b3108476.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-26T00:01:38+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
   {
    "id": "323db61b76aec903",
    "title": "Burnham must reverse Brexit if he wants to remain as PM, top pollster warns",
@@ -10,7 +27,7 @@
    "source": "Independent Politics",
    "group": "News",
    "party_voice": "",
-   "published": "2026-12-25T16:31:17+00:00",
+   "published": "2026-12-25T21:33:05+00:00",
    "dateonly": false,
    "parties": [
     "Labour"
@@ -22,6 +39,24 @@
    ],
    "tax": [],
    "countries": []
+  },
+  {
+   "id": "90aff02431b9b9a7",
+   "title": "China warns of global economic chaos over US chip law",
+   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-25T14:01:20+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": [
+    "China",
+    "United States"
+   ]
   },
   {
    "id": "5d932261390e14ab",
@@ -13145,164 +13180,6 @@
    "countries": []
   },
   {
-   "id": "9eaae67fbc604776",
-   "title": "MP Sultana quits Your Party she founded with Corbyn",
-   "summary": "Coventry South MP Zarah Sultana says she was \"subjected to smears and character assassination\".",
-   "url": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-11T23:31:35+00:00",
-   "dateonly": false,
-   "parties": [
-    "Your Party"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "0d66c2c71208a332",
-   "title": "Burnham says Britain must ‘use the resources we’ve got’ amid Rosebank row",
-   "summary": "The prime minister said the UK must be ‘pragmatic’ on the environment, in comments that are likely to alarm climate-minded Labour MPs",
-   "url": "https://www.independent.co.uk/news/uk/politics/britain-burnham-rosebank-oil-resources-b3101452.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-11T22:34:41+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Party leadership"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "346f4a5c31e94f68",
-   "title": "Zarah Sultana leaves Your Party as she hits out at ‘vindictive and harassing treatment’",
-   "summary": "Zarah Sultana said the last 18 months has been the ‘worst period of my life’ amid a row with co-founder Jeremy Corbyn",
-   "url": "https://www.independent.co.uk/news/uk/politics/zarah-sultana-your-party-row-jeremy-corbyn-b3101354.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-11T22:10:10+00:00",
-   "dateonly": false,
-   "parties": [
-    "Your Party"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "f7e1538cf30b18c1",
-   "title": "Driving tests facing disruption from strike action next week",
-   "summary": "The action could affect a range of driving tests although theory tests will go ahead as normal.",
-   "url": "https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-11T22:00:53+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "569f924ae073f1e5",
-   "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-   "summary": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-   "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-11T21:49:15+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "United States"
-   ]
-  },
-  {
-   "id": "42f50832e0629fe8",
-   "title": "Burnham warns of cyber threat to Britain after Prince Harry, Meghan and ex-PMs’ passports exposed by hacker",
-   "summary": "‘Ethical hacker’ says he gained access to passport details by exploited flaws in six countries’ immigration systems – and warns process that took him months could be completed by AI in hours",
-   "url": "https://www.independent.co.uk/news/uk/politics/harry-meghan-passports-hacker-b3100911.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-11T20:57:05+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Immigration"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "ca4c4d46993da8c6",
-   "title": "British travellers do not need to replace passports, Government says after leak",
-   "summary": "Data from six countries accessed by a hacker appears to include high-profile passport details of high-profile figures.",
-   "url": "https://www.independent.co.uk/news/uk/politics/british-andy-burnham-government-data-b3101430.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-11T20:47:45+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "f6979929a566fe90",
-   "title": "Andy Burnham met Man City bosses 54 times, dossier shows",
-   "summary": "The prime minister had multiple meetings with Man City’s owners during his time as the mayor of Manchester",
-   "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-man-city-owner-meetings-b3101365.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-11T20:17:29+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Elections",
-    "Party leadership"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "b19c20074f836ccf",
-   "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
-   "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
-   "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-11T19:32:10+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Immigration"
-   ],
-   "tax": [],
-   "countries": [
-    "Eritrea"
-   ]
-  },
-  {
    "id": "c4909f12613917cc",
    "title": "Changes to UK visa and settlement rules after the 2025 immigration white paper",
    "summary": "Frequently asked questions about the UK government's immigration white paper proposals from 2025, including longer qualifying periods for indefinite leave to remain.",
@@ -14495,7 +14372,7 @@
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
@@ -18293,7 +18170,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 231289,
+   "signatures": 231509,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -18302,7 +18179,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 184657,
+   "signatures": 184662,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -18311,7 +18188,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 136919,
+   "signatures": 136993,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -18320,7 +18197,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 126093,
+   "signatures": 126154,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -18329,7 +18206,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 118478,
+   "signatures": 118492,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -18338,7 +18215,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 109077,
+   "signatures": 109084,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -18347,7 +18224,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 101443,
+   "signatures": 101452,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": true,
@@ -18356,7 +18233,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 98189,
+   "signatures": 98205,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -18365,7 +18242,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 95054,
+   "signatures": 95303,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -18374,7 +18251,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 76180,
+   "signatures": 76224,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -18383,7 +18260,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 70299,
+   "signatures": 70305,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -18392,7 +18269,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 66319,
+   "signatures": 66394,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
@@ -18958,7 +18835,7 @@
    "source": "Bank of England",
    "series": [
     {
-     "d": "2024-11-25",
+     "d": "2024-11-26",
      "v": 4.75
     },
     {
