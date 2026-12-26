@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:14:59.522037+00:00",
+ "updated": "2026-12-26T11:56:42.416216+00:00",
  "government": "Labour",
  "articles": [
   {
@@ -32,6 +32,23 @@
    ],
    "topics": [
     "Party leadership"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "29bd2cfa96e6c4ee",
+   "title": "Argos buyer lines up £500m borrowing warchest",
+   "summary": "The new owner of Argos has lined up a £500m financing warchest as it nears the completion of a deal to buy one of Britain’s biggest general merchandise retailers from J Sainsbury, the supermarket chain.",
+   "url": "https://news.sky.com/story/argos-buyer-lines-up-500m-borrowing-warchest-13627454",
+   "source": "Sky News Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-26T08:12:00+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Tax and spending"
    ],
    "tax": [],
    "countries": []
@@ -13089,21 +13106,6 @@
    "countries": []
   },
   {
-   "id": "e8e0c96d4ee7a7d3",
-   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-   "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-   "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-12T11:14:55+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "11b9c4e00cc1ca9c",
    "title": "Manchester City’s internal emails suggest it may have underpaid £47m in tax",
    "summary": "In October, we estimated that Manchester City may have failed to pay up to £12m of tax on payments to Roberto Mancini. We were wrong twice. We overestimated the tax on Mancini. And we dramatically underestimated the scale of the problem at Manchester City. On 6 December, the Premier League…",
@@ -14307,14 +14309,14 @@
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
@@ -18112,7 +18114,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 231695,
+   "signatures": 231791,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -18121,7 +18123,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 184663,
+   "signatures": 184665,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -18130,7 +18132,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 137027,
+   "signatures": 137040,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -18139,7 +18141,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 126198,
+   "signatures": 126218,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -18148,7 +18150,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 118507,
+   "signatures": 118513,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -18157,7 +18159,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 109086,
+   "signatures": 109087,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -18166,7 +18168,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 101456,
+   "signatures": 101460,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": true,
@@ -18175,7 +18177,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 98229,
+   "signatures": 98240,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -18184,7 +18186,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 95763,
+   "signatures": 96050,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -18193,7 +18195,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 76268,
+   "signatures": 76286,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -18202,7 +18204,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 70314,
+   "signatures": 70317,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -18211,7 +18213,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 66441,
+   "signatures": 66476,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,

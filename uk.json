@@ -1,7 +1,24 @@
 {
- "updated": "2026-12-25T12:38:41.621442+00:00",
- "since": "2026-11-25",
+ "updated": "2026-12-26T11:56:42.416216+00:00",
+ "since": "2026-11-26",
  "whitehall": [
+  {
+   "title": "UK statement in support of Finland",
+   "url": "https://www.gov.uk/government/news/statement-in-support-of-finland",
+   "published": "2026-12-25T16:41:00Z",
+   "kind": "government_response",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom",
+    "Finland"
+   ]
+  },
   {
    "title": "When someone dies in Cuba",
    "url": "https://www.gov.uk/guidance/when-someone-dies-in-cuba",
@@ -1820,26 +1837,6 @@
    ]
   },
   {
-   "title": "Tens of thousands of Yemeni civilians to receive vital support from UK as Houthi violence intensifies",
-   "url": "https://www.gov.uk/government/news/tens-of-thousands-of-yemeni-civilians-to-receive-vital-support-from-uk-as-houthi-violence-intensifies",
-   "published": "2026-12-21T15:42:00Z",
-   "kind": "press_release",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [
-    "maritime"
-   ],
-   "regions": [
-    "europe_eurasia",
-    "mena"
-   ],
-   "countries": [
-    "United Kingdom",
-    "Yemen"
-   ]
-  },
-  {
    "title": "Toponymic factfiles",
    "url": "https://www.gov.uk/government/publications/toponymic-factfiles",
    "published": "2026-12-21T15:21:39Z",
@@ -2627,86 +2624,86 @@
  "attention": [
   {
    "country": "United States",
-   "news_7d": 456,
-   "contributions": 111,
+   "news_7d": 399,
+   "contributions": 106,
    "debates": 1,
    "statements": 0
   },
   {
    "country": "Israel",
-   "news_7d": 255,
-   "contributions": 67,
+   "news_7d": 230,
+   "contributions": 64,
    "debates": 1,
    "statements": 0
   },
   {
    "country": "Ukraine",
-   "news_7d": 237,
-   "contributions": 184,
-   "debates": 3,
+   "news_7d": 221,
+   "contributions": 174,
+   "debates": 2,
    "statements": 4
   },
   {
    "country": "Russia",
-   "news_7d": 191,
-   "contributions": 150,
+   "news_7d": 183,
+   "contributions": 140,
    "debates": 0,
    "statements": 2
   },
   {
    "country": "Palestine",
-   "news_7d": 174,
-   "contributions": 62,
+   "news_7d": 163,
+   "contributions": 60,
    "debates": 1,
    "statements": 0
   },
   {
    "country": "Iran",
-   "news_7d": 172,
-   "contributions": 78,
+   "news_7d": 160,
+   "contributions": 76,
    "debates": 0,
    "statements": 2
   },
   {
    "country": "France",
-   "news_7d": 113,
-   "contributions": 53,
+   "news_7d": 92,
+   "contributions": 47,
    "debates": 0,
    "statements": 2
   },
   {
    "country": "China",
-   "news_7d": 106,
-   "contributions": 98,
+   "news_7d": 85,
+   "contributions": 95,
    "debates": 1,
    "statements": 3
   },
   {
-   "country": "Lebanon",
-   "news_7d": 86,
-   "contributions": 0,
-   "debates": 0,
-   "statements": 0
-  },
-  {
    "country": "Nigeria",
-   "news_7d": 75,
+   "news_7d": 76,
    "contributions": 13,
    "debates": 0,
    "statements": 1
   },
   {
+   "country": "Lebanon",
+   "news_7d": 74,
+   "contributions": 0,
+   "debates": 0,
+   "statements": 0
+  },
+  {
    "country": "India",
-   "news_7d": 66,
+   "news_7d": 61,
    "contributions": 32,
    "debates": 0,
    "statements": 1
   },
   {
-   "country": "Yemen",
-   "news_7d": 53,
-   "contributions": 3,
-   "debates": 0,
+   "country": "Sudan",
+   "news_7d": 49,
+   "contributions": 44,
+   "debates": 3,
    "statements": 1
   }
  ],
@@ -2720,8 +2717,8 @@
   {
    "term": "sanctions",
    "theme": "sanctions",
-   "contributions": 88,
-   "debates": 3
+   "contributions": 70,
+   "debates": 2
   },
   {
    "term": "energy security",
@@ -2756,7 +2753,7 @@
   {
    "term": "nuclear deterrent",
    "theme": "nuclear",
-   "contributions": 11,
+   "contributions": 10,
    "debates": 0
   }
  ],
