@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:07:18.211879+00:00",
+ "updated": "2026-12-27T13:34:36.419782+00:00",
  "feeds": [
   {
    "name": "BBC World",
@@ -12,7 +12,7 @@
    "name": "Al Jazeera",
    "group": "World news",
    "ok": true,
-   "new": 21,
+   "new": 2,
    "note": ""
   },
   {
@@ -26,28 +26,28 @@
    "name": "France 24",
    "group": "World news",
    "ok": true,
-   "new": 12,
+   "new": 4,
    "note": ""
   },
   {
    "name": "DW",
    "group": "World news",
    "ok": true,
-   "new": 3,
+   "new": 0,
    "note": ""
   },
   {
    "name": "Euronews",
    "group": "World news",
    "ok": true,
-   "new": 7,
+   "new": 0,
    "note": ""
   },
   {
    "name": "NPR World",
    "group": "World news",
    "ok": true,
-   "new": 2,
+   "new": 0,
    "note": ""
   },
   {
@@ -61,7 +61,7 @@
    "name": "Kyiv Independent",
    "group": "Regional",
    "ok": true,
-   "new": 2,
+   "new": 1,
    "note": "via backup feed"
   },
   {
@@ -75,7 +75,7 @@
    "name": "Middle East Eye",
    "group": "Regional",
    "ok": true,
-   "new": 8,
+   "new": 1,
    "note": ""
   },
   {
@@ -131,7 +131,7 @@
    "name": "ECFR",
    "group": "Think tank",
    "ok": true,
-   "new": 1,
+   "new": 3,
    "note": ""
   },
   {
@@ -159,7 +159,7 @@
    "name": "UK Financial Sanctions (OFSI)",
    "group": "Sanctions",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
@@ -173,7 +173,7 @@
    "name": "IEA News",
    "group": "Energy",
    "ok": true,
-   "new": 6,
+   "new": 7,
    "note": ""
   },
   {
@@ -193,9 +193,9 @@
   {
    "name": "Splash247",
    "group": "Maritime",
-   "ok": true,
+   "ok": false,
    "new": 0,
-   "note": ""
+   "note": "415 Client Error: Unsupported Media Type for url: https://splash247.com/feed/"
   },
   {
    "name": "The Maritime Executive",
@@ -215,7 +215,7 @@
    "name": "UNHCR News",
    "group": "Migration",
    "ok": true,
-   "new": 10,
+   "new": 7,
    "note": "via backup feed"
   },
   {
@@ -236,7 +236,7 @@
    "name": "Bulletin of the Atomic Scientists",
    "group": "Nuclear",
    "ok": true,
-   "new": 7,
+   "new": 6,
    "note": "via backup feed"
   },
   {

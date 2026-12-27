@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-27T12:07:18.211879+00:00",
+ "updated": "2026-12-27T13:34:36.419782+00:00",
  "government": "Labour",
  "articles": [
   {
    "id": "f02bc0c282a4f8ee",
    "title": "Labour in reach of winning majority at general election, new poll suggests",
-   "summary": "Andy Burnham could be set to win back the Red Wall, securing a projected 171 seats across the North of England and the Midlands, the new poll suggests",
+   "summary": "Andy Burnham could be set to win back the Red Wall, securing a potential 171 seats across the North of England and the Midlands, the new poll suggests",
    "url": "https://www.independent.co.uk/news/uk/politics/labour-general-election-poll-burnham-latest-b3108800.html",
    "source": "Independent Politics",
    "group": "News",
    "party_voice": "",
-   "published": "2026-12-27T12:03:43+00:00",
+   "published": "2026-12-27T12:56:52+00:00",
    "dateonly": false,
    "parties": [
     "Labour"
@@ -18,6 +18,21 @@
    "topics": [
     "Elections"
    ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "16889f5f0d914c0a",
+   "title": "Rail passengers urged not to travel as 'extremely busy' services expected",
+   "summary": "Services are expected to be \"exceptionally busy\", rail authorities have said.",
+   "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-27T11:17:00+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
    "tax": [],
    "countries": []
   },
@@ -12915,25 +12930,6 @@
    "countries": []
   },
   {
-   "id": "7e574336c9d4c499",
-   "title": "Chris Mason: Burnham's Manchester City dealings are about much more than football",
-   "summary": "The prime minister released a list of 54 events and meetings involving figures from the club on Friday",
-   "url": "https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-13T12:13:30+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Party leadership"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "11b9c4e00cc1ca9c",
    "title": "Manchester City’s internal emails suggest it may have underpaid £47m in tax",
    "summary": "In October, we estimated that Manchester City may have failed to pay up to £12m of tax on payments to Roberto Mancini. We were wrong twice. We overestimated the tax on Mancini. And we dramatically underestimated the scale of the problem at Manchester City. On 6 December, the Premier League…",
@@ -14137,14 +14133,14 @@
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 2,
+   "new": 1,
    "note": ""
   },
   {
@@ -14158,7 +14154,7 @@
    "name": "ConservativeHome",
    "group": "Party voices",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
@@ -17942,7 +17938,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 232603,
+   "signatures": 232651,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -17951,7 +17947,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 184694,
+   "signatures": 184701,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -17960,7 +17956,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 137693,
+   "signatures": 137803,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -17969,7 +17965,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 127134,
+   "signatures": 127185,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -17987,7 +17983,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 109116,
+   "signatures": 109118,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -17996,7 +17992,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 101508,
+   "signatures": 101510,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": true,
@@ -18005,7 +18001,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 98306,
+   "signatures": 98308,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -18014,7 +18010,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 97708,
+   "signatures": 97949,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": false,
@@ -18023,7 +18019,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 76912,
+   "signatures": 77038,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -18041,7 +18037,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 66876,
+   "signatures": 66945,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
