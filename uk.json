@@ -1,7 +1,42 @@
 {
- "updated": "2026-12-27T12:07:18.211879+00:00",
- "since": "2026-11-27",
+ "updated": "2026-12-28T14:51:37.413517+00:00",
+ "since": "2026-11-28",
  "whitehall": [
+  {
+   "title": "Cuba travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/cuba",
+   "published": "2026-12-28T10:32:50Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "americas"
+   ],
+   "countries": [
+    "Cuba"
+   ]
+  },
+  {
+   "title": "A greener and more resilient Britain in 2026: New bathing waters, record rooftop solar and flood defences",
+   "url": "https://www.gov.uk/government/news/a-greener-and-more-resilient-britain-in-2026-new-bathing-waters-record-rooftop-solar-and-flood-defences",
+   "published": "2026-12-28T00:01:02Z",
+   "kind": "press_release",
+   "orgs": [
+    "Defra",
+    "DESNZ"
+   ],
+   "themes": [
+    "climate"
+   ],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
   {
    "title": "Lebanon travel advice",
    "url": "https://www.gov.uk/foreign-travel-advice/lebanon",
@@ -1821,22 +1856,6 @@
    ]
   },
   {
-   "title": "Australia travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/australia",
-   "published": "2026-12-21T16:56:29Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "asia_pacific"
-   ],
-   "countries": [
-    "Australia"
-   ]
-  },
-  {
    "title": "Toponymic factfiles",
    "url": "https://www.gov.uk/government/publications/toponymic-factfiles",
    "published": "2026-12-21T15:21:39Z",
@@ -2443,20 +2462,6 @@
     "global"
    ],
    "countries": []
-  },
-  {
-   "title": "Carbon Capture, Usage, and Storage decommissioning fund guidance",
-   "url": "https://www.gov.uk/government/publications/carbon-capture-usage-and-storage-decommissioning-fund-guidance",
-   "published": "2026-12-18T11:04:05Z",
-   "kind": "guidance",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
   }
  ],
  "laws": [
@@ -2624,87 +2629,87 @@
  "attention": [
   {
    "country": "United States",
-   "news_7d": 384,
-   "contributions": 95,
+   "news_7d": 390,
+   "contributions": 93,
    "debates": 1,
    "statements": 0
   },
   {
    "country": "Israel",
-   "news_7d": 236,
+   "news_7d": 233,
    "contributions": 64,
    "debates": 1,
    "statements": 0
   },
   {
    "country": "Ukraine",
-   "news_7d": 214,
-   "contributions": 161,
+   "news_7d": 202,
+   "contributions": 159,
    "debates": 2,
    "statements": 4
   },
   {
    "country": "Russia",
-   "news_7d": 179,
-   "contributions": 135,
+   "news_7d": 187,
+   "contributions": 130,
    "debates": 0,
    "statements": 2
   },
   {
    "country": "Palestine",
-   "news_7d": 159,
+   "news_7d": 148,
    "contributions": 60,
    "debates": 1,
    "statements": 0
   },
   {
    "country": "Iran",
-   "news_7d": 153,
-   "contributions": 71,
+   "news_7d": 148,
+   "contributions": 70,
    "debates": 0,
    "statements": 2
   },
   {
    "country": "Lebanon",
-   "news_7d": 97,
+   "news_7d": 102,
    "contributions": 0,
    "debates": 0,
    "statements": 0
   },
   {
    "country": "China",
-   "news_7d": 85,
-   "contributions": 86,
+   "news_7d": 80,
+   "contributions": 83,
    "debates": 1,
    "statements": 3
   },
   {
-   "country": "France",
-   "news_7d": 83,
-   "contributions": 43,
-   "debates": 0,
-   "statements": 2
-  },
-  {
    "country": "Nigeria",
-   "news_7d": 76,
+   "news_7d": 79,
    "contributions": 13,
    "debates": 0,
    "statements": 1
   },
   {
+   "country": "Cuba",
+   "news_7d": 76,
+   "contributions": 2,
+   "debates": 0,
+   "statements": 2
+  },
+  {
+   "country": "France",
+   "news_7d": 68,
+   "contributions": 43,
+   "debates": 0,
+   "statements": 2
+  },
+  {
    "country": "India",
-   "news_7d": 62,
+   "news_7d": 56,
    "contributions": 27,
    "debates": 0,
    "statements": 1
-  },
-  {
-   "country": "Iraq",
-   "news_7d": 53,
-   "contributions": 10,
-   "debates": 0,
-   "statements": 2
   }
  ],
  "issues": [
@@ -2717,7 +2722,7 @@
   {
    "term": "sanctions",
    "theme": "sanctions",
-   "contributions": 67,
+   "contributions": 60,
    "debates": 2
   },
   {
