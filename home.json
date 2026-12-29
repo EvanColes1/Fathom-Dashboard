@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-29T13:59:01.474692+00:00",
+ "updated": "2026-12-29T17:22:42.471366+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "bd91efc88ee734e9",
+   "title": "Labour MP makes ‘apocalypse app’ as he urges Britons to stockpile",
+   "summary": "The former cabinet minister said the app’s name was ‘tongue-in-cheek’ but its message was serious",
+   "url": "https://www.independent.co.uk/news/uk/home-news/darren-jones-stockpiling-app-labour-mp-b3109633.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-29T16:45:59+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Party leadership"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "af428ae3a004d95a",
+   "title": "Discount retailer Poundstretcher on brink of administration",
+   "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+   "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-29T16:18:28+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
   {
    "id": "2720dd3475e31599",
    "title": "UK government refuses to back Trump’s Cuba strikes as international backlash grows",
@@ -10,7 +44,7 @@
    "source": "Independent Politics",
    "group": "News",
    "party_voice": "",
-   "published": "2026-12-29T13:55:19+00:00",
+   "published": "2026-12-29T15:54:05+00:00",
    "dateonly": false,
    "parties": [
     "Labour"
@@ -23,15 +57,57 @@
    ]
   },
   {
-   "id": "af428ae3a004d95a",
-   "title": "Discount retailer Poundstretcher on brink of administration",
-   "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-   "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
+   "id": "4041c27670a08544",
+   "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+   "summary": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
+   "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
    "party_voice": "",
-   "published": "2026-12-29T13:21:02+00:00",
+   "published": "2026-12-29T15:51:58+00:00",
    "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Party leadership",
+    "Defence"
+   ],
+   "tax": [],
+   "countries": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "913370665484019d",
+   "title": "Best of 2026: Kemi begins her purge of the wets",
+   "summary": "Every functioning party has red lines. Positions which are so central to its identity that abandoning them means abandoning what the party is for. For Kemi Badenoch and the Conservatives, net zero and the ECHR are exactly that kind of question. They are not technical policy disputes to be settled…",
+   "url": "https://conservativehome.com/2026/12/29/best-of-2026-kemi-begins-her-purge-of-the-wets/",
+   "source": "ConservativeHome",
+   "group": "Party voices",
+   "party_voice": "Conservative",
+   "published": "2026-12-29T15:00:26+00:00",
+   "dateonly": false,
+   "parties": [
+    "Conservative"
+   ],
+   "topics": [
+    "Energy bills"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "2368331099c59faf",
+   "title": "GloBE Information Return Filing and Exchange: Transitional approach",
+   "summary": "This page sets out how HMRC will approach the central filing and exchange of the initial Pillar 2 GloBE Information Returns (GIRs).",
+   "url": "https://www.gov.uk/government/publications/global-information-return-filing-and-exchange-transitional-approach",
+   "source": "HMRC",
+   "group": "Government",
+   "kind": "guidance",
+   "party_voice": "",
+   "published": "2026-12-29T15:00:05Z",
    "parties": [],
    "topics": [],
    "tax": [],
@@ -53,29 +129,6 @@
    ],
    "tax": [],
    "countries": []
-  },
-  {
-   "id": "4041c27670a08544",
-   "title": "UK 'can't support' US strikes on Cuba, says Burnham",
-   "summary": "The prime minister says the UK government has not seen evidence that would justify the US's military action.",
-   "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-29T12:51:37+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Party leadership",
-    "Defence"
-   ],
-   "tax": [],
-   "countries": [
-    "United States",
-    "Cuba"
-   ]
   },
   {
    "id": "7dcf7bed0dae06ba",
@@ -5673,21 +5726,6 @@
    "countries": []
   },
   {
-   "id": "2368331099c59faf",
-   "title": "GloBE Information Return Filing and Exchange: Transitional approach",
-   "summary": "This page sets out how HMRC will approach the central filing and exchange of the initial Pillar 2 GloBE Information Returns (GIRs).",
-   "url": "https://www.gov.uk/government/publications/global-information-return-filing-and-exchange-transitional-approach",
-   "source": "HMRC",
-   "group": "Government",
-   "kind": "guidance",
-   "party_voice": "",
-   "published": "2026-12-18T14:03:48Z",
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "3f86d78a313ee58f",
    "title": "How to report Pillar 2 Top-up Taxes",
    "summary": "Find out how to tell HMRC about your Pillar 2 Top-up Taxes (these are Multinational Top-up Tax and Domestic Top-up Tax).",
@@ -10385,26 +10423,6 @@
    "countries": []
   },
   {
-   "id": "811540bb32b2aa97",
-   "title": "Burnham insists UK stance on Russia over Ukraine unchanged after 'strategic defeat' row",
-   "summary": "Former PM Boris Johnson has criticised Burnham for saying Britain does not seek \"the strategic defeat of Russia\".",
-   "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-15T17:00:53+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ]
-  },
-  {
    "id": "004887179371a0ae",
    "title": "HM Treasury: ministerial overseas travel and meetings",
    "summary": "All data on overseas travel undertaken by ministers and meetings with external individuals and organisations.",
@@ -10418,21 +10436,6 @@
    "topics": [
     "Tax and spending"
    ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "85475f6e2f8ca931",
-   "title": "MP asked to leave House of Commons for wearing jeans",
-   "summary": "Adam Jogee said he had changed out of his suit ‘because votes were coming to an end’",
-   "url": "https://www.independent.co.uk/news/uk/politics/mp-house-commons-jeans-adam-jogee-b3103175.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-15T17:00:40+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
    "tax": [],
    "countries": []
   },
@@ -10495,38 +10498,6 @@
    "dateonly": false,
    "parties": [],
    "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "3e51323a050ab6b4",
-   "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-   "summary": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
-   "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-15T16:46:39+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "696a3d366a3edaa6",
-   "title": "Poundland bought out of administration",
-   "summary": "A buyer has been found for the discount retailer Poundland in a deal that saves all its jobs and stores.",
-   "url": "https://news.sky.com/story/poundland-bought-out-of-administration-13624151",
-   "source": "Sky News Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-15T16:17:00+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Economy"
-   ],
    "tax": [],
    "countries": []
   },
@@ -10799,72 +10770,6 @@
    "countries": []
   },
   {
-   "id": "e8e78938a6cd2aa6",
-   "title": "No 10 rejects Trump’s claim it takes ‘two to tango’ to end war in Ukraine",
-   "summary": "Downing Street says there is ‘only one aggressor’ – Russia",
-   "url": "https://www.independent.co.uk/news/uk/politics/trump-burnham-g20-ukraine-russia-b3103112.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-15T15:58:21+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "Russia",
-    "Ukraine",
-    "United States"
-   ]
-  },
-  {
-   "id": "a18a3359e4438267",
-   "title": "NEW: Tories shake up their selection process",
-   "summary": "The Conservatives Party Board has approved a new set of rules for selecting parliamentary candidates, as detailed in a letter sent out by Clare Hambro, the Chairman of the Candidates Committee. This letter comes before a meeting that will be held later tonight, in which regional chairs will be…",
-   "url": "https://conservativehome.com/2026/12/15/new-tories-restart-their-selection-process/",
-   "source": "ConservativeHome",
-   "group": "Party voices",
-   "party_voice": "Conservative",
-   "published": "2026-12-15T15:35:19+00:00",
-   "dateonly": false,
-   "parties": [
-    "Conservative"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "077dc5015c2eeba4",
-   "title": "Mis-sold car finance scheme scrapped - what happens now?",
-   "summary": "Drivers who were mis-sold car finance could face more delays and upheaval in getting compensation after the UK's financial watchdog abandoned a scheme designed to ease the process.",
-   "url": "https://www.bbc.co.uk/news/videos/c94gn1206y08o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-15T15:22:51+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "8fbf82ba094f6eb1",
-   "title": "Meet the supermarket bargain hunters doing Christmas dinner for under £20",
-   "summary": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
-   "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-15T15:14:24+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "dd8a1500301f9d05",
    "title": "MPs’ changes of party allegiance in the House of Commons since 1979",
    "summary": "This list notes when an MP has changed allegiance from one political party to another or decided to sit as an independent Member. Instances of MPs losing or resigning a party whip are also noted.",
@@ -10873,21 +10778,6 @@
    "group": "Analysis",
    "party_voice": "",
    "published": "2026-12-15T15:07:31+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "006d745e26250824",
-   "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-   "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-   "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-15T15:06:25+00:00",
    "dateonly": false,
    "parties": [],
    "topics": [],
@@ -10907,26 +10797,6 @@
    "parties": [],
    "topics": [
     "Economy"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "7c2da8fac4e270f2",
-   "title": "Nigel Jones: Are the Tories also populists? – The party needs to decide",
-   "summary": "It is time that Kemi Badenoch decided whether to join Bhatti and Burnham in insulting the the European populist parties or to align with their policies which are proving so very …er…popular. The post Nigel Jones: Are the Tories also populists? – The party needs to decide appeared first on…",
-   "url": "https://conservativehome.com/2026/12/15/nigel-jones-are-the-tories-also-populists-the-party-needs-to-decide/",
-   "source": "ConservativeHome",
-   "group": "Party voices",
-   "party_voice": "Conservative",
-   "published": "2026-12-15T15:00:47+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour",
-    "Conservative"
-   ],
-   "topics": [
-    "Europe"
    ],
    "tax": [],
    "countries": []
@@ -11007,21 +10877,6 @@
    "countries": []
   },
   {
-   "id": "3c955476371f7f0f",
-   "title": "Car finance compensation scheme axed - how does it affect you?",
-   "summary": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
-   "url": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-15T14:30:22+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "3fd5d9da5a8343da",
    "title": "Self Assessment commercial software suppliers",
    "summary": "Find software suppliers for tax returns, supplementary pages and attachments.",
@@ -11053,23 +10908,6 @@
    "tax": [
     "Fuel and duties"
    ],
-   "countries": []
-  },
-  {
-   "id": "0c1d0392e02ff0e1",
-   "title": "Tesla's self-driving system approved for whole of EU",
-   "summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-   "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-15T14:06:38+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Europe"
-   ],
-   "tax": [],
    "countries": []
   },
   {
@@ -13403,7 +13241,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
@@ -13431,21 +13269,21 @@
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
    "name": "Sky News Business",
    "group": "Economy news",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
    "name": "ConservativeHome",
    "group": "Party voices",
    "ok": true,
-   "new": 2,
+   "new": 1,
    "note": ""
   },
   {
@@ -17229,7 +17067,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 234569,
+   "signatures": 234794,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -17238,7 +17076,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 185142,
+   "signatures": 185193,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -17247,7 +17085,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 139672,
+   "signatures": 139761,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -17256,7 +17094,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 128441,
+   "signatures": 129029,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -17265,7 +17103,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 118621,
+   "signatures": 118628,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -17274,34 +17112,34 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 109281,
+   "signatures": 109294,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
    "url": "https://petition.parliament.uk/petitions/779259"
   },
   {
-   "id": 773633,
-   "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 101656,
-   "created": "2026-06-17T16:29:16.669Z",
-   "responded": true,
-   "debate": true,
-   "url": "https://petition.parliament.uk/petitions/773633"
-  },
-  {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 101581,
+   "signatures": 101705,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": true,
    "url": "https://petition.parliament.uk/petitions/771401"
   },
   {
+   "id": 773633,
+   "title": "Launch a public inquiry into illegal migration in the UK",
+   "signatures": 101694,
+   "created": "2026-06-17T16:29:16.669Z",
+   "responded": true,
+   "debate": true,
+   "url": "https://petition.parliament.uk/petitions/773633"
+  },
+  {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 98456,
+   "signatures": 98502,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -17310,7 +17148,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 79379,
+   "signatures": 79442,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -17319,7 +17157,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 71816,
+   "signatures": 71885,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -17328,7 +17166,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 68627,
+   "signatures": 68744,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
