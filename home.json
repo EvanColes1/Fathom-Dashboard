@@ -1,16 +1,50 @@
 {
- "updated": "2026-12-30T17:06:59.136254+00:00",
+ "updated": "2026-12-30T23:44:04.662632+00:00",
  "government": "Labour",
  "articles": [
   {
+   "id": "e67f150853789dca",
+   "title": "Winter power cuts could kill off Burnham’s 10-year plan, union bosses warn",
+   "summary": "Unite and GMB leaders warn of ‘Black Wednesday’ moment when Labour could haemorrhage support if homes faced blackouts",
+   "url": "https://www.independent.co.uk/news/uk/home-news/power-cut-energy-winter-burnham-union-b3110366.html",
+   "source": "Independent Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-30T23:00:56+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Housing"
+   ],
+   "tax": [],
+   "countries": []
+  },
+  {
    "id": "387fa5bf9d923762",
-   "title": "‘Too many children are misunderstood’: Petition for ADHD education in schools reaches 30k signatures",
+   "title": "Make ADHD education mandatory in schools, say campaigners as 30,000 sign petition",
    "summary": "The campaign, backed by Johnny Davidson MBE, real-life star of 2025 Tourette’s biopic, I Swear , asks the government to require schools to provide age-appropriate education about all neurodiversity",
    "url": "https://www.independent.co.uk/news/uk/politics/make-adhd-education-mandatory-schools-petition-b3110089.html",
    "source": "Independent Politics",
    "group": "News",
    "party_voice": "",
-   "published": "2026-12-30T16:59:10+00:00",
+   "published": "2026-12-30T18:57:38+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "a541a6ef9e934a54",
+   "title": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
+   "summary": "Kiran Kaur will have a hearing to challenge a judge's decision which prevented her seeking an appeal against her deportation.",
+   "url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2026-12-30T18:35:33+00:00",
    "dateonly": false,
    "parties": [],
    "topics": [],
@@ -192,21 +226,6 @@
    "topics": [
     "Housing"
    ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "a541a6ef9e934a54",
-   "title": "Deportation review hearing for mum of Nowak killer",
-   "summary": "The review hearing for the mother of Henry Nowak's killer is due next week.",
-   "url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-30T12:45:14+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
    "tax": [],
    "countries": []
   },
@@ -9132,271 +9151,6 @@
    "countries": []
   },
   {
-   "id": "1c61da27d066cfea",
-   "title": "Battlelines drawn over BBC’s future as Labour cuts new tax to £100 for poorest homes",
-   "summary": "Tories and Reform UK criticise new levy as ‘BBC poll tax’ – but Labour insist broadcaster ‘will die’ without the new funding model",
-   "url": "https://www.independent.co.uk/news/uk/politics/bbc-licence-fee-levy-charter-burnham-labour-b3103895.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-16T23:29:59+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour",
-    "Conservative",
-    "Reform UK"
-   ],
-   "topics": [
-    "Tax and spending",
-    "Elections",
-    "Housing"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "de417350c8ffd903",
-   "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
-   "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
-   "url": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-16T22:31:12+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Party leadership"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "439d15ba3f027575",
-   "title": "PM strikes agreement to list Kazakh and Uzbek firms worth up to £65bn on UK stock market",
-   "summary": "Britain has struck agreements with Kazakhstan and Uzbekistan to list at least nine ‌major state-owned companies worth up to £65bn on the London Stock Exchange (LSE).",
-   "url": "https://news.sky.com/story/pm-strikes-agreement-with-kazakh-and-uzbek-companies-worth-up-to-65bn-13624606",
-   "source": "Sky News Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-16T22:00:00+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "Kazakhstan",
-    "Uzbekistan"
-   ]
-  },
-  {
-   "id": "1b6cd94ff30da421",
-   "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
-   "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
-   "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-16T21:27:42+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "557484b263f0f84c",
-   "title": "Parents could soon be able to sit next to their children on flights free of charge",
-   "summary": "A requirement for children aged under 14 to be sat near their parents or accompanying adults for free has been mooted by ministers",
-   "url": "https://www.independent.co.uk/news/uk/politics/air-passengers-rights-children-parents-law-b3104176.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-16T21:25:36+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "4494dbe0692a0828",
-   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-   "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-   "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-16T21:15:58+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Economy"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "8154022f64002048",
-   "title": "PM speaks to Manchester City chairman for first time since financial ruling",
-   "summary": "Prime Minister Andy Burnham has spoken to Manchester City chairman Khaldoon Al Mubarak for the first time since the Premier League publicly implicated the Abu Dhabi official in the club's financial rule breaches, Sky News can reveal.",
-   "url": "https://news.sky.com/story/pm-speaks-to-manchester-city-chairman-for-first-time-since-financial-ruling-13624575",
-   "source": "Sky News Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-16T19:18:00+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Party leadership"
-   ],
-   "tax": [],
-   "countries": [
-    "United Arab Emirates"
-   ]
-  },
-  {
-   "id": "48547b97c507e81c",
-   "title": "BBC licence fee debate: ‘I still will not pay this robbery’",
-   "summary": "High pay for presenters such as Laura Kuenssberg and Fiona Bruce, both of whom have taken a £400,000-plus salary in previous years, emerged as the most frequent theme in recent discussions on the BBC licence fee",
-   "url": "https://www.independent.co.uk/news/uk/politics/burnham-bbc-licence-fee-levy-debate-b3103678.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-16T18:53:24+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Economy"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "1873b8075b22ff76",
-   "title": "Andy Burnham 10-year plan: Government cuts expected but no roadmap to lower taxes",
-   "summary": "Mr Burnham will publish the ‘Plan for Britain’ on Thursday, which he hopes will chart a course for the country over the next decade",
-   "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-10-year-plan-b3104091.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-16T18:38:47+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Tax and spending"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "6c04af7a254d60b5",
-   "title": "Burnham and Man City chairman cross paths at G20 after details of meetings published",
-   "summary": "Burnham published details of his meetings with Manchester City officials last week",
-   "url": "https://www.independent.co.uk/news/uk/politics/burnham-khaldoon-al-mubarak-man-city-g20-summit-b3104102.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-16T18:35:14+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "G7 / G20"
-   ]
-  },
-  {
-   "id": "abd7b728ca03c838",
-   "title": "Ex-Labour MP found guilty of sexually assaulting Parliament staff member",
-   "summary": "The married father-of-two was convicted of one count of sexual assault committed while he was MP for St Helens North",
-   "url": "https://www.independent.co.uk/news/uk/crime/conor-mcginn-labour-sexual-assault-b3104028.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-16T18:34:01+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "730de0fb80f38860",
-   "title": "Some Labour MPs frustrated by how BBC funding plan rolled out",
-   "summary": "Could some of the pain in outlining the way to fund the BBC in the future have been avoided?",
-   "url": "https://www.bbc.co.uk/news/articles/cwm2m3m333j1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-16T18:19:44+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "4a1bf65d335f1e4e",
-   "title": "MP returns to Liberal Democrats after police investigation dropped",
-   "summary": "Liberal Democrat MP Cameron Thomas, who was arrested earlier this year, has said police are taking no further action and that he has rejoined the party.",
-   "url": "https://news.sky.com/story/mp-returns-to-liberal-democrats-after-police-investigation-dropped-13624553",
-   "source": "Sky News Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-16T18:14:00+00:00",
-   "dateonly": false,
-   "parties": [
-    "Liberal Democrat"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "94c7b8b285cd7277",
-   "title": "Ex-MP guilty of sexually assaulting woman",
-   "summary": "Conor McGinn, 42, kissed and groped the woman at the Arts Theatre Club in Soho, London in 2022.",
-   "url": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-16T17:53:35+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "2733d2678dbc675d",
-   "title": "TV licence latest: BBC boss welcomes new levy and promises to ‘make every pound of public money work harder’",
-   "summary": "Ministers face new ‘poll tax’ claims as culture secretary Lisa Nandy warns corporation would die without reform",
-   "url": "https://www.independent.co.uk/news/uk/politics/tv-licence-fee-bbc-andy-burnham-live-updates-b3103548.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-16T17:48:35+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Tax and spending",
-    "Elections"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "29bc7eec13a08dee",
    "title": "Commodity-specific requirements",
    "summary": "This section outlines special customs and regulatory requirements for specific types of goods frequently transported for international events.",
@@ -12927,7 +12681,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 2,
+   "new": 0,
    "note": ""
   },
   {
@@ -12948,28 +12702,28 @@
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 3,
+   "new": 1,
    "note": ""
   },
   {
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 2,
+   "new": 0,
    "note": ""
   },
   {
    "name": "Sky News Business",
    "group": "Economy news",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
    "name": "ConservativeHome",
    "group": "Party voices",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
@@ -16753,7 +16507,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 236479,
+   "signatures": 238180,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -16762,7 +16516,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 185358,
+   "signatures": 185402,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -16771,7 +16525,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 139991,
+   "signatures": 140056,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -16780,7 +16534,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 130492,
+   "signatures": 131162,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -16789,7 +16543,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 118657,
+   "signatures": 118672,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -16798,7 +16552,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 109340,
+   "signatures": 109357,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -16807,7 +16561,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 102212,
+   "signatures": 102313,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": true,
@@ -16816,7 +16570,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 101796,
+   "signatures": 101830,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": true,
@@ -16825,7 +16579,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 99240,
+   "signatures": 99559,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -16834,7 +16588,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 79721,
+   "signatures": 79794,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -16843,7 +16597,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 72147,
+   "signatures": 72522,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -16852,7 +16606,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 69282,
+   "signatures": 69527,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
