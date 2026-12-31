@@ -1,7 +1,236 @@
 {
- "updated": "2026-12-30T13:11:08.804786+00:00",
- "since": "2026-11-30",
+ "updated": "2026-12-31T13:29:30.971165+00:00",
+ "since": "2026-12-01",
  "whitehall": [
+  {
+   "title": "Foreign Influence Registration Scheme: administration",
+   "url": "https://www.gov.uk/government/publications/foreign-influence-registration-scheme-administration",
+   "published": "2026-12-31T12:14:31Z",
+   "kind": "guidance",
+   "orgs": [
+    "Home Office"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Immigration Rules",
+   "url": "https://www.gov.uk/guidance/immigration-rules",
+   "published": "2026-12-31T08:35:24Z",
+   "kind": "manual",
+   "orgs": [
+    "Home Office"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Immigration Rules: Index",
+   "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-index",
+   "published": "2026-12-31T08:35:24Z",
+   "kind": "manual_section",
+   "orgs": [
+    "Home Office"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Immigration Rules Appendix Child Student",
+   "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-child-student",
+   "published": "2026-12-31T08:29:29Z",
+   "kind": "manual_section",
+   "orgs": [
+    "Home Office"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Immigration Rules: Appendix Student",
+   "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student",
+   "published": "2026-12-31T08:13:47Z",
+   "kind": "manual_section",
+   "orgs": [
+    "Home Office"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "The Military and Civilian Divisions of the New Year Honours 2027",
+   "url": "https://www.gov.uk/government/news/the-military-and-civilian-divisions-of-the-new-year-honours-2027",
+   "published": "2026-12-30T22:30:00Z",
+   "kind": "news_story",
+   "orgs": [
+    "MOD"
+   ],
+   "themes": [
+    "conflict"
+   ],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Research and testing using animals: licences and compliance",
+   "url": "https://www.gov.uk/guidance/research-and-testing-using-animals",
+   "published": "2026-12-30T17:09:31Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "Home Office"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "Chile: medical facilities and practitioners",
+   "url": "https://www.gov.uk/government/publications/chile-list-of-medical-facilitiespractitioners-2",
+   "published": "2026-12-30T16:56:33Z",
+   "kind": "guidance",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia",
+    "americas"
+   ],
+   "countries": [
+    "United Kingdom",
+    "Chile"
+   ]
+  },
+  {
+   "title": "Chile: lawyers",
+   "url": "https://www.gov.uk/government/publications/chile-list-of-lawyers",
+   "published": "2026-12-30T16:42:27Z",
+   "kind": "guidance",
+   "orgs": [
+    "FCO",
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia",
+    "americas"
+   ],
+   "countries": [
+    "United Kingdom",
+    "Chile"
+   ]
+  },
+  {
+   "title": "Legalisation: next-day service providers",
+   "url": "https://www.gov.uk/government/publications/legalisation-next-day-service-providers",
+   "published": "2026-12-30T16:10:09Z",
+   "kind": "guidance",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
+  {
+   "title": "British nationals hospitalised in Dominica",
+   "url": "https://www.gov.uk/guidance/british-nationals-hospitalised-in-dominica",
+   "published": "2026-12-30T16:07:26Z",
+   "kind": "detailed_guide",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "europe_eurasia"
+   ],
+   "countries": [
+    "United Kingdom"
+   ]
+  },
+  {
+   "title": "Cuba travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/cuba",
+   "published": "2026-12-30T15:25:59Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "americas"
+   ],
+   "countries": [
+    "Cuba"
+   ]
+  },
+  {
+   "title": "Bangladesh travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/bangladesh",
+   "published": "2026-12-30T14:29:04Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "asia_pacific"
+   ],
+   "countries": [
+    "Bangladesh"
+   ]
+  },
+  {
+   "title": "Mongolia travel advice",
+   "url": "https://www.gov.uk/foreign-travel-advice/mongolia",
+   "published": "2026-12-30T14:09:09Z",
+   "kind": "travel_advice",
+   "orgs": [
+    "FCDO"
+   ],
+   "themes": [],
+   "regions": [
+    "asia_pacific"
+   ],
+   "countries": [
+    "Mongolia"
+   ]
+  },
+  {
+   "title": "Training and development under the Animals (Scientific Procedures) Act 1986",
+   "url": "https://www.gov.uk/government/publications/training-and-development-under-the-animals-scientific-procedures-act",
+   "published": "2026-12-30T13:56:35Z",
+   "kind": "guidance",
+   "orgs": [
+    "Home Office"
+   ],
+   "themes": [],
+   "regions": [
+    "global"
+   ],
+   "countries": []
+  },
   {
    "title": "Mental health support abroad: advice by country",
    "url": "https://www.gov.uk/government/collections/mental-health-support-abroad-advice-by-country",
@@ -55,25 +284,9 @@
    ]
   },
   {
-   "title": "British nationals hospitalised in Dominica",
-   "url": "https://www.gov.uk/guidance/british-nationals-hospitalised-in-dominica",
-   "published": "2026-12-30T10:16:19Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
    "title": "Foreign Secretary statement on the Rapid Support Forces offensive into Sudan from Ethiopian territory",
    "url": "https://www.gov.uk/government/news/foreign-secretary-statement-on-the-rapid-support-forces-offensive-into-sudan-from-ethiopian-territory",
-   "published": "2026-12-30T09:35:43Z",
+   "published": "2026-12-30T09:35:00Z",
    "kind": "press_release",
    "orgs": [
     "FCDO"
@@ -217,38 +430,6 @@
    ],
    "countries": [
     "Russia"
-   ]
-  },
-  {
-   "title": "Cuba travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/cuba",
-   "published": "2026-12-28T22:15:09Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "americas"
-   ],
-   "countries": [
-    "Cuba"
-   ]
-  },
-  {
-   "title": "Bangladesh travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/bangladesh",
-   "published": "2026-12-28T18:13:36Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "asia_pacific"
-   ],
-   "countries": [
-    "Bangladesh"
    ]
   },
   {
@@ -1383,43 +1564,6 @@
    "countries": []
   },
   {
-   "title": "Lebanon: translators",
-   "url": "https://www.gov.uk/government/publications/lebanon-translators",
-   "published": "2026-12-23T08:52:02Z",
-   "kind": "guidance",
-   "orgs": [
-    "FCO",
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia",
-    "mena"
-   ],
-   "countries": [
-    "United Kingdom",
-    "Lebanon"
-   ]
-  },
-  {
-   "title": "Arrested or in prison in Lebanon",
-   "url": "https://www.gov.uk/government/publications/lebanon-prisoner-pack",
-   "published": "2026-12-23T08:48:14Z",
-   "kind": "guidance",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia",
-    "mena"
-   ],
-   "countries": [
-    "United Kingdom",
-    "Lebanon"
-   ]
-  },
-  {
    "title": "UK recycles nuclear submarine for first time",
    "url": "https://www.gov.uk/government/news/uk-recycles-nuclear-submarine-for-first-time",
    "published": "2026-12-23T00:01:03Z",
@@ -1647,22 +1791,6 @@
    ]
   },
   {
-   "title": "Azerbaijan travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan",
-   "published": "2026-12-22T15:12:00Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Azerbaijan"
-   ]
-  },
-  {
    "title": "Accounting officer system statements",
    "url": "https://www.gov.uk/government/collections/accounting-officer-system-statements",
    "published": "2026-12-22T14:34:58Z",
@@ -1689,58 +1817,6 @@
     "global"
    ],
    "countries": []
-  },
-  {
-   "title": "The International Residual Mechanism for Criminal Tribunals must transition towards a substantially smaller, more efficient framework: UK Explanation of Vote at the UN Security Council",
-   "url": "https://www.gov.uk/government/speeches/the-international-residual-mechanism-for-criminal-tribunals-must-transition-towards-a-substantially-smaller-more-efficient-framework-uk-explanation-of",
-   "published": "2026-12-22T14:15:38Z",
-   "kind": "speech",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [
-    "politics"
-   ],
-   "regions": [
-    "europe_eurasia",
-    "global"
-   ],
-   "countries": [
-    "United Kingdom",
-    "United Nations"
-   ]
-  },
-  {
-   "title": "Serbia travel advice",
-   "url": "https://www.gov.uk/foreign-travel-advice/serbia",
-   "published": "2026-12-22T13:00:58Z",
-   "kind": "travel_advice",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "Serbia"
-   ]
-  },
-  {
-   "title": "Jamaica: information for victims of rape and sexual assault",
-   "url": "https://www.gov.uk/guidance/jamaica-information-for-victims-of-rape-and-sexual-assault",
-   "published": "2026-12-22T11:57:40Z",
-   "kind": "detailed_guide",
-   "orgs": [
-    "FCDO"
-   ],
-   "themes": [],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
   },
   {
    "title": "DESNZ major projects: business case publications",
@@ -2380,98 +2456,6 @@
     "global"
    ],
    "countries": []
-  },
-  {
-   "title": "Border Force seizes endangered species in wildlife crime crackdown",
-   "url": "https://www.gov.uk/government/news/border-force-seizes-endangered-species-in-wildlife-crime-crackdown",
-   "published": "2026-12-18T13:02:00Z",
-   "kind": "news_story",
-   "orgs": [
-    "Home Office",
-    "Border Force"
-   ],
-   "themes": [
-    "politics"
-   ],
-   "regions": [
-    "europe_eurasia"
-   ],
-   "countries": [
-    "United Kingdom"
-   ]
-  },
-  {
-   "title": "Veterans of the LGBT Ban: Financial Recognition Scheme",
-   "url": "https://www.gov.uk/government/publications/veterans-of-the-lgbt-ban-financial-recognition-scheme",
-   "published": "2026-12-18T12:11:44Z",
-   "kind": "guidance",
-   "orgs": [
-    "MOD"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Open letter on Connections Reform Gate 2 Phase 2 reset",
-   "url": "https://www.gov.uk/government/publications/open-letter-on-connections-reform-gate-2-phase-2-reset",
-   "published": "2026-12-18T12:00:03Z",
-   "kind": "correspondence",
-   "orgs": [
-    "DESNZ"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Management of health and safety in defence – chapter 5: First aid (JSP 375, volume 1)",
-   "url": "https://www.gov.uk/government/publications/management-of-health-and-safety-in-defence-chapter-5-first-aid-jsp-375-volume-1",
-   "published": "2026-12-18T11:34:11Z",
-   "kind": "guidance",
-   "orgs": [
-    "MOD"
-   ],
-   "themes": [
-    "conflict"
-   ],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "Remit letter to the Senior Salaries Review Body for chief police officers: 2027 to 2028",
-   "url": "https://www.gov.uk/government/publications/remit-letter-to-the-senior-salaries-review-body-for-chief-police-officers-2027-to-2028",
-   "published": "2026-12-18T11:31:26Z",
-   "kind": "correspondence",
-   "orgs": [
-    "Home Office",
-    "SSRB"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
-  },
-  {
-   "title": "MOD statistics: policies",
-   "url": "https://www.gov.uk/government/publications/defence-statistics-policies",
-   "published": "2026-12-18T11:31:22Z",
-   "kind": "guidance",
-   "orgs": [
-    "MOD"
-   ],
-   "themes": [],
-   "regions": [
-    "global"
-   ],
-   "countries": []
   }
  ],
  "laws": [
@@ -2639,87 +2623,87 @@
  "attention": [
   {
    "country": "United States",
-   "news_7d": 449,
-   "contributions": 93,
-   "debates": 1,
+   "news_7d": 458,
+   "contributions": 82,
+   "debates": 0,
    "statements": 0
   },
   {
    "country": "Cuba",
-   "news_7d": 231,
+   "news_7d": 265,
    "contributions": 2,
    "debates": 0,
    "statements": 2
   },
   {
    "country": "Russia",
-   "news_7d": 208,
-   "contributions": 130,
+   "news_7d": 200,
+   "contributions": 122,
    "debates": 0,
    "statements": 2
   },
   {
    "country": "Ukraine",
-   "news_7d": 205,
-   "contributions": 159,
+   "news_7d": 187,
+   "contributions": 148,
    "debates": 2,
    "statements": 4
   },
   {
    "country": "Israel",
-   "news_7d": 183,
-   "contributions": 64,
+   "news_7d": 184,
+   "contributions": 62,
    "debates": 1,
    "statements": 0
   },
   {
    "country": "Palestine",
-   "news_7d": 136,
-   "contributions": 60,
+   "news_7d": 120,
+   "contributions": 59,
    "debates": 1,
    "statements": 0
   },
   {
-   "country": "Iran",
-   "news_7d": 119,
-   "contributions": 70,
-   "debates": 0,
-   "statements": 2
-  },
-  {
    "country": "Nigeria",
-   "news_7d": 108,
-   "contributions": 13,
+   "news_7d": 115,
+   "contributions": 11,
    "debates": 0,
    "statements": 1
   },
   {
+   "country": "Iran",
+   "news_7d": 112,
+   "contributions": 63,
+   "debates": 0,
+   "statements": 2
+  },
+  {
    "country": "China",
-   "news_7d": 84,
-   "contributions": 83,
-   "debates": 1,
+   "news_7d": 89,
+   "contributions": 78,
+   "debates": 0,
    "statements": 3
   },
   {
    "country": "Lebanon",
-   "news_7d": 79,
+   "news_7d": 84,
    "contributions": 0,
    "debates": 0,
    "statements": 0
   },
   {
    "country": "India",
-   "news_7d": 66,
+   "news_7d": 67,
    "contributions": 27,
    "debates": 0,
    "statements": 1
   },
   {
-   "country": "France",
-   "news_7d": 62,
-   "contributions": 43,
+   "country": "Yemen",
+   "news_7d": 61,
+   "contributions": 2,
    "debates": 0,
-   "statements": 2
+   "statements": 1
   }
  ],
  "issues": [
@@ -2732,13 +2716,13 @@
   {
    "term": "sanctions",
    "theme": "sanctions",
-   "contributions": 60,
-   "debates": 2
+   "contributions": 55,
+   "debates": 1
   },
   {
    "term": "energy security",
    "theme": "energy",
-   "contributions": 91,
+   "contributions": 87,
    "debates": 0
   },
   {
@@ -2750,14 +2734,14 @@
   {
    "term": "critical minerals",
    "theme": "trade",
-   "contributions": 7,
+   "contributions": 6,
    "debates": 0
   },
   {
    "term": "cyber attack",
    "theme": "cyber",
-   "contributions": 54,
-   "debates": 1
+   "contributions": 41,
+   "debates": 0
   },
   {
    "term": "small boats",
@@ -2768,7 +2752,7 @@
   {
    "term": "nuclear deterrent",
    "theme": "nuclear",
-   "contributions": 8,
+   "contributions": 7,
    "debates": 0
   }
  ],
