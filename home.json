@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:19:07.110886+00:00",
+ "updated": "2026-12-31T23:42:07.038507+00:00",
  "government": "Labour",
  "articles": [
   {
@@ -11,6 +11,41 @@
    "group": "News",
    "party_voice": "",
    "published": "2026-12-31T17:11:31+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
+   "id": "ed85a7dd61025522",
+   "title": "US military strikes on Cuba",
+   "summary": "The US conducted military strikes on Cuba on 28 December 2026, leading to a largely critical reaction from the international community, including the UK. It is not clear if the US will undertake further action.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12428/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-12-31T16:42:16+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Defence"
+   ],
+   "tax": [],
+   "countries": [
+    "United States",
+    "Cuba"
+   ]
+  },
+  {
+   "id": "c011c2f9a8836437",
+   "title": "BBC Charter Review",
+   "summary": "The BBC's Charter Review, launched in December 2025, aims to \"futureproof\" the BBC.",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10465/",
+   "source": "House of Commons Library",
+   "group": "Analysis",
+   "party_voice": "",
+   "published": "2026-12-31T16:40:58+00:00",
    "dateonly": false,
    "parties": [],
    "topics": [],
@@ -166,6 +201,23 @@
    "topics": [],
    "tax": [],
    "countries": []
+  },
+  {
+   "id": "efdd911d67f87948",
+   "title": "Longest winning streak for FTSE 100 since 1989 - but can it last?",
+   "summary": "Trump 2.0 served up fresh doses of chaos for global financial markets to navigate in 2026 but the turmoil has actually helped the FTSE 100 record another strong year in the black.",
+   "url": "https://news.sky.com/story/longest-winning-streak-for-ftse-100-since-1989-but-can-it-last-13628935",
+   "source": "Sky News Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2026-12-31T14:17:00+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": [
+    "United States"
+   ]
   },
   {
    "id": "e67f150853789dca",
@@ -675,7 +727,7 @@
   {
    "id": "4f9906464a3fe8fb",
    "title": "Employment support programmes, 2010 to 2024",
-   "summary": "Governments use employment support programmes to help people into work, and tackle barriers to employment in certain groups. This summarises schemes from 2010 to 2024.",
+   "summary": "The government uses employment support programmes to help people into work, and tackle barriers to employment. This paper summarises schemes from 2010 to 2024.",
    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12427/",
    "source": "House of Commons Library",
    "group": "Analysis",
@@ -7904,76 +7956,6 @@
    "countries": []
   },
   {
-   "id": "40c3cf6b0ec3305f",
-   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-17T23:22:33+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "United States"
-   ]
-  },
-  {
-   "id": "acc91c5adc37cd3e",
-   "title": "Palace makes dramatic intervention over Burnham’s plan to abolish House of Lords",
-   "summary": "Proposals to replace peers with indirectly elected senate were biggest surprise in prime minister’s 10-year plan – but he was warned it could bring ‘US-style gridlock’ to Parliament",
-   "url": "https://www.independent.co.uk/news/uk/politics/king-charles-andy-burnham-lords-senate-plan-b3104673.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-17T21:43:33+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Party leadership"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "18454f9001e3b9aa",
-   "title": "The House of Lords has stood for 700 years. So why does Burnham want to abolish it?",
-   "summary": "Burnham announced plans on Thursday to abolish Parliament’s unelected upper chamber and replace it with an elected ‘Senate of the Nations and Regions’",
-   "url": "https://www.independent.co.uk/news/uk/politics/burnham-house-of-lords-what-does-it-do-king-b3104904.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-17T21:35:49+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "62b8b2ab58626923",
-   "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-   "summary": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
-   "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-17T20:47:12+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "8e5d66b86b74a07a",
    "title": "Hospitality: statistics and policy",
    "summary": "There are approximately 170,000 hospitality businesses in the UK, of which 97.7% are small businesses. The costs of labour and materials are challenges to hospitality businesses' turnover.",
@@ -7991,111 +7973,6 @@
    "countries": []
   },
   {
-   "id": "6b0ccb5db05e5081",
-   "title": "Mahmood says deportation plan 'totally different' to Rwanda scheme",
-   "summary": "The government is aiming to remove foreign national offenders who cannot be deported to their country of origin.",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2ee7z7xmgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-17T18:43:37+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "Rwanda"
-   ]
-  },
-  {
-   "id": "0412716b6318ccd3",
-   "title": "Meta warned after image of mother’s late son used in Muse AI advert",
-   "summary": "The government told Meta it has ‘a moral as well as legal responsibility’ to protect people’s privacy following the incident",
-   "url": "https://www.independent.co.uk/news/uk/politics/meta-muse-ai-government-lisa-kenevan-son-b3104832.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-17T18:40:31+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "c582ad617b557d47",
-   "title": "Burnham's 10-year plan is deeply underwhelming, Welsh first minister says",
-   "summary": "Rhun ap Iorwerth accused the UK government of moving towards \"centralisation rather than devolution\".",
-   "url": "https://www.bbc.co.uk/news/articles/c6d9110jd9pzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-17T18:09:43+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "9393916891e1ca26",
-   "title": "Former Welsh first minister Eluned Morgan to return to House of Lords",
-   "summary": "Morgan lost her seat in May's Senedd election when Plaid Cymru ended Labour's long spell in government.",
-   "url": "https://www.bbc.co.uk/news/articles/cry4990q0qn4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-17T18:04:21+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour",
-    "Plaid Cymru"
-   ],
-   "topics": [
-    "Elections"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "4f023791ba6a05af",
-   "title": "Andy Burnham latest: PM vows to ‘take seriously’ Palace criticism of plan to scrap House of Lords",
-   "summary": "Royal spokesman appears to express reservations about axing peers after Burnham includes ‘bombshell’ in 10-year plan",
-   "url": "https://www.independent.co.uk/news/uk/politics/burnham-10-year-plan-latest-updates-uk-economy-spending-b3104167.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-17T17:49:59+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "7246535d20bdc4c1",
-   "title": "What is the House of Lords and how is Andy Burnham proposing to change it?",
-   "summary": "The unelected second chamber contains almost 800 members and would be reformed under the prime minister's 10-year plan.",
-   "url": "https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-17T17:48:25+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Party leadership"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "8d7fc8a3bd0e1593",
    "title": "Proscribed Terrorist Organisations",
    "summary": "The Home Secretary can proscribe organisations believed to be involved in terrorism under the Terrorism Act 2000",
@@ -8107,25 +7984,6 @@
    "dateonly": false,
    "parties": [],
    "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "9d506a4ef20feaa2",
-   "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-   "summary": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
-   "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-17T17:26:57+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [
-    "Housing"
-   ],
    "tax": [],
    "countries": []
   },
@@ -11989,21 +11847,6 @@
    "countries": []
   },
   {
-   "id": "c011c2f9a8836437",
-   "title": "BBC Charter review: A reading list",
-   "summary": "The BBC's Charter review, launched in December 2025, aims to \"futureproof\" the BBC.",
-   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10465/",
-   "source": "House of Commons Library",
-   "group": "Analysis",
-   "party_voice": "",
-   "published": "2026-12-10T11:14:42+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "b1b9d17b1092e0da",
    "title": "Exploring customer perceptions of incentivising HMRC app use",
    "summary": "Quantitative research exploring customer perceptions of a hypothetical cash prize draw to encourage engagement with the HMRC app.",
@@ -12266,28 +12109,28 @@
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
    "name": "Sky News Business",
    "group": "Economy news",
    "ok": true,
-   "new": 0,
+   "new": 1,
    "note": ""
   },
   {
    "name": "ConservativeHome",
    "group": "Party voices",
    "ok": true,
-   "new": 2,
+   "new": 0,
    "note": ""
   },
   {
@@ -12307,15 +12150,15 @@
   {
    "name": "UK in a Changing Europe",
    "group": "Analysis",
-   "ok": false,
+   "ok": true,
    "new": 0,
-   "note": "403 Client Error: Forbidden for url: https://ukandeu.ac.uk/feed/"
+   "note": ""
   },
   {
    "name": "House of Commons Library",
    "group": "Analysis",
    "ok": true,
-   "new": 3,
+   "new": 1,
    "note": ""
   },
   {
@@ -16071,7 +15914,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 240137,
+   "signatures": 240850,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -16080,7 +15923,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 185459,
+   "signatures": 185480,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -16089,7 +15932,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 140187,
+   "signatures": 140226,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -16098,7 +15941,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 132082,
+   "signatures": 132309,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -16107,7 +15950,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 118697,
+   "signatures": 118706,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -16116,7 +15959,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 109367,
+   "signatures": 109374,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -16125,7 +15968,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 102406,
+   "signatures": 102443,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": true,
@@ -16134,7 +15977,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 101879,
+   "signatures": 101892,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": true,
@@ -16143,7 +15986,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 99740,
+   "signatures": 99795,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": false,
@@ -16152,7 +15995,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 79940,
+   "signatures": 79990,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -16161,7 +16004,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 74501,
+   "signatures": 74659,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -16170,7 +16013,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 69823,
+   "signatures": 69941,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
