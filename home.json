@@ -1,7 +1,44 @@
 {
- "updated": "2027-01-01T17:34:09.079198+00:00",
+ "updated": "2027-01-01T23:49:43.961772+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "c61786dbb891ab5c",
+   "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+   "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2027-01-01T23:42:46+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "77502a176a934f11",
+   "title": "Nigel Farage marries long-term partner Laure Ferrari",
+   "summary": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
+   "url": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2027-01-01T19:33:30+00:00",
+   "dateonly": false,
+   "parties": [
+    "Reform UK"
+   ],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
   {
    "id": "9f14f247ca158fa7",
    "title": "Nigel Farage marries long-term partner Laure Ferrari in surprise ceremony on New Year’s Eve",
@@ -10,7 +47,7 @@
    "source": "Independent Politics",
    "group": "News",
    "party_voice": "",
-   "published": "2027-01-01T16:29:00+00:00",
+   "published": "2027-01-01T18:03:31+00:00",
    "dateonly": false,
    "parties": [
     "Reform UK"
@@ -6813,87 +6850,6 @@
    "countries": []
   },
   {
-   "id": "5ad9296515431b7e",
-   "title": "Burnham outlines plans for major anti-social behaviour crackdown",
-   "summary": "The newly announced crime intervention will see a ‘surge response’ triggered in areas where crime reaches what the Government describes as an unacceptable level",
-   "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-anti-social-behaviour-crackdown-b3105560.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-18T22:30:14+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "9300250b84642746",
-   "title": "Gas bills to rise by £237 a year from January",
-   "summary": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
-   "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "group": "Economy news",
-   "party_voice": "",
-   "published": "2026-12-18T21:26:25+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "6751a63dfcf25ac3",
-   "title": "Fresh talks on future of Chagos Islands set for new year",
-   "summary": "Officials from the UK and Mauritius met this week as they seek to find a \"diplomatic solution\".",
-   "url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-18T19:50:41+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
-   "id": "9677ef76ce936bce",
-   "title": "Chagos Islands dispute ‘could be resolved by early next year’",
-   "summary": "Navin Ramgoolam said there was now an ‘agreed, credible roadmap’ to bring an end to disagreement over a deal to cede British sovereignty over the Indian Ocean archipelago",
-   "url": "https://www.independent.co.uk/news/uk/politics/chagos-islands-uk-us-deal-dispute-mauritius-b3105485.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-18T19:07:08+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [],
-   "tax": [],
-   "countries": [
-    "India"
-   ]
-  },
-  {
-   "id": "4974a540b8241c61",
-   "title": "Burnham says Britain cannot be a ‘museum state’ after palace’s dramatic Lords intervention",
-   "summary": "Buckingham Palace said the ‘strengths’ of the House of Lords must be ‘safeguarded’ under Andy Burnham vision to replace it",
-   "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-house-of-lords-buckingham-palace-10-year-plan-b3105026.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-18T18:19:23+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "ba4969f30d1e3682",
    "title": "Detailed tax guidance for charities",
    "summary": "How to register a charity for tax, charities' tax obligations, and the reliefs and exemptions available.",
@@ -11633,7 +11589,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 0,
+   "new": 2,
    "note": ""
   },
   {
@@ -11654,7 +11610,7 @@
    "name": "Independent Politics",
    "group": "News",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
@@ -11668,7 +11624,7 @@
    "name": "Sky News Business",
    "group": "Economy news",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
@@ -15459,7 +15415,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 242047,
+   "signatures": 242685,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -15468,7 +15424,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 185509,
+   "signatures": 185532,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -15477,7 +15433,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 140324,
+   "signatures": 140357,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -15486,7 +15442,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 132787,
+   "signatures": 133000,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -15495,7 +15451,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 118724,
+   "signatures": 118732,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -15504,7 +15460,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 109391,
+   "signatures": 109406,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -15513,7 +15469,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 102516,
+   "signatures": 102560,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": true,
@@ -15522,7 +15478,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 101934,
+   "signatures": 101951,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": true,
@@ -15531,16 +15487,16 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 99929,
+   "signatures": 100077,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
-   "debate": false,
+   "debate": true,
    "url": "https://petition.parliament.uk/petitions/777710"
   },
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 80164,
+   "signatures": 80227,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -15549,7 +15505,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 74893,
+   "signatures": 76952,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -15558,7 +15514,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 70217,
+   "signatures": 70400,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
