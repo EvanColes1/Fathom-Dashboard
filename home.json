@@ -1,7 +1,49 @@
 {
- "updated": "2027-01-02T12:39:07.433635+00:00",
+ "updated": "2027-01-02T16:23:54.106078+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "bf2538e6d810b990",
+   "title": "Military action not the answer when dealing with Iran, Burnham tells BBC",
+   "summary": "The prime minister says he told Trump a \"stronger response in terms of economic pressure\" is the right way to go.",
+   "url": "https://www.bbc.co.uk/news/articles/ck0557qgqrppo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2027-01-02T16:03:14+00:00",
+   "dateonly": false,
+   "parties": [
+    "Labour"
+   ],
+   "topics": [
+    "Party leadership",
+    "Defence"
+   ],
+   "tax": [],
+   "countries": [
+    "Iran",
+    "United States"
+   ]
+  },
+  {
+   "id": "9c2862fe3fac059d",
+   "title": "Surge in heating oil prices after strikes on Iran",
+   "summary": "Some suppliers have been quoting around £330 for 300 litres, which had an average price of £275 on New Year's Eve.",
+   "url": "https://www.bbc.co.uk/news/articles/cmqll2xvedgno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2027-01-02T14:39:18+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Energy bills"
+   ],
+   "tax": [],
+   "countries": [
+    "Iran"
+   ]
+  },
   {
    "id": "c61786dbb891ab5c",
    "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
@@ -10,7 +52,7 @@
    "source": "BBC Politics",
    "group": "News",
    "party_voice": "",
-   "published": "2027-01-02T11:58:49+00:00",
+   "published": "2027-01-02T12:43:59+00:00",
    "dateonly": false,
    "parties": [
     "Labour"
@@ -23,9 +65,24 @@
    ]
   },
   {
+   "id": "cb778809b7cb8ca1",
+   "title": "Dangerous drivers who kill could face lifetime driving ban",
+   "summary": "Transport Secretary Heidi Alexander says while causing death by dangerous driving can carry a heavy prison sentence, it is \"simply not right or fair\" those convicted can drive again under existing laws.",
+   "url": "https://www.bbc.co.uk/news/articles/c9144kmm5emyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2027-01-02T11:11:36+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": []
+  },
+  {
    "id": "4bbeb86f0a535106",
    "title": "Middle East conflict could tip world closer to recession, economist warns",
-   "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says.",
+   "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Mohamed El-Erian says.",
    "url": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
    "group": "Economy news",
@@ -80,6 +137,23 @@
     "United States",
     "Cuba"
    ]
+  },
+  {
+   "id": "1b0e3b74f3d7e763",
+   "title": "How Pepsi lost its fizz in the soda wars",
+   "summary": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
+   "url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "group": "Economy news",
+   "party_voice": "",
+   "published": "2027-01-02T01:07:52+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [
+    "Economy"
+   ],
+   "tax": [],
+   "countries": []
   },
   {
    "id": "77502a176a934f11",
@@ -6755,26 +6829,6 @@
    "countries": []
   },
   {
-   "id": "67c47e74465f04f5",
-   "title": "Revealed: The 6 million hours wasted over Brexit red tape",
-   "summary": "Exclusive: Analysis of HMRC data by the Lib Dems comes as the government admits Brexit has ‘done more harm than good’ ahead of Andy Burnham’s plan to launch a national conversation on Britain’s relationship with the EU",
-   "url": "https://www.independent.co.uk/news/uk/politics/brexit-eu-uk-burnham-hmrc-trade-b3105665.html",
-   "source": "Independent Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-19T16:14:39+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour",
-    "Liberal Democrat"
-   ],
-   "topics": [
-    "Europe"
-   ],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "ba4969f30d1e3682",
    "title": "Detailed tax guidance for charities",
    "summary": "How to register a charity for tax, charities' tax obligations, and the reliefs and exemptions available.",
@@ -11514,7 +11568,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 0,
+   "new": 2,
    "note": ""
   },
   {
@@ -11542,14 +11596,14 @@
    "name": "BBC Business",
    "group": "Economy news",
    "ok": true,
-   "new": 1,
+   "new": 2,
    "note": ""
   },
   {
    "name": "Sky News Business",
    "group": "Economy news",
    "ok": true,
-   "new": 1,
+   "new": 0,
    "note": ""
   },
   {
@@ -15340,7 +15394,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 243225,
+   "signatures": 243514,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -15349,7 +15403,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 185542,
+   "signatures": 185545,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -15358,7 +15412,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 140406,
+   "signatures": 140423,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -15367,7 +15421,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 133173,
+   "signatures": 133272,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -15376,7 +15430,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 118738,
+   "signatures": 118745,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -15385,7 +15439,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 109414,
+   "signatures": 109420,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -15394,7 +15448,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 102605,
+   "signatures": 102631,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": true,
@@ -15403,7 +15457,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 101979,
+   "signatures": 102000,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": true,
@@ -15412,34 +15466,34 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 100187,
+   "signatures": 100236,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": true,
    "url": "https://petition.parliament.uk/petitions/777710"
   },
   {
-   "id": 783905,
-   "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 80324,
-   "created": "2026-10-06T14:36:27.484Z",
-   "responded": true,
-   "debate": false,
-   "url": "https://petition.parliament.uk/petitions/783905"
-  },
-  {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 80189,
+   "signatures": 81156,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
    "url": "https://petition.parliament.uk/petitions/781048"
   },
   {
+   "id": 783905,
+   "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
+   "signatures": 80386,
+   "created": "2026-10-06T14:36:27.484Z",
+   "responded": true,
+   "debate": false,
+   "url": "https://petition.parliament.uk/petitions/783905"
+  },
+  {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 70625,
+   "signatures": 70924,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
