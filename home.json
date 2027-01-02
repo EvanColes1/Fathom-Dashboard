@@ -1,7 +1,27 @@
 {
- "updated": "2027-01-01T23:49:43.961772+00:00",
+ "updated": "2027-01-02T06:41:46.541711+00:00",
  "government": "Labour",
  "articles": [
+  {
+   "id": "9d33709549fecf5b",
+   "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+   "summary": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+   "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Politics",
+   "group": "News",
+   "party_voice": "",
+   "published": "2027-01-02T06:01:22+00:00",
+   "dateonly": false,
+   "parties": [],
+   "topics": [],
+   "tax": [],
+   "countries": [
+    "Russia",
+    "Ukraine",
+    "United States",
+    "Cuba"
+   ]
+  },
   {
    "id": "c61786dbb891ab5c",
    "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
@@ -6814,42 +6834,6 @@
    "countries": []
   },
   {
-   "id": "597c14397aabf732",
-   "title": "The council chief, the consultant and the £5k 'culture-change' chat",
-   "summary": "Norfolk County Council is facing questions after Stephen Becsi flew from Australia to address staff.",
-   "url": "https://www.bbc.co.uk/news/articles/c9ly44y785nro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-19T06:40:47+00:00",
-   "dateonly": false,
-   "parties": [],
-   "topics": [
-    "Elections"
-   ],
-   "tax": [],
-   "countries": [
-    "Australia"
-   ]
-  },
-  {
-   "id": "9d53c98144d09806",
-   "title": "Burnham vows extra police and new powers in anti-social behaviour clampdown",
-   "summary": "Andy Burnham has announced that extra police will be deployed to areas with high levels of anti-social behaviour.",
-   "url": "https://news.sky.com/story/andy-burnham-announces-extra-police-and-new-powers-to-clamp-down-on-anti-social-behaviour-13625529",
-   "source": "Sky News Politics",
-   "group": "News",
-   "party_voice": "",
-   "published": "2026-12-19T02:29:00+00:00",
-   "dateonly": false,
-   "parties": [
-    "Labour"
-   ],
-   "topics": [],
-   "tax": [],
-   "countries": []
-  },
-  {
    "id": "ba4969f30d1e3682",
    "title": "Detailed tax guidance for charities",
    "summary": "How to register a charity for tax, charities' tax obligations, and the reliefs and exemptions available.",
@@ -11589,7 +11573,7 @@
    "name": "BBC Politics",
    "group": "News",
    "ok": true,
-   "new": 2,
+   "new": 1,
    "note": ""
   },
   {
@@ -15415,7 +15399,7 @@
   {
    "id": 782764,
    "title": "Abolish the BBC TV Licence and Introduce a Subscription-Only BBC",
-   "signatures": 242685,
+   "signatures": 242823,
    "created": "2026-09-23T19:39:49.382Z",
    "responded": true,
    "debate": true,
@@ -15424,7 +15408,7 @@
   {
    "id": 775267,
    "title": "Legislate to protect ILR applicants from retrospective changes",
-   "signatures": 185532,
+   "signatures": 185536,
    "created": "2026-06-27T00:44:23.134Z",
    "responded": true,
    "debate": true,
@@ -15433,7 +15417,7 @@
   {
    "id": 780269,
    "title": "Reduce the state pension age to 65 for all",
-   "signatures": 140357,
+   "signatures": 140369,
    "created": "2026-08-23T11:46:16.594Z",
    "responded": true,
    "debate": true,
@@ -15442,7 +15426,7 @@
   {
    "id": 783423,
    "title": "End the religious slaughter exemption and require irreversible stunning",
-   "signatures": 133000,
+   "signatures": 133043,
    "created": "2026-10-01T05:08:27.324Z",
    "responded": true,
    "debate": true,
@@ -15451,7 +15435,7 @@
   {
    "id": 783252,
    "title": "Launch a public inquiry into the UK's role in Israeli operations in Gaza",
-   "signatures": 118732,
+   "signatures": 118734,
    "created": "2026-09-29T14:02:01.115Z",
    "responded": true,
    "debate": true,
@@ -15460,7 +15444,7 @@
   {
    "id": 779259,
    "title": "Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after",
-   "signatures": 109406,
+   "signatures": 109407,
    "created": "2026-08-10T12:22:13.932Z",
    "responded": true,
    "debate": true,
@@ -15469,7 +15453,7 @@
   {
    "id": 771401,
    "title": "Permanent driving ban on intoxicated drivers guilty of causing death",
-   "signatures": 102560,
+   "signatures": 102569,
    "created": "2026-06-01T21:45:40.778Z",
    "responded": true,
    "debate": true,
@@ -15478,7 +15462,7 @@
   {
    "id": 773633,
    "title": "Launch a public inquiry into illegal migration in the UK",
-   "signatures": 101951,
+   "signatures": 101955,
    "created": "2026-06-17T16:29:16.669Z",
    "responded": true,
    "debate": true,
@@ -15487,7 +15471,7 @@
   {
    "id": 777710,
    "title": "Make catapult attacks against animals a standalone criminal offence",
-   "signatures": 100077,
+   "signatures": 100102,
    "created": "2026-07-20T20:56:52.894Z",
    "responded": true,
    "debate": true,
@@ -15496,7 +15480,7 @@
   {
    "id": 783905,
    "title": "Hold a UK-wide public consultation before further expansion of AI data centres",
-   "signatures": 80227,
+   "signatures": 80244,
    "created": "2026-10-06T14:36:27.484Z",
    "responded": true,
    "debate": false,
@@ -15505,7 +15489,7 @@
   {
    "id": 781048,
    "title": "Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations",
-   "signatures": 76952,
+   "signatures": 77703,
    "created": "2026-09-04T13:29:23.523Z",
    "responded": true,
    "debate": false,
@@ -15514,7 +15498,7 @@
   {
    "id": 778680,
    "title": "Launch a public inquiry into the regulation of animal experimentation",
-   "signatures": 70400,
+   "signatures": 70449,
    "created": "2026-08-01T14:22:42.430Z",
    "responded": true,
    "debate": false,
@@ -16080,7 +16064,7 @@
    "source": "Bank of England",
    "series": [
     {
-     "d": "2024-12-02",
+     "d": "2024-12-03",
      "v": 4.75
     },
     {
